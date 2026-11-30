@@ -57,6 +57,25 @@
 un error. Google tarda en reaccionar, y si todo cambia todo el tiempo no hay forma de
 saber qué funcionó.
 
+## La sesión de los jueves (diciembre 2026 a febrero 2027)
+
+Acordada con Daniel el 30/11/2026, porque el directorio es investigación pesada y los
+lunes siempre pierde contra las guías. Es una tarea programada aparte ("vr.ar
+directorio jueves", 8:39 hora de Argentina) que se desactiva sola después del
+26/02/2027.
+
+- **Un solo foco: el directorio.** No se tocan guías ni el sitio, salvo los datos del
+  directorio, y no se contacta a nadie.
+- **Meta:** unas 100 fichas verificadas antes de la decisión del 1/3/2027
+  (`docs/DIRECTORIO.md`).
+- **Cómo:** buscar fuentes con proyectos fechados (premios, festivales, asociaciones;
+  prioridad México, Colombia y Chile), revisar la web de cada estudio y registrar en
+  `data/estudios-xr/candidatos.json` los verificados, descartados y pendientes, con su
+  evidencia. La búsqueda web, con moderación: ya se tocó el límite de gasto una vez.
+- **Cierre corto:** una línea en la bitácora, el número del directorio actualizado en el
+  mapa, y dos o tres líneas para Daniel.
+- Si una semana hay pocos tokens, se saltea.
+
 ## Lo que necesita el OK de Daniel
 
 - Cambiar la lógica del Finder (con el plan de `docs/FINDER-AJUSTE.md`).
