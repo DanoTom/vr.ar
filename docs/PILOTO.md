@@ -75,8 +75,8 @@ saber qué funcionó.
 | Primer lunes de cada mes | Completar la fila del mes en `docs/METRICAS.md`. Los usuarios de la extensión se leen de la ficha pública de la tienda; no hace falta pedirle el CSV a Daniel. |
 | Noviembre 2026 | Revisión de noviembre (criterios en `docs/METRICAS.md`) y contenido de regalos (`docs/BRIEFS.md`). |
 | Desde el 1/12/2026 | Recordarle a Daniel que renueve el dominio antes del 13/01/2027. Mientras corre el período de gracia, NIC no permite transferirlo: si hay una venta en curso, es crítico. |
-| Lunes 30/11/2026 | **Imágenes con Canva** (pedido de Daniel del 28/11): probar el flujo con la portada de la guía de regalos, usando el prompt del brief 6 de `docs/BRIEFS.md`, y después con la de la Quest 2. Si funciona, toda guía nueva sale con portada propia. Flujo: generar en 3:2 con `generate-image` (Daniel pidió que el prompt lo escriba el asistente) → bajar el archivo → JPG de 1536×1024 y menos de 200 KB (OPERACIONES §3) → usarla como portada, `og:image` y en el JSON-LD. Sin logos ni texto en la imagen. Si la imagen no se puede bajar directo, probar armar un diseño con ella y exportarlo; si tampoco, avisarle a Daniel. |
-| Lunes 30/11/2026 | Actualizar los precios de la guía de regalos con las ofertas reales de Black Friday (27/11). Revisar con `node tools/gsc-inspect.mjs --sitemaps <url>` si Google ya indexó la guía de regalos y la de la Quest 2. |
+| Hecho en parte el 30/11 (ver bitácora) | **Imágenes con Canva** (pedido de Daniel del 28/11): probar el flujo con la portada de la guía de regalos, usando el prompt del brief 6 de `docs/BRIEFS.md`, y después con la de la Quest 2. Si funciona, toda guía nueva sale con portada propia. Flujo: generar en 3:2 con `generate-image` (Daniel pidió que el prompt lo escriba el asistente) → bajar el archivo → JPG de 1536×1024 y menos de 200 KB (OPERACIONES §3) → usarla como portada, `og:image` y en el JSON-LD. Sin logos ni texto en la imagen. Si la imagen no se puede bajar directo, probar armar un diseño con ella y exportarlo; si tampoco, avisarle a Daniel. |
+| Hecho el 30/11 | Actualizar los precios de la guía de regalos con las ofertas reales de Black Friday (27/11). Revisar con `node tools/gsc-inspect.mjs --sitemaps <url>` si Google ya indexó la guía de regalos y la de la Quest 2. |
 | Cuando haya una semana libre | **Catálogo:** distinguir los juegos que no corren en la Quest 2. Hoy el catálogo marca todo como "Quest", y la extensión le puede decir a un dueño de Quest 2 que le anda un juego que es solo para Quest 3 y 3S (Batman: Arkham Shadow, por ejemplo). Hay que revisar los 90 juegos uno por uno. |
 | Enero 2027 | Renovar las guías "(2026)" (OPERACIONES §7). |
 
@@ -112,6 +112,38 @@ chat.
 ## Bitácora
 
 Lo más nuevo arriba. Una entrada por semana.
+
+### 2026-11-30 — rutina
+
+- **Números.** 28 días al 27/11: 137 clics, 39.356 impresiones, posición 9,0 (antes 36,
+  3.495 y 11,4). Última semana (21 al 27/11): 75 clics y 26.381 impresiones, posición
+  8,5. Extensión: 17 usuarios.
+- **Indexación resuelta.** Daniel pidió la indexación y reenvió el sitemap el 23/11.
+  Las cuatro guías nuevas (regalos y Quest 2, EN + ES) figuran como indexadas, y Google
+  las rastreó entre el 23 y el 24/11.
+- **Medición de Quest 3 vs 3S (cambiada el 3/11).** Pasó de 546 a 25.609 impresiones,
+  de posición 15,3 a 9,3 y de 0 a 32 clics. "meta quest 3 vs 3s": 7.164 impresiones, en
+  posición 9,9. Parte es la temporada, pero el salto de posición es claro: es la primera
+  mejora que se puede atribuir a un cambio. El CTR sigue bajo (0 a 0,3%), así que hay
+  margen en el título y la descripción, pero no se toca antes del 28/12.
+- **Guía de regalos: precios de Black Friday**, revisados el 30/11 en vr.org: Quest 3S a
+  US$296,99 en Meta (256GB a US$381,99); Quest 3 sin rebaja en Meta y a US$549,99 en
+  algunas tiendas; PSVR2 sin stock en la tienda de Sony de EE.UU., nueva solo con
+  revendedores. El perfil de PS5 lo dice así.
+- **Canva, primera prueba.** La portada de la guía de regalos se generó bien
+  (`generate-image`, 3:2, sin logos ni texto). Quedó en el Canva de Daniel, como el
+  medio `MAHcY7r63NA`. Pero la herramienta solo devuelve una miniatura de 200×133, y el
+  camino para bajarla en tamaño completo (armar un diseño y exportarlo) chocó con "Credit
+  quota cooldown": la cuenta se quedó sin créditos de IA por ahora. Mientras no haya un
+  modo de bajar la imagen, el flujo es: generarla acá, que Daniel la baje desde Canva y la
+  pase, y adaptarla acá. La guía sigue con la imagen prestada.
+- **Verificación:** el contenedor se reinició y borró los scripts del scratchpad, así que
+  la actualización de precios salió antes de pasar el chequeo completo. Se recreó el
+  script, se verificaron las dos páginas publicadas y estaban bien. Si estos scripts se
+  usan en cada rutina, conviene pasarlos a `tools/`.
+- **Directorio:** los finalistas de los Premios INMERSIVA XR 2026 todavía no están
+  publicados, y para México sigue faltando una fuente. No avanzó.
+- **Desde el 1/12:** recordarle a Daniel que renueve el dominio antes del 13/01.
 
 ### 2026-11-23 — rutina
 
