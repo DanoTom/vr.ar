@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-17",
+  "actualizado": "2026-12-03",
   "para_que": "Lista de trabajo de la fase 0 del directorio (docs/DIRECTORIO.md). Nada de esto se publica: data/ no se despliega.",
   "estados": {
     "candidato": "Apareció en una fuente secundaria. Falta revisar su web.",
@@ -16,7 +16,9 @@
       "fuentes": [
         "https://www.panoramaaudiovisual.com/en/2023/11/02/malak-xr-estudio-mexico-produccion-virtual-realidad-extendida"
       ],
-      "estado": "candidato"
+      "estado": "descartado",
+      "verificado_el": "2026-12-03",
+      "nota": "malakxr.com no resuelve y malak.mx muestra la página por defecto del hosting. Sin web activa al 3/12/2026."
     },
     {
       "nombre": "Luciérnaga Studio",
@@ -26,7 +28,10 @@
       "fuentes": [
         "https://ensun.io/search/augmented-reality-development/mexico"
       ],
-      "estado": "candidato"
+      "estado": "descartado",
+      "verificado_el": "2026-12-03",
+      "web": "https://luciernagastudio.com",
+      "nota": "Casa productora con VR y AR entre sus servicios, pero la web está sin actualizar desde 2023 (pie © 2023, portafolio caído) y no muestra proyectos fechados."
     },
     {
       "nombre": "ImmersiveSpaces",
@@ -36,7 +41,9 @@
       "fuentes": [
         "https://ensun.io/search/augmented-reality-development/mexico"
       ],
-      "estado": "candidato"
+      "estado": "candidato",
+      "verificado_el": "2026-12-03",
+      "nota": "immersivespaces.com devolvió error 502 el 3/12/2026. Reintentar."
     },
     {
       "nombre": "Virtual Bifrost",
@@ -46,17 +53,35 @@
       "fuentes": [
         "https://mexicoindustry.com/empresa/virtual-bifrost-technology"
       ],
-      "estado": "candidato"
+      "estado": "descartado",
+      "verificado_el": "2026-12-03",
+      "web": "https://virtualbifrost.com",
+      "nota": "La web solo tiene contacto y nombres de productos (Teki, Virtech, Realify); la página de portafolio da 404. Sin proyectos para comprobar."
     },
     {
       "nombre": "Fyware",
       "pais": "México",
-      "ciudad": "",
+      "ciudad": "San Luis Potosí",
       "que_dicen_las_fuentes": "AR y VR para inmobiliarias, educación e industria. Nota del Tec de Monterrey, posiblemente vieja.",
       "fuentes": [
-        "https://conectastg.tec.mx/es/pdf-generator/90486"
+        "https://conectastg.tec.mx/es/pdf-generator/90486",
+        "https://expansion.mx/tecnologia/2026/09/15/la-empresa-mexicana-que-usa-realidad-virtual"
       ],
-      "estado": "candidato"
+      "estado": "verificado",
+      "verificado_el": "2026-12-03",
+      "web": "https://www.fyware.com",
+      "proyecto_reciente": {
+        "nombre": "Simuladores VR para operadores de grúa de Gerdau Corsa",
+        "url": "https://www.fyware.com/es/casos/simulador-de-operacion-de-gruas",
+        "evidencia": "11 módulos en el catálogo del programa a agosto de 2026; además, socio de producción de ITACA con 3 entregas desde diciembre de 2025"
+      },
+      "sectores": [
+        "industria",
+        "capacitación",
+        "salud",
+        "inmobiliarias"
+      ],
+      "nota": "Simuladores de VR para capacitación industrial hechos a medida, más AR y recorridos inmobiliarios. Casos con cifras del cliente. Expansión publicó una nota sobre la empresa el 15/09/2026."
     },
     {
       "nombre": "Mersive",
@@ -76,7 +101,9 @@
       "fuentes": [
         "https://elceo.com/tecnologia/startups-mexicanas-que-trabajan-con-realidad-virtual"
       ],
-      "estado": "candidato"
+      "estado": "candidato",
+      "verificado_el": "2026-12-03",
+      "nota": "happinss.com devolvió error 502 el 3/12/2026 y happinss.mx no resuelve. Reintentar una vez; si sigue caída, se descarta."
     },
     {
       "nombre": "Apolo Estudio",
@@ -115,7 +142,9 @@
       "fuentes": [
         "https://impactotic.co/empresas/holobox/"
       ],
-      "estado": "candidato"
+      "estado": "descartado",
+      "verificado_el": "2026-12-03",
+      "nota": "holobox.co está a la venta y holobox.com.co no resuelve. Sin web activa al 3/12/2026."
     },
     {
       "nombre": "Allbreaker",
@@ -125,7 +154,10 @@
       "fuentes": [
         "https://www.enter.co/especiales/colombia-bringiton/todas-las-realidades-de-allbreaker"
       ],
-      "estado": "candidato"
+      "estado": "candidato",
+      "verificado_el": "2026-12-03",
+      "web": "https://www.allbreaker.co",
+      "nota": "Estudio XR con Unreal (Gold Partner de Epic desde 2025), simuladores de VR y mapas de Fortnite. Premio NTSA en I/ITSEC 2023, que queda fuera de la ventana de 24 meses. Falta un proyecto fechado reciente y confirmar la ciudad."
     },
     {
       "nombre": "Aumenta2",
@@ -135,7 +167,10 @@
       "fuentes": [
         "https://www.medellin.gov.co/es/?p=69476"
       ],
-      "estado": "candidato"
+      "estado": "descartado",
+      "verificado_el": "2026-12-03",
+      "web": "https://www.aumenta2.ai",
+      "nota": "El dominio redirige a Aumenta2 AI: ahora vende agentes de inteligencia artificial y no muestra trabajo de AR."
     },
     {
       "nombre": "Brash 3D",
@@ -145,7 +180,10 @@
       "fuentes": [
         "https://www.enter.co/?p=263740"
       ],
-      "estado": "candidato"
+      "estado": "descartado",
+      "verificado_el": "2026-12-03",
+      "web": "https://brash3d.com",
+      "nota": "Agencia digital de Barranquilla. Menciona AR y 360°, pero el portafolio es de videos sin fechas y sin un proyecto XR comprobable."
     },
     {
       "nombre": "ITSense",
@@ -155,7 +193,10 @@
       "fuentes": [
         "https://clutch.co/co/developers/virtual-reality.md"
       ],
-      "estado": "candidato"
+      "estado": "descartado",
+      "verificado_el": "2026-12-03",
+      "web": "https://www.itsense.com.co",
+      "nota": "Empresa de software con foco en IA (banca, educación, datos abiertos). Sin proyectos XR en sus casos."
     },
     {
       "nombre": "Metavr",
@@ -280,7 +321,9 @@
       "fuentes": [
         "https://www.mch.cl/uso-de-realidad-aumentada-avanza-en-mineria-marketing-y-educacion/"
       ],
-      "estado": "candidato"
+      "estado": "descartado",
+      "verificado_el": "2026-12-03",
+      "nota": "mobink.cl no resuelve y mobink.com es otro negocio. Sin web activa al 3/12/2026."
     },
     {
       "nombre": "Microgeo",
@@ -290,7 +333,10 @@
       "fuentes": [
         "https://www.mch.cl/uso-de-realidad-aumentada-avanza-en-mineria-marketing-y-educacion/"
       ],
-      "estado": "candidato"
+      "estado": "descartado",
+      "verificado_el": "2026-12-03",
+      "web": "https://microgeo.cl",
+      "nota": "Distribuidor de tecnología (SolidWorks, impresión, ingeniería). La web no menciona AR ni VR."
     },
     {
       "nombre": "DevArtisan SpA",
@@ -300,17 +346,32 @@
       "fuentes": [
         "https://clutch.co/cl/developers/virtual-reality/santiago.md"
       ],
-      "estado": "candidato"
+      "estado": "candidato",
+      "verificado_el": "2026-12-03",
+      "nota": "devartisan.cl da 404 (despliegue inexistente). Buscar la web real antes de descartar."
     },
     {
       "nombre": "osoBorroso",
       "pais": "Chile",
-      "ciudad": "La Florida",
+      "ciudad": "Santiago",
       "que_dicen_las_fuentes": "En la lista de VR de Clutch para Santiago.",
       "fuentes": [
         "https://clutch.co/cl/developers/virtual-reality/santiago.md"
       ],
-      "estado": "candidato"
+      "estado": "verificado",
+      "verificado_el": "2026-12-03",
+      "web": "https://osoborroso.com",
+      "proyecto_reciente": {
+        "nombre": "Nescafé Tradición, efecto AR de Instagram con seguimiento del frasco",
+        "url": "https://osoborroso.com/work/nescafe/",
+        "evidencia": "caso fechado en 2025 en su portafolio, hecho para Leo Burnett Chile; antes, juegos AR en TikTok para Wimbledon (2024)"
+      },
+      "sectores": [
+        "marketing",
+        "eventos",
+        "cultura"
+      ],
+      "nota": "Estudio XR que trabaja para agencias: AR para redes, WebAR, WebXR y activaciones en eventos. Ganó el primer Webby de Chile (2022) con el museo WebAR de WWF."
     },
     {
       "nombre": "Visual UniVRs",
@@ -320,7 +381,10 @@
       "fuentes": [
         "https://www.sortlist.es/agency/visual-univrs"
       ],
-      "estado": "candidato"
+      "estado": "descartado",
+      "verificado_el": "2026-12-03",
+      "web": "https://visualunivrs.com",
+      "nota": "Estudio XR real, pero con sede en California. Queda fuera del alcance (Latinoamérica y España)."
     },
     {
       "nombre": "Treeview",
@@ -497,7 +561,8 @@
       "fuentes": [
         "https://inmersivaxr.com/premios-inmersiva-xr-25",
         "https://projectlegado.com"
-      ]
+      ],
+      "web": "https://isostopy.com"
     },
     {
       "nombre": "LaviniaNext",
@@ -508,7 +573,8 @@
       "fuentes": [
         "https://inmersivaxr.com/premios-inmersiva-xr-25",
         "https://inmersivaxr.com/premios-inmersiva-xr-25"
-      ]
+      ],
+      "web": "https://www.lavinianext.com/es/"
     },
     {
       "nombre": "BWOW Studio",
@@ -520,11 +586,276 @@
         "https://inmersivaxr.com/premios-inmersiva-xr-25",
         "https://www.vissor.io"
       ]
+    },
+    {
+      "nombre": "Inmersys",
+      "pais": "México",
+      "ciudad": "Ciudad de México",
+      "estado": "verificado",
+      "web": "https://inmersys.com",
+      "verificado_el": "2026-12-03",
+      "proyecto_reciente": {
+        "nombre": "Capacitación de montacargas en VR para Colgate, con registro de movimientos en SAP",
+        "url": "https://blog.inmersys.com/capacitacion-vr-montacargas-colgate",
+        "evidencia": "caso publicado en su blog el 12/10/2026"
+      },
+      "sectores": [
+        "capacitación",
+        "marketing",
+        "eventos",
+        "inmobiliarias",
+        "educación",
+        "museos"
+      ],
+      "que_dicen_las_fuentes": "VR para capacitación industrial, bienes raíces y publicidad, según El CEO.",
+      "fuentes": [
+        "https://elceo.com/tecnologia/startups-mexicanas-que-trabajan-con-realidad-virtual"
+      ],
+      "nota": "Estudio de VR y AR de la Narvarte (CDMX). Capacitación, activaciones para ferias, filtros AR, renta de equipos."
+    },
+    {
+      "nombre": "DriVR",
+      "pais": "México",
+      "ciudad": "",
+      "estado": "candidato",
+      "que_dicen_las_fuentes": "Simulador de riesgo para conductores en VR, según Forbes México.",
+      "fuentes": [
+        "https://forbes.com.mx/?p=668115"
+      ],
+      "nota": "Falta encontrar la web: drivr.mx y drivr.com.mx no resuelven."
+    },
+    {
+      "nombre": "Artgonuts",
+      "pais": "España",
+      "ciudad": "",
+      "estado": "candidato",
+      "web": "http://artgonuts.io",
+      "que_dicen_las_fuentes": "Empresa socia de INMERSIVA XR.",
+      "fuentes": [
+        "https://inmersivaxr.com/miembros"
+      ],
+      "nota": "Falta revisar la web y buscar un proyecto fechado."
+    },
+    {
+      "nombre": "Bexreal",
+      "pais": "España",
+      "ciudad": "",
+      "estado": "candidato",
+      "web": "https://bexreal.com",
+      "que_dicen_las_fuentes": "Empresa socia de INMERSIVA XR.",
+      "fuentes": [
+        "https://inmersivaxr.com/miembros"
+      ],
+      "nota": "Falta revisar la web y buscar un proyecto fechado."
+    },
+    {
+      "nombre": "Estudio Gurugú",
+      "pais": "España",
+      "ciudad": "",
+      "estado": "candidato",
+      "web": "https://estudiogurugu.com",
+      "que_dicen_las_fuentes": "Empresa socia de INMERSIVA XR.",
+      "fuentes": [
+        "https://inmersivaxr.com/miembros"
+      ],
+      "nota": "Falta revisar la web y buscar un proyecto fechado."
+    },
+    {
+      "nombre": "Ibercover",
+      "pais": "España",
+      "ciudad": "",
+      "estado": "candidato",
+      "web": "https://www.ibercover.com",
+      "que_dicen_las_fuentes": "Empresa socia de INMERSIVA XR.",
+      "fuentes": [
+        "https://inmersivaxr.com/miembros"
+      ],
+      "nota": "Falta revisar la web y buscar un proyecto fechado."
+    },
+    {
+      "nombre": "Immersive Oasis",
+      "pais": "España",
+      "ciudad": "",
+      "estado": "candidato",
+      "web": "https://immersiveoasis.io",
+      "que_dicen_las_fuentes": "Empresa socia de INMERSIVA XR.",
+      "fuentes": [
+        "https://inmersivaxr.com/miembros"
+      ],
+      "nota": "Falta revisar la web y buscar un proyecto fechado."
+    },
+    {
+      "nombre": "Immersive Pro",
+      "pais": "España",
+      "ciudad": "",
+      "estado": "candidato",
+      "web": "https://immersivepro.es",
+      "que_dicen_las_fuentes": "Empresa socia de INMERSIVA XR.",
+      "fuentes": [
+        "https://inmersivaxr.com/miembros"
+      ],
+      "nota": "Falta revisar la web y buscar un proyecto fechado."
+    },
+    {
+      "nombre": "Innoarea",
+      "pais": "España",
+      "ciudad": "",
+      "estado": "candidato",
+      "web": "https://www.innoarea.com",
+      "que_dicen_las_fuentes": "Empresa socia de INMERSIVA XR.",
+      "fuentes": [
+        "https://inmersivaxr.com/miembros"
+      ],
+      "nota": "Falta revisar la web y buscar un proyecto fechado."
+    },
+    {
+      "nombre": "Invelon",
+      "pais": "España",
+      "ciudad": "",
+      "estado": "candidato",
+      "web": "https://invelon.com",
+      "que_dicen_las_fuentes": "Empresa socia de INMERSIVA XR.",
+      "fuentes": [
+        "https://inmersivaxr.com/miembros"
+      ],
+      "nota": "Falta revisar la web y buscar un proyecto fechado."
+    },
+    {
+      "nombre": "Layers of Reality",
+      "pais": "España",
+      "ciudad": "",
+      "estado": "candidato",
+      "web": "https://layersofreality.com",
+      "que_dicen_las_fuentes": "Empresa socia de INMERSIVA XR.",
+      "fuentes": [
+        "https://inmersivaxr.com/miembros"
+      ],
+      "nota": "Falta revisar la web y buscar un proyecto fechado."
+    },
+    {
+      "nombre": "Madeinverse",
+      "pais": "España",
+      "ciudad": "",
+      "estado": "candidato",
+      "web": "https://madeinverse.com",
+      "que_dicen_las_fuentes": "Empresa socia de INMERSIVA XR.",
+      "fuentes": [
+        "https://inmersivaxr.com/miembros"
+      ],
+      "nota": "Falta revisar la web y buscar un proyecto fechado."
+    },
+    {
+      "nombre": "Many Worlds",
+      "pais": "España",
+      "ciudad": "",
+      "estado": "candidato",
+      "web": "https://many-worlds.es",
+      "que_dicen_las_fuentes": "Empresa socia de INMERSIVA XR.",
+      "fuentes": [
+        "https://inmersivaxr.com/miembros"
+      ],
+      "nota": "Falta revisar la web y buscar un proyecto fechado."
+    },
+    {
+      "nombre": "Nowarlab",
+      "pais": "España",
+      "ciudad": "",
+      "estado": "candidato",
+      "web": "https://www.nowarlab.com",
+      "que_dicen_las_fuentes": "Empresa socia de INMERSIVA XR.",
+      "fuentes": [
+        "https://inmersivaxr.com/miembros"
+      ],
+      "nota": "Falta revisar la web y buscar un proyecto fechado."
+    },
+    {
+      "nombre": "Quasar Dynamics",
+      "pais": "España",
+      "ciudad": "",
+      "estado": "candidato",
+      "web": "https://quasardynamics.com",
+      "que_dicen_las_fuentes": "Empresa socia de INMERSIVA XR.",
+      "fuentes": [
+        "https://inmersivaxr.com/miembros"
+      ],
+      "nota": "Falta revisar la web y buscar un proyecto fechado."
+    },
+    {
+      "nombre": "Rewoox",
+      "pais": "España",
+      "ciudad": "",
+      "estado": "candidato",
+      "web": "https://www.rewoox.es",
+      "que_dicen_las_fuentes": "Empresa socia de INMERSIVA XR.",
+      "fuentes": [
+        "https://inmersivaxr.com/miembros"
+      ],
+      "nota": "Falta revisar la web y buscar un proyecto fechado."
+    },
+    {
+      "nombre": "Things Happen",
+      "pais": "España",
+      "ciudad": "",
+      "estado": "candidato",
+      "web": "https://www.thingshappen.es",
+      "que_dicen_las_fuentes": "Empresa socia de INMERSIVA XR.",
+      "fuentes": [
+        "https://inmersivaxr.com/miembros"
+      ],
+      "nota": "Falta revisar la web y buscar un proyecto fechado."
+    },
+    {
+      "nombre": "Virtualon",
+      "pais": "España",
+      "ciudad": "",
+      "estado": "candidato",
+      "web": "https://virtualon.es",
+      "que_dicen_las_fuentes": "Empresa socia de INMERSIVA XR.",
+      "fuentes": [
+        "https://inmersivaxr.com/miembros"
+      ],
+      "nota": "Falta revisar la web y buscar un proyecto fechado."
+    },
+    {
+      "nombre": "Voson Engine",
+      "pais": "España",
+      "ciudad": "",
+      "estado": "candidato",
+      "web": "https://vosonengine.com",
+      "que_dicen_las_fuentes": "Empresa socia de INMERSIVA XR.",
+      "fuentes": [
+        "https://inmersivaxr.com/miembros"
+      ],
+      "nota": "Falta revisar la web y buscar un proyecto fechado."
+    },
+    {
+      "nombre": "Xperiencia Virtual",
+      "pais": "España",
+      "ciudad": "",
+      "estado": "candidato",
+      "web": "https://www.xperienciavirtual.es",
+      "que_dicen_las_fuentes": "Empresa socia de INMERSIVA XR.",
+      "fuentes": [
+        "https://inmersivaxr.com/miembros"
+      ],
+      "nota": "Falta revisar la web y buscar un proyecto fechado."
+    },
+    {
+      "nombre": "YBVR",
+      "pais": "España",
+      "ciudad": "",
+      "estado": "candidato",
+      "web": "https://www.ybvr.com",
+      "que_dicen_las_fuentes": "Empresa socia de INMERSIVA XR.",
+      "fuentes": [
+        "https://inmersivaxr.com/miembros"
+      ],
+      "nota": "Falta revisar la web y buscar un proyecto fechado."
     }
   ],
   "fuentes_para_seguir_buscando": [
     {
-      "nombre": "Premios INMERSIVA XR 2026: ceremonia el 26/11/2026 en Valencia; los finalistas son proyectos lanzados en 2025-2026",
+      "nombre": "Premios INMERSIVA XR 2026: ceremonia el 26/11/2026 en Valencia. Al 3/12 la página todavía no publica finalistas ni ganadores.",
       "url": "https://inmersivaxr.com/premios-inmersiva-xr-26"
     },
     {

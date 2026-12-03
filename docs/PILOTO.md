@@ -132,6 +132,16 @@ chat.
 
 Lo más nuevo arriba. Una entrada por semana.
 
+### 2026-12-03 — jueves, directorio
+
+- Primeros verificados fuera de España y Argentina: Fyware (San Luis Potosí, simuladores
+  de grúa para Gerdau Corsa), Inmersys (CDMX, montacargas en VR para Colgate, caso del
+  12/10/2026) y osoBorroso (Santiago, AR para Nescafé en 2025). Diez descartados de las
+  notas viejas: webs caídas, dominios en venta o sin trabajo XR. Se sumaron como
+  candidatos los 19 socios de INMERSIVA XR que no estaban. Total: 11 verificados,
+  15 descartados, 35 por revisar. Los finalistas de INMERSIVA 2026 siguen sin publicarse.
+  Las 40 fichas se corren a fin de diciembre.
+
 ### 2026-11-30 — rutina
 
 - **Números.** 28 días al 27/11: 137 clics, 39.356 impresiones, posición 9,0 (antes 36,
