@@ -25,7 +25,7 @@ El primer día de cada mes, cinco minutos:
 | Ago 2026 | — | recién publicada | 1.015 | 3 | ~20/día | Extensión publicada (19/8) y traducida al inglés (23/8). Catálogo abierto, AdSense afuera, RSL. |
 | Sep 2026 | 12 (al 30/9) | | 1.132 | 4 | | Nada: proyecto en pausa. El 22/9 todo el sitio salta de posición ~30 a ~12 sin cambios nuestros. |
 | Oct 2026 | 19 (al 24/10) | | 3.968 | 40 | | Retomado el 24/10: rutina semanal (`docs/PILOTO.md`), Search Console por API, el catálogo JSON publicado (daba 404) y la guía de limpieza de lentes corregida (26/10). Plan del directorio. |
-| Nov 2026 | | | | | | |
+| Nov 2026 | 15 (al 7/12, ficha pública) | | 52.671 | 172 | | Quest 3 vs 3S con tabla (3/11) y PS5 al día (9/11): las dos pasaron de posición ~14 a ~9 y juntas suman casi 50.000 impresiones en los 28 días al 4/12. Guías nuevas de regalos (17/11) y Quest 2 (23/11). Primeras fichas del directorio. |
 
 *Las celdas vacías no se inventan: se completan cuando hay dato.* Los números de
 Search Console son del **mes calendario**, no de "últimos 28 días": de junio a

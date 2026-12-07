@@ -132,6 +132,25 @@ chat.
 
 Lo más nuevo arriba. Una entrada por semana.
 
+### 2026-12-07 — rutina
+
+- **Números.** 28 días al 4/12: 207 clics, 64.465 impresiones, posición 8,6 (antes 44,
+  5.096 y 11,5). Última semana (28/11 al 4/12): 86 clics y 27.307 impresiones. Noviembre
+  completo: 172 clics y 52.671 impresiones (octubre: 40 y 3.968). Extensión: 15 usuarios.
+- **PS5, medido a las cuatro semanas.** De posición 13,5 a 8,5 y de 415 a 7.994
+  impresiones; 56 clics, la página que más clics trae. Segundo caso que confirma el
+  método, después de Quest 3 vs 3S.
+- **Batería de la Quest 3, reescrita (EN y ES).** 2.299 impresiones en posición 7,6 y
+  CTR 0,2%. Casi todas las consultas son "why does my quest 3 die so fast", y la página
+  (de julio, nunca tocada) no hablaba de la descarga en reposo, que es la mitad de esas
+  búsquedas. Nueva: respuesta primero con las cifras de Meta (2,2 h la 3, 2,5 h la 3S),
+  sección de descarga "apagada" (reposo vs apagado, temporizador), ajustes con la ruta
+  del menú, strap y cuidado. Título y descripción para esa intención; en español, para
+  "cuánto dura la batería". Se sacó el estilo viejo (rayas, "Let's start by validating",
+  cierre que resume). Se mira el 4/1.
+- **Mapa.** Noviembre en el gráfico; se sacó el pendiente de Canva (las portadas ya
+  están publicadas desde el 30/11).
+
 ### 2026-12-03 — jueves, directorio
 
 - Primeros verificados fuera de España y Argentina: Fyware (San Luis Potosí, simuladores
