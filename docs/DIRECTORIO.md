@@ -75,7 +75,12 @@ Los datos se publican también como archivo legible por máquina, como el catál
 ### Fase 0 — semilla (noviembre 2026)
 
 Las primeras 40 fichas verificadas en los cinco mercados más grandes: México, España,
-Colombia, Argentina y Chile. Se publica una página principal y una por país.
+Colombia, Argentina y Chile.
+
+**Corregido el 7/12/2026:** la página principal se publica en diciembre con las fichas
+verificadas que haya, sin esperar a las 40, para que el 1/3 se decida con más semanas de
+impresiones reales. Cada país tiene página propia recién cuando suma cinco estudios, para
+no publicar páginas con uno o dos.
 
 - **Solo en español.** Es una excepción a la regla del par EN/ES de
   `docs/OPERACIONES.md`, porque el público es hispanohablante. Brasil queda afuera por
@@ -85,7 +90,8 @@ Colombia, Argentina y Chile. Se publica una página principal y una por país.
 
 ### Fase 1 — medir sin pedir nada (diciembre 2026 a febrero 2027)
 
-Llegar a unas 100 fichas. Sumar páginas por uso ("realidad virtual para capacitación",
+Sumar fichas al ritmo que permita verificarlas bien. Se planeaba llegar a unas 100; al
+7/12/2026, el ritmo real (tres o cuatro por sesión) apunta a 50 o 60 para marzo. Sumar páginas por uso ("realidad virtual para capacitación",
 "realidad aumentada para eventos") solo donde haya al menos cinco estudios que las
 justifiquen. No se contacta a nadie.
 
@@ -95,9 +101,12 @@ en Search Console:
 - **Más de 1.000:** hay demanda. Se pasa a la fase 2.
 - **Entre 300 y 1.000:** hay algo. Se sigue ampliando, todavía sin contactar a nadie, y
   se vuelve a mirar en junio.
-- **Menos de 300, con 100 fichas publicadas:** la búsqueda no existe en el volumen que
+- **Menos de 300, con al menos 50 fichas publicadas** (decía 100; corregido el
+  7/12/2026, antes de tener ningún dato): la búsqueda no existe en el volumen que
   hace falta. El directorio queda publicado y mantenido, porque igual le sirve al
   dominio y a quien lo encuentre, pero no se invierte más.
+- **Menos de 300, con menos de 50 fichas:** no se concluye nada. Se sigue sumando sin
+  contactar a nadie y se vuelve a mirar en junio.
 
 ### Fase 2 — la relación (marzo a mayo 2027)
 

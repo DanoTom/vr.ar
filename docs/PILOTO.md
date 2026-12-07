@@ -14,6 +14,11 @@
   cambio bueno por semana que cinco apurados.
 - **El dominio se vende solo por US$ 20.000 o más.** Está a nombre de Daniel y vence el
   **13/01/2027**.
+- **Si el sitio genera más de US$ 500 por mes de forma recurrente** (promociones pagas,
+  anunciantes o acuerdos comerciales), la venta pasa a revisión: el sentido de vender, el
+  precio y las condiciones. No se descarta, se reevalúa, porque sería la señal de que el
+  proyecto puede sostenerse solo (Daniel, 7/12/2026). "Recurrente" se toma como tres
+  meses seguidos por encima de ese número.
 - **Sin publicidad**, desde agosto de 2026.
 
 ## La rutina de cada lunes
@@ -64,10 +69,11 @@ lunes siempre pierde contra las guías. Es una tarea programada aparte ("vr.ar
 directorio jueves", 8:39 hora de Argentina) que se desactiva sola después del
 26/02/2027.
 
-- **Un solo foco: el directorio.** No se tocan guías ni el sitio, salvo los datos del
-  directorio, y no se contacta a nadie.
-- **Meta:** unas 100 fichas verificadas antes de la decisión del 1/3/2027
-  (`docs/DIRECTORIO.md`).
+- **Un solo foco: el directorio.** No se tocan guías ni el resto del sitio, salvo los
+  datos y las páginas del directorio, y no se contacta a nadie.
+- **Meta:** todas las fichas que se puedan verificar bien antes de la decisión del
+  1/3/2027 (`docs/DIRECTORIO.md`). Al ritmo de diciembre, unas 50 o 60; la meta de 100
+  quedó corta de tiempo y se corrigió el 7/12.
 - **Cómo:** buscar fuentes con proyectos fechados (premios, festivales, asociaciones;
   prioridad México, Colombia y Chile), revisar la web de cada estudio y registrar en
   `data/estudios-xr/candidatos.json` los verificados, descartados y pendientes, con su
@@ -96,8 +102,11 @@ directorio jueves", 8:39 hora de Argentina) que se desactiva sola después del
 | Desde el 1/12/2026 | Recordarle a Daniel que renueve el dominio antes del 13/01/2027. Mientras corre el período de gracia, NIC no permite transferirlo: si hay una venta en curso, es crítico. |
 | Hecho en parte el 30/11 (ver bitácora) | **Imágenes con Canva** (pedido de Daniel del 28/11): probar el flujo con la portada de la guía de regalos, usando el prompt del brief 6 de `docs/BRIEFS.md`, y después con la de la Quest 2. Si funciona, toda guía nueva sale con portada propia. Flujo: generar en 3:2 con `generate-image` (Daniel pidió que el prompt lo escriba el asistente) → bajar el archivo → JPG de 1536×1024 y menos de 200 KB (OPERACIONES §3) → usarla como portada, `og:image` y en el JSON-LD. Sin logos ni texto en la imagen. Si la imagen no se puede bajar directo, probar armar un diseño con ella y exportarlo; si tampoco, avisarle a Daniel. |
 | Hecho el 30/11 | Actualizar los precios de la guía de regalos con las ofertas reales de Black Friday (27/11). Revisar con `node tools/gsc-inspect.mjs --sitemaps <url>` si Google ya indexó la guía de regalos y la de la Quest 2. |
-| Cuando haya una semana libre | **Catálogo:** distinguir los juegos que no corren en la Quest 2. Hoy el catálogo marca todo como "Quest", y la extensión le puede decir a un dueño de Quest 2 que le anda un juego que es solo para Quest 3 y 3S (Batman: Arkham Shadow, por ejemplo). Hay que revisar los 90 juegos uno por uno. |
+| Jueves 10/12/2026 | **Directorio en línea, versión mínima.** Una sola página en español con las fichas verificadas, ordenadas por país dentro de la misma página. Página propia por país recién cuando un país sume cinco estudios. Con su archivo de datos legible por máquina, en el sitemap y enlazada desde el sitio. Si el 10/12 no alcanza, se termina el lunes 14. |
+| Lunes 28/12/2026 | **Quest 3 vs 3S: selector "¿3 o 3S?"** dentro de la guía, en inglés y español: tres o cuatro preguntas con la lógica del Finder que terminan en una recomendación. Es lo que no tiene ninguno de los primeros resultados. Con título y descripción revisados. Se mide el 25/1. No se promete que suba la posición; sí que la página sea más útil que las de arriba. |
 | Enero 2027 | Renovar las guías "(2026)" (OPERACIONES §7). |
+| Enero 2027 | **Antes de decidir sobre afiliados:** medir cuánta gente hace clic en los botones de compra que ya tienen las guías, sin monetizar nada. Cómo medirlo se resuelve sin tocar Cloudflare; si no hay forma, se le pregunta a Daniel. Con ese número se comparan los dos caminos el 1/3. |
+| Congelado el 7/12/2026 | **Extensión de Chrome:** sigue publicada y andando, pero no se le dedica más tiempo (15 usuarios). Se descarta revisar los 90 juegos del catálogo para separar la Quest 2 de la Quest 3; solo se corrige un error puntual si alguien lo reporta. |
 
 ## Novedades y contenido nuevo
 
@@ -112,8 +121,8 @@ Cola, en orden (máximo dos pares nuevos por mes):
 |---|---|---|
 | Hecha el 23/11/2026 | **Qué pasa con la Quest 2** (y si conviene comprarla usada) | Meta cerró las funciones nuevas: la última actualización con funciones, v2.13, sale entre enero y marzo de 2027, y las de seguridad siguen hasta diciembre de 2027. Los juegos instalados siguen andando; desde diciembre de 2027 no se publican apps nuevas para ella. Mucha gente en Latinoamérica tiene una o la compra usada, y la confusión ("ya no tiene soporte") es grande. Fuentes: páginas de ayuda y de seguridad de Meta y su blog de desarrolladores. |
 | Hecha el 17/11/2026 | **Qué visor regalar** (brief 6 de `docs/BRIEFS.md`) | Black Friday y Navidad. Es la única guía del año con temporada. |
-| Diciembre 2026 | **Anteojos inteligentes en español:** cuáles hay, qué hacen y cuáles llegan a Latinoamérica | Es donde crece el mercado (los visores caen y los anteojos suben), y el dominio dice "AR". |
-| Febrero o marzo 2027 | **Meta VR Glasses** | Salen en la primavera boreal de 2027. Primero la guía, después el quiz. |
+| Diciembre 2026 | **Anteojos inteligentes en español:** cuáles hay, qué hacen y cuáles llegan a Latinoamérica | Es donde crece el mercado (los visores caen y los anteojos suben), y el dominio dice "AR". **Solo en español:** excepción a la regla del par, aprobada el 7/12, porque el ángulo (qué llega a Latinoamérica) no tiene lector en inglés. |
+| Febrero o marzo 2027 | **Meta VR Glasses** | Salen en la primavera boreal de 2027. Primero la guía, después el quiz. **En inglés y español:** es donde el esfuerzo bilingüe en AR rinde, porque se puede llegar antes que los sitios grandes. |
 
 ## Accesos
 
@@ -131,6 +140,28 @@ chat.
 ## Bitácora
 
 Lo más nuevo arriba. Una entrada por semana.
+
+### 2026-12-07 (más tarde) — lectura externa y ajustes al plan
+
+- Daniel compartió un análisis de Gemini sobre el plan y los datos de Search Console. Sus
+  números se verificaron por API y están bien (91% de impresiones en `/guides/`, 68%
+  móvil, 8,5% de impresiones hispanas pero 23% de los clics). Daniel aprobó los ajustes
+  que salieron de discutirlo, para trabajarlos lunes y jueves:
+  - Directorio en línea en versión mínima el 10/12, sin esperar a las 40 fichas, para
+    que el 1/3 se decida con impresiones reales. Criterio corregido en `DIRECTORIO.md`.
+  - Selector "¿3 o 3S?" en la guía de Quest 3 vs 3S el 28/12.
+  - Afiliados: primero medir los clics en los botones de compra (enero), sin monetizar.
+    A este volumen darían pocos dólares por mes, y Amazon cierra las cuentas nuevas sin
+    3 ventas en 180 días.
+  - Extensión congelada; se descarta la revisión de los 90 juegos.
+  - Anteojos inteligentes solo en español (excepción); Meta VR Glasses en par.
+  - Nueva regla de Daniel sobre la venta: con más de US$ 500 por mes recurrentes, la
+    venta pasa a revisión (ver "Decisiones vigentes").
+- Riesgo anotado: dos páginas (Quest 3 vs 3S y PS5) concentran el 73% de las
+  impresiones. El salto del 22/9 llegó sin cambios nuestros y una actualización de
+  Google se lo puede llevar igual.
+- Lo que no se tomó: medir el Finder por el CTR de la home. "vr finder" es una búsqueda
+  por nombre, y esas siempre tienen CTR alto.
 
 ### 2026-12-07 — rutina
 
