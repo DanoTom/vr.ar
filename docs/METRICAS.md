@@ -39,6 +39,19 @@ El salto del 22/9 se ve mejor por mes que por número suelto: de un mes antes a 
 después, los clics pasaron de 2 a 29, la posición media de 43 a 12, y las impresiones
 en las funciones de IA de Google de 19 a 356.
 
+## Enlaces de otros sitios
+
+La API de Search Console no da este dato: Daniel exporta el informe de Enlaces cada tres
+meses. Lo que cuenta es la última fila: sitios que enlazan porque citan algo nuestro.
+
+**Línea de base, 9/12/2026:** 89 páginas de 24 dominios, en tres grupos.
+
+| Grupo | Dominios | Qué son |
+|---|---|---|
+| Difusión propia | Reddit (posts de Daniel de febrero y junio de 2026: r/virtualreality, r/OculusQuest, r/VRGaming, r/SteamVR, r/Pimax), Product Hunt, Chrome Web Store, directorios de herramientas (automatool, techbasedirectory, extpose, chrome-stats) | Sirven para que la gente llegue, pero casi todos son enlaces que Google no cuenta como voto. |
+| Accidentales | Unos 15: sitios coreanos (concursos, una universidad, foros), dos filipinos de 2019 y 2023, perfiles de X | Escriben "VR.AR" como sigla y la página lo convierte en enlace. No tienen nada que ver con el sitio. |
+| **Citas editoriales** | **0** | Ningún medio, blog o sitio cita una guía, el Finder o el catálogo. Es la señal que falta para pasar del puesto 9. |
+
 ## Qué significa cada resultado en noviembre
 
 Esto se decide **ahora**, no en noviembre, para no interpretar los números a

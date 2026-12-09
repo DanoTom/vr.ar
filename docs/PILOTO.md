@@ -10,8 +10,17 @@
 
 - **Publicar directo a `main`** el trabajo verificado (OPERACIONES §4), con el estilo de
   `docs/ESTILO.md`.
-- **Cautela antes que velocidad.** El proyecto no es central y hay tiempo. Vale más un
-  cambio bueno por semana que cinco apurados.
+- **Cautela en la calidad, no en el ritmo.** Vale más un cambio bueno que cinco apurados.
+  Desde el 9/12/2026 el proyecto deja de ser secundario: Daniel le dedica dos o tres
+  horas por semana, con horizonte de un par de años, y se encarga de lo que necesita a
+  una persona real (mandar correos, publicar en comunidades con su cuenta, decidir las
+  piezas grandes). Las sesiones de lunes y jueves se aprovechan a fondo.
+- **La meta del sitio** (9/12/2026): estar en el top 3 de los grupos de búsquedas donde
+  ya competimos (comparaciones, compatibilidad, problemas comunes), en inglés y español,
+  y ser la referencia en anteojos inteligentes cuando esa ola llegue. No se persiguen
+  términos genéricos como "realidad virtual": son informativos, los responde la IA de
+  Google y valen poco. Lo que sube todo son los enlaces de otros sitios, y esos se ganan
+  con herramientas y datos propios.
 - **El dominio se vende solo por US$ 20.000 o más.** Está a nombre de Daniel y vence el
   **13/01/2027**.
 - **Si el sitio genera más de US$ 500 por mes de forma recurrente** (promociones pagas,
@@ -107,6 +116,8 @@ directorio jueves", 8:39 hora de Argentina) que se desactiva sola después del
 | Enero 2027 | Renovar las guías "(2026)" (OPERACIONES §7). |
 | Enero 2027 | **Antes de decidir sobre afiliados:** medir cuánta gente hace clic en los botones de compra que ya tienen las guías, sin monetizar nada. Cómo medirlo se resuelve sin tocar Cloudflare; si no hay forma, se le pregunta a Daniel. Con ese número se comparan los dos caminos el 1/3. |
 | Congelado el 7/12/2026 | **Extensión de Chrome:** sigue publicada y andando, pero no se le dedica más tiempo (15 usuarios). Se descarta revisar los 90 juegos del catálogo para separar la Quest 2 de la Quest 3; solo se corrige un error puntual si alguien lo reporta. |
+| Cada tres meses (próximo: marzo 2027) | Pedirle a Daniel el export de **Enlaces** de Search Console (la API no lo da) y compararlo con la línea de base del 9/12 en `docs/METRICAS.md`. |
+| Abril 2027 | **Informe de estudios XR en Iberoamérica**, con los datos del directorio (por ejemplo, cuántos de los estudios que aparecen en notas y listados ya no existen o no hacen XR). Es la primera prueba de distribución: el asistente arma la lista y los borradores, Daniel manda unos 30 correos a medios, newsletters y universidades. **Criterio fijado antes:** si salen al menos cinco enlaces o menciones reales en seis semanas, la distribución funciona y se repite con cada pieza grande; si no, se cambia el enfoque antes de invertir más. |
 
 ## Novedades y contenido nuevo
 
@@ -121,8 +132,11 @@ Cola, en orden (máximo dos pares nuevos por mes):
 |---|---|---|
 | Hecha el 23/11/2026 | **Qué pasa con la Quest 2** (y si conviene comprarla usada) | Meta cerró las funciones nuevas: la última actualización con funciones, v2.13, sale entre enero y marzo de 2027, y las de seguridad siguen hasta diciembre de 2027. Los juegos instalados siguen andando; desde diciembre de 2027 no se publican apps nuevas para ella. Mucha gente en Latinoamérica tiene una o la compra usada, y la confusión ("ya no tiene soporte") es grande. Fuentes: páginas de ayuda y de seguridad de Meta y su blog de desarrolladores. |
 | Hecha el 17/11/2026 | **Qué visor regalar** (brief 6 de `docs/BRIEFS.md`) | Black Friday y Navidad. Es la única guía del año con temporada. |
-| Diciembre 2026 | **Anteojos inteligentes en español:** cuáles hay, qué hacen y cuáles llegan a Latinoamérica | Es donde crece el mercado (los visores caen y los anteojos suben), y el dominio dice "AR". **Solo en español:** excepción a la regla del par, aprobada el 7/12, porque el ángulo (qué llega a Latinoamérica) no tiene lector en inglés. |
-| Febrero o marzo 2027 | **Meta VR Glasses** | Salen en la primavera boreal de 2027. Primero la guía, después el quiz. **En inglés y español:** es donde el esfuerzo bilingüe en AR rinde, porque se puede llegar antes que los sitios grandes. |
+| Lunes 14/12/2026 | **Qué tipo de anteojos inteligentes te conviene**, en inglés y español | Los tres tipos (sin pantalla, con pantalla virtual grande, con pantalla en el lente), qué hace cada uno, precios con fecha y, en español, qué llega a Latinoamérica. Base de toda la sección. Reemplaza la guía solo en español: la excepción del 7/12 quedó sin efecto el 9/12. Con portada de Canva. |
+| Diciembre 2026 y enero 2027 | **Datos abiertos de anteojos** (`data/`, como el catálogo de juegos) | Unos 15 modelos con especificaciones del fabricante, precio con fecha, peso, compatibilidad y países donde se venden. Base del finder y algo que otros pueden citar. No cuenta como par de guías. |
+| Febrero 2027 | **Finder de anteojos**, en inglés y español | No encontramos ninguno independiente (9/12). Reutiliza el motor del VR Finder. **Antes de construirlo, Daniel revisa las preguntas y la lógica.** |
+| Febrero 2027, antes del lanzamiento | **Meta VR Glasses** | Salen en la primavera boreal de 2027 (unos US$ 1.300). Son un visor de VR con forma de anteojos: el puente entre las dos secciones. **En inglés y español**, enlazada con el finder. |
+| Después | Comparaciones entre modelos de anteojos | Según lo que muestre Search Console. |
 
 ## Accesos
 
@@ -140,6 +154,22 @@ chat.
 ## Bitácora
 
 Lo más nuevo arriba. Una entrada por semana.
+
+### 2026-12-09 — rumbo a largo plazo
+
+- Charla con Daniel sobre un escenario de crecimiento que planteó Gemini (llegar al
+  top 5 de "realidad virtual"). Se verificó en Search Console: en "realidad virtual" no
+  aparecemos, "vr ar" está en posición 38 y "vr" en 21; "vr finder" tiene 124
+  impresiones en posición 3,8. Se descartó esa meta y se fijó otra (ver "Decisiones
+  vigentes"). Se tomaron de Gemini los enlaces como señal que falta, las herramientas
+  que la IA no puede reemplazar, la ola de los anteojos y el informe con datos propios.
+  No se tomó la base de datos de especificaciones de visores: VRCompare y RTINGS ya la
+  cubren en inglés.
+- Daniel se compromete a dos o tres horas por semana y a mandar los correos. Los
+  anteojos se adelantan: guía base el 14/12, datos abiertos, finder en febrero. Informe
+  de estudios XR en abril como primera prueba de distribución.
+- **Línea de base de enlaces** (export de Daniel del 9/12): 89 páginas de 24 dominios,
+  ninguna de un sitio que cite nuestro contenido. Detalle en `docs/METRICAS.md`.
 
 ### 2026-12-07 (más tarde) — lectura externa y ajustes al plan
 
