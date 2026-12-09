@@ -29,6 +29,10 @@
   proyecto puede sostenerse solo (Daniel, 7/12/2026). "Recurrente" se toma como tres
   meses seguidos por encima de ese número.
 - **Sin publicidad**, desde agosto de 2026.
+- **Dos géneros y una firma** (9/12/2026): las guías siguen como hasta ahora; las piezas
+  hechas para que las citen (informe anual, guías base de sección, análisis) salen
+  firmadas como **Dano**, con la pasada final de Daniel. Reglas en `docs/ESTILO.md`.
+  Daniel no tiene visor ni anteojos; avisa si consigue alguno.
 
 ## La rutina de cada lunes
 
@@ -154,6 +158,14 @@ chat.
 ## Bitácora
 
 Lo más nuevo arriba. Una entrada por semana.
+
+### 2026-12-09 (más tarde) — estilo
+
+- Daniel compartió la guía de escritura de su newsletter. Se sumaron a `ESTILO.md` el
+  dato que sorprenda, la consecuencia en vez del adjetivo, la incertidumbre una vez, dos
+  muletillas nuevas y una sección para las piezas que buscan ser citadas, firmadas como
+  "Dano". No se tomaron para las guías la entrada por escena, el cierre abierto, el
+  "nos" ni la prosa antes que listas: demoran la respuesta a quien llega desde Google.
 
 ### 2026-12-09 — rumbo a largo plazo
 
