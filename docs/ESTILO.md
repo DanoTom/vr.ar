@@ -108,6 +108,12 @@ reglas (adaptadas de la guía de escritura del newsletter de Daniel, 9/12/2026):
 - **El cierre puede quedar abierto:** una consecuencia que el lector no había pensado.
   Nunca moraleja, futurismo vacío ni resumen.
 
+**Recursos, no fórmula** (Daniel, 9/12/2026). Nada de esto se aplica igual en cada
+pieza. Si todas arrancan con un dato fuerte y cierran con una pregunta, el molde se nota
+tanto como una muletilla. Cambiar la forma de entrar, de ordenar y de cerrar también es
+señal de que hay una persona detrás. Vale para las guías: no todas tienen que verse
+iguales.
+
 **Cómo se hacen.** Antes del borrador se acuerda con Daniel el ángulo, la entrada y el
 dato central. El asistente investiga, verifica y escribe; Daniel hace la pasada final
 en su voz, y esa pasada manda. El asistente revisa sus cambios como decisiones y avisa
