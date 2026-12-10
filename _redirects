@@ -1,0 +1,8 @@
+# Redirecciones permanentes de Cloudflare Pages (se publica con el sitio).
+# Direcciones viejas que Google todavía pide. Formato: origen destino código.
+
+# La guía Quest 3 vs 3S se llamaba meta-quest-3-vs-quest-3s hasta el 17/6/2026.
+/guides/meta-quest-3-vs-quest-3s       /guides/quest-3-vs-quest-3s  301
+/guides/meta-quest-3-vs-quest-3s.html  /guides/quest-3-vs-quest-3s  301
+/guias/meta-quest-3-vs-quest-3s        /guias/quest-3-vs-quest-3s   301
+/guias/meta-quest-3-vs-quest-3s.html   /guias/quest-3-vs-quest-3s   301
