@@ -209,8 +209,8 @@ Lo más nuevo arriba. Una entrada por semana.
   `license.xml`, `llms.txt` y `tools/gen-catalog.mjs`. Los avisos del martes salen
   desde dano@vr.ar. Una sola casilla, sin "hola@", para no atarla a un idioma.
   Segunda prueba del 10/12 a Gmail, con DKIM ya activado en Zoho: SPF, DKIM
-  (`d=vr.ar`, selector `zmail`) y DMARC pasan. Falta confirmar que entra un correo de
-  afuera.
+  (`d=vr.ar`, selector `zmail`) y DMARC pasan. La respuesta desde Gmail también
+  entró. El correo del sitio queda andando en las dos direcciones.
 
 ### 2026-12-09 (más tarde) — estilo
 
