@@ -159,6 +159,29 @@ chat.
 
 Lo más nuevo arriba. Una entrada por semana.
 
+### 2026-12-10 — jueves, directorio en línea
+
+- **Publicado** https://vr.ar/estudios-xr/ con las 11 fichas verificadas (España 7,
+  México 2, Argentina 1, Chile 1). Datos abiertos en /data/estudios-xr.json (CC BY 4.0),
+  en el sitemap, `llms.txt`, `robots.txt` y `license.xml`, y enlazado desde el hub de
+  guías en español. No desde la home en español: `es/index.html` sale de
+  `tools/gen-es-home.js` y una edición a mano se pierde. Si hace falta, va al pie de
+  `index.html` con su traducción, un lunes.
+- Las fichas y el JSON-LD se arman con `node tools/gen-directorio.mjs` a partir del JSON.
+  Para sumar un estudio: editar `data/estudios-xr.json`, correrlo y revisar el diff.
+  `candidatos.json` sigue siendo la lista de trabajo, sin publicar.
+- Hoy no hubo verificaciones nuevas, la sesión fue para la página. Se sumaron las
+  ciudades de seis estudios españoles. Los finalistas de INMERSIVA 2026 siguen sin
+  publicarse al 10/12.
+- España ya tiene siete y por la regla le toca página propia. No la hago todavía: hoy
+  repetiría las mismas fichas de la principal. Va cuando la principal crezca.
+- La página ofrece el correo del sitio para corregir una ficha o proponer un estudio.
+  Pueden llegar correos de estudios: se responden, pero no se contacta a nadie.
+- Para el 1/3 se miden las impresiones de /estudios-xr/ desde hoy.
+- Visto de paso, fuera del alcance del jueves: `about.html` dice que el sitio se
+  sostiene "con comisiones de afiliado y con publicidad", y no hay publicidad. Queda
+  para un lunes.
+
 ### 2026-12-09 (más tarde) — estilo
 
 - Daniel compartió la guía de escritura de su newsletter. Se sumaron a `ESTILO.md` el
