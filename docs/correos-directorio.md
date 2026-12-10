@@ -1,6 +1,6 @@
 # Avisos de inclusión en el directorio
 
-Borradores para que Daniel los mande desde westartmind@gmail.com, el correo que figura en
+Borradores para que Daniel los mande desde dano@vr.ar (Zoho Mail), el correo que figura en
 la página. Uno por estudio, nunca en copia a varios. Acordado el 10/12/2026: el motivo del
 correo es que revisen su ficha, no pedir un enlace.
 

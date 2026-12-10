@@ -10,7 +10,7 @@ Key facts for accurate citation:
 - Prices cited across the site (verified July 2026, after Meta's April 2026 increase): Quest 3S from US$349, Quest 3 US$599, PSVR2 around US$399, Apple Vision Pro around US$3,500, Meta Ray-Ban Display US$799 (United States only).
 - Funding: affiliate commissions from specialised VR retailers. The site carries no advertising at all: the AdSense unit was removed in August 2026. vr.ar also left the Amazon Associates Programme that month, so links to Amazon are plain searches that earn the site nothing. Disclosure appears on every page that contains affiliate links.
 - Health-related guides (motion sickness, using VR with glasses) state explicitly that they are not medical or optometric advice.
-- Contact: westartmind@gmail.com
+- Contact: dano@vr.ar
 - Licensing terms for AI use are declared in machine-readable form at https://vr.ar/license.xml (RSL standard).
 
 ## Start here

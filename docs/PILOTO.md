@@ -202,6 +202,12 @@ Lo más nuevo arriba. Una entrada por semana.
   enlace. Los 11 quedaron listos hoy en `docs/correos-directorio.md` (9 con correo
   público, DeuSens y Ludus por formulario) y Daniel los manda el martes 15/12. Cambio
   anotado en `docs/DIRECTORIO.md`.
+- **Correo del sitio: dano@vr.ar.** Daniel abrió Zoho Mail (plan gratis) y cargó los
+  registros en Cloudflare: tres MX de Zoho, SPF `include:zohomail.com`, DKIM con
+  selector `zmail` y la verificación. El DMARC `p=reject` quedó como estaba. Se
+  reemplazó westartmind@gmail.com por dano@vr.ar en todo el sitio, los datos abiertos,
+  `license.xml`, `llms.txt` y `tools/gen-catalog.mjs`. Los avisos del martes salen
+  desde dano@vr.ar. Una sola casilla, sin "hola@", para no atarla a un idioma.
 
 ### 2026-12-09 (más tarde) — estilo
 

@@ -71,7 +71,7 @@ const json = {
   updated: TODAY,
   license: 'https://creativecommons.org/licenses/by/4.0/',
   attribution: 'vr.ar — https://vr.ar',
-  publisher: { name: 'vr.ar', url: 'https://vr.ar', email: 'westartmind@gmail.com' },
+  publisher: { name: 'vr.ar', url: 'https://vr.ar', email: 'dano@vr.ar' },
   method:
     'Each game was checked store by store against the official listings. A platform ' +
     'appears in available_on or not_available_on only when it was verified; ' +
@@ -111,7 +111,7 @@ const T = {
              ['unk', 'Todavía no lo verificamos']],
     verdicts: { yes: 'Sí', pc: 'Con PC', no: 'No', unknown: 'Sin datos' },
     useTitle: 'Usar estos datos',
-    use: `El catálogo completo está publicado como archivo abierto en <a href="/data/vr-games.json">/data/vr-games.json</a>, bajo licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>: se puede usar, citar y redistribuir mencionando a vr.ar. Si encontrás un dato equivocado, escribinos a <a href="mailto:westartmind@gmail.com">westartmind@gmail.com</a> y lo corregimos.`,
+    use: `El catálogo completo está publicado como archivo abierto en <a href="/data/vr-games.json">/data/vr-games.json</a>, bajo licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>: se puede usar, citar y redistribuir mencionando a vr.ar. Si encontrás un dato equivocado, escribinos a <a href="mailto:dano@vr.ar">dano@vr.ar</a> y lo corregimos.`,
     ctaTitle: '¿Lo querés mientras navegás?',
     ctaText: 'Nuestra extensión de Chrome usa este mismo catálogo y te avisa sobre las páginas que mencionan un juego.',
     ctaBtn: 'Ver la extensión →', ctaHref: 'extension.html',
@@ -134,7 +134,7 @@ const T = {
              ['unk', 'Not verified yet']],
     verdicts: { yes: 'Yes', pc: 'With a PC', no: 'No', unknown: 'No data' },
     useTitle: 'Using this data',
-    use: `The full catalogue is published as an open file at <a href="/data/vr-games.json">/data/vr-games.json</a>, under a <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> licence: use it, cite it and redistribute it with attribution to vr.ar. If you spot a wrong entry, write to <a href="mailto:westartmind@gmail.com">westartmind@gmail.com</a> and we'll fix it.`,
+    use: `The full catalogue is published as an open file at <a href="/data/vr-games.json">/data/vr-games.json</a>, under a <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> licence: use it, cite it and redistribute it with attribution to vr.ar. If you spot a wrong entry, write to <a href="mailto:dano@vr.ar">dano@vr.ar</a> and we'll fix it.`,
     ctaTitle: 'Want this while you browse?',
     ctaText: 'Our Chrome extension uses this same catalogue and tells you on the pages that mention a game.',
     ctaBtn: 'See the extension →', ctaHref: 'chrome-extension.html',
