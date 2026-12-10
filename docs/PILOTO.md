@@ -181,6 +181,17 @@ Lo más nuevo arriba. Una entrada por semana.
 - Visto de paso, fuera del alcance del jueves: `about.html` dice que el sitio se
   sostiene "con comisiones de afiliado y con publicidad", y no hay publicidad. Queda
   para un lunes.
+- **Aviso de indexación de Search Console** (Daniel mandó el informe de cobertura):
+  42 indexadas y 55 sin indexar al 6/12. De las 45 URLs del sitemap, 41 indexadas;
+  sin indexar están /estudios-xr/ (nueva) y tres guías "rastreadas, sin indexar", con
+  el último rastreo en agosto y septiembre: `guides/what-you-need-for-pcvr`,
+  `guias/que-es-la-realidad-aumentada` y `guias/como-conectar-quest-3-pc-sin-cable`.
+  Las 41 "con redirección" son las versiones `.html` de cada página, porque los
+  enlaces internos llevan `.html` y Cloudflare las redirige (308) a la URL limpia. No
+  es un error. Dos de los cinco 404 eran las URLs viejas de Quest 3 vs 3S (renombrada
+  el 17/6): ahora redirigen con `_redirects` (301). Los dos noindex son /404 y
+  /extension-privacidad, a propósito. Faltan las URLs de los otros tres 404 y del 5xx:
+  la API no las da, Daniel las ve en el informe.
 
 ### 2026-12-09 (más tarde) — estilo
 
