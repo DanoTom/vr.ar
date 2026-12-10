@@ -42,11 +42,14 @@ jobs:
           # robots.txt, license.xml, llms.txt y las páginas del catálogo.
           mkdir -p _site/data
           cp data/vr-games.json _site/data/
+          cp data/estudios-xr.json _site/data/
           echo "Archivos a publicar: $(find _site -type f | wc -l)"
           echo "Páginas HTML: $(find _site -name '*.html' | wc -l)"
           # Comprobación mínima: si falta la home, algo salió muy mal.
           test -f _site/index.html
           test -f _site/data/vr-games.json
+          test -f _site/data/estudios-xr.json
+          test -f _site/estudios-xr/index.html
 
       - name: Proyectos de Pages disponibles (diagnóstico)
         continue-on-error: true

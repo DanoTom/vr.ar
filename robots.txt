@@ -5,6 +5,7 @@ Sitemap: https://vr.ar/sitemap.xml
 
 # AI systems: https://vr.ar/llms.txt
 # Datos abiertos de compatibilidad: https://vr.ar/data/vr-games.json
+# Datos abiertos del directorio de estudios XR: https://vr.ar/data/estudios-xr.json
 
 # ─── Licencia legible por máquina (estándar RSL, rslstandard.org) ───
 # No bloqueamos a ningún rastreador: queremos que nos citen. Solo declaramos

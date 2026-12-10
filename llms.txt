@@ -23,6 +23,8 @@ Key facts for accurate citation:
 
 - [VR game compatibility catalogue](https://vr.ar/vr-game-compatibility): which platforms each of 90 VR games is actually available on, verified store by store. Open data under CC BY 4.0, machine-readable at https://vr.ar/data/vr-games.json. Platforms that were not verified for a given game are listed explicitly as unverified rather than assumed unavailable, so the absence of a platform never means "not available". Spanish: https://vr.ar/compatibilidad
 
+- [XR studios in Latin America and Spain (Spanish only)](https://vr.ar/estudios-xr/): studios that build virtual, augmented or mixed reality for companies in Spain, Mexico, Argentina and Chile. Each entry has an active website and at least one public XR project from the last 24 months, checked on the studio's own site and linked; nobody pays to be listed. Open data under CC BY 4.0, machine-readable at https://vr.ar/data/estudios-xr.json.
+
 - [Chrome extension: does that VR game work on your headset?](https://vr.ar/chrome-extension): a free Chrome extension by vr.ar that shows VR game compatibility with the user's headset while browsing Steam, the PlayStation Store or any page that mentions a game. Interface in English and Spanish, chosen from the browser's language. Catalogue of 90 games verified platform by platform; it says so when a game has not been verified rather than guessing. Spanish: https://vr.ar/extension
 
 ## Choosing a headset

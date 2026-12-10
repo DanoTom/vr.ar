@@ -4,13 +4,24 @@
   Licensing, rslstandard.org). Declara cómo puede usarse este contenido para
   desarrollar o alimentar sistemas de IA.
 
-  El criterio: el catálogo de compatibilidad es abierto y solo pedimos
-  atribución, porque queremos que se use y se cite. El resto del contenido
+  El criterio: el catálogo de compatibilidad y el directorio de estudios XR
+  son abiertos y solo pedimos atribución, porque queremos que se usen y se
+  citen. El resto del contenido
   editorial se puede usar con atribución para responder preguntas; para
   entrenar modelos pedimos que nos escriban.
 -->
 <rsl xmlns="https://rslstandard.org/rsl">
   <content url="https://vr.ar/data/vr-games.json">
+    <license>
+      <permits type="usage">all</permits>
+      <permits type="user">all</permits>
+      <payment type="attribution">
+        <standard>https://creativecommons.org/licenses/by/4.0/</standard>
+      </payment>
+    </license>
+  </content>
+
+  <content url="https://vr.ar/data/estudios-xr.json">
     <license>
       <permits type="usage">all</permits>
       <permits type="user">all</permits>

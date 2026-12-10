@@ -1,0 +1,193 @@
+{
+  "name": "vr.ar — Estudios de realidad virtual y aumentada en Latinoamérica y España",
+  "description": "Estudios que hacen realidad virtual, aumentada o mixta a medida para empresas, cada uno con al menos un proyecto público de los últimos 24 meses comprobado en su web. Solo datos que cada empresa publica.",
+  "homepage": "https://vr.ar/estudios-xr/",
+  "version": "2026-12-10",
+  "updated": "2026-12-10",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "vr.ar — https://vr.ar",
+  "publisher": {
+    "name": "vr.ar",
+    "url": "https://vr.ar",
+    "email": "westartmind@gmail.com"
+  },
+  "method": "Para entrar, un estudio necesita una web activa y al menos un proyecto XR público de los últimos 24 meses, comprobado en su propia web o en una fuente pública enlazada. Nadie paga por figurar. Cada ficha se revisa al menos dos veces por año; verificado_el es la fecha de la última revisión.",
+  "estudios": [
+    {
+      "id": "deusens",
+      "nombre": "DeuSens",
+      "pais": "España",
+      "ciudad": "Zaragoza, Valencia, Barcelona y Madrid",
+      "web": "https://deusens.com",
+      "descripcion": "Realidad virtual y aumentada, instalaciones digitales, videojuegos e inteligencia artificial generativa para marcas. Trabaja desde 2014.",
+      "sectores": ["marcas", "instalaciones", "proyectos sociales"],
+      "proyecto": {
+        "nombre": "El Circo Wines AI, con inteligencia artificial generativa",
+        "url": "https://deusens.com/es/portfolio/ia-generativa-grandes-vinos-el-circo",
+        "evidencia": "Empresa XR del año en los Premios INMERSIVA XR 2025, con tres proyectos finalistas.",
+        "fuente": "https://inmersivaxr.com/premios-inmersiva-xr-25"
+      },
+      "verificado_el": "2026-11-17"
+    },
+    {
+      "id": "futura-space",
+      "nombre": "Futura Space",
+      "pais": "España",
+      "ciudad": null,
+      "web": "https://www.futura.space",
+      "descripcion": "Experiencias XR para varios usuarios a la vez, instalaciones interactivas que responden al movimiento y 3D para el navegador. En el sector desde 2016.",
+      "sectores": ["experiencias en sala", "marcas"],
+      "proyecto": {
+        "nombre": "El viaje mágico del cacao",
+        "url": "https://www.futura.space",
+        "evidencia": "Finalista de los Premios INMERSIVA XR 2025 por el concepto y la experiencia, que mezcla lo físico y lo digital.",
+        "fuente": "https://inmersivaxr.com/premios-inmersiva-xr-25"
+      },
+      "verificado_el": "2026-11-17"
+    },
+    {
+      "id": "imascono",
+      "nombre": "Imascono",
+      "pais": "España",
+      "ciudad": "Zaragoza",
+      "web": "https://imascono.com",
+      "descripcion": "Experiencias inmersivas, gemelos digitales y agentes de inteligencia artificial, con casos de turismo, salud, industria y formación. También tiene sede en Miami.",
+      "sectores": ["turismo", "industria", "formación", "comercio"],
+      "proyecto": {
+        "nombre": "Lacuniacha virtual",
+        "url": "https://imascono.com/proyecto-lacuniacha/",
+        "evidencia": "Dos proyectos finalistas en los Premios INMERSIVA XR 2025: Lacuniacha virtual y Fabiola Saphir.",
+        "fuente": "https://inmersivaxr.com/premios-inmersiva-xr-25"
+      },
+      "verificado_el": "2026-11-17"
+    },
+    {
+      "id": "iralta",
+      "nombre": "Iralta",
+      "pais": "España",
+      "ciudad": "Madrid",
+      "web": "https://iralta.com",
+      "descripcion": "Experiencias inmersivas y producción virtual, con contenido 3D en tiempo real.",
+      "sectores": ["entretenimiento", "producción virtual"],
+      "proyecto": {
+        "nombre": "Videoclip inmersivo para Salvatore Ganacci y Tommy Cash, con Retina",
+        "url": "https://iralta.com/ass-titties-by-salvatore-ganacci-tommy-cash-2/",
+        "evidencia": "Finalista de los Premios INMERSIVA XR 2025 en dirección de arte.",
+        "fuente": "https://inmersivaxr.com/premios-inmersiva-xr-25"
+      },
+      "verificado_el": "2026-11-17"
+    },
+    {
+      "id": "kartex",
+      "nombre": "KarteX",
+      "pais": "España",
+      "ciudad": "Barcelona (también sala en Madrid)",
+      "web": "https://www.gokartex.com",
+      "descripcion": "Realidad virtual que se pedalea: karts reales conectados al mundo virtual, para varias personas a la vez. Tiene experiencias de ocio, de seguridad vial y de cambio climático.",
+      "sectores": ["ocio en sala", "educación", "marcas"],
+      "proyecto": {
+        "nombre": "El ciclo del tiempo, una aventura de viaje en el tiempo para familias",
+        "url": "https://www.gokartex.com",
+        "evidencia": "Proyecto XR del año en los Premios INMERSIVA XR 2025.",
+        "fuente": "https://inmersivaxr.com/premios-inmersiva-xr-25"
+      },
+      "verificado_el": "2026-11-17"
+    },
+    {
+      "id": "ludus",
+      "nombre": "Ludus",
+      "pais": "España",
+      "ciudad": "Bilbao (también oficina en Ciudad de México)",
+      "web": "https://www.ludusglobal.com",
+      "descripcion": "Simuladores de realidad virtual para formación en prevención de riesgos laborales. Dice tener clientes en más de 18 países.",
+      "sectores": ["capacitación", "industria"],
+      "proyecto": {
+        "nombre": "Ludus 2.0",
+        "url": "https://www.ludusglobal.com",
+        "evidencia": "Finalista de los Premios INMERSIVA XR 2025 en desarrollo tecnológico y en eficacia de negocio.",
+        "fuente": "https://inmersivaxr.com/premios-inmersiva-xr-25"
+      },
+      "verificado_el": "2026-11-17"
+    },
+    {
+      "id": "virtual-zone",
+      "nombre": "Virtual Zone",
+      "pais": "España",
+      "ciudad": "Alicante",
+      "web": "https://virtualzonevr.com",
+      "descripcion": "Centros de realidad virtual con experiencias culturales y de juego, y experiencias para eventos.",
+      "sectores": ["experiencias en sala", "eventos", "cultura"],
+      "proyecto": {
+        "nombre": "Luna: The Immersive Experience",
+        "url": "https://virtualzonevr.com/es/luna",
+        "evidencia": "Finalista de los Premios INMERSIVA XR 2025 en diseño de interacción.",
+        "fuente": "https://inmersivaxr.com/premios-inmersiva-xr-25"
+      },
+      "verificado_el": "2026-11-17"
+    },
+    {
+      "id": "fyware",
+      "nombre": "Fyware",
+      "pais": "México",
+      "ciudad": "San Luis Potosí",
+      "web": "https://www.fyware.com",
+      "descripcion": "Simuladores de realidad virtual a medida para capacitación industrial, además de realidad aumentada y recorridos inmobiliarios. Publica casos con cifras del cliente.",
+      "sectores": ["industria", "capacitación", "salud", "inmobiliarias"],
+      "proyecto": {
+        "nombre": "Simuladores de realidad virtual para operadores de grúa de Gerdau Corsa",
+        "url": "https://www.fyware.com/es/casos/simulador-de-operacion-de-gruas",
+        "evidencia": "El programa sumaba 11 módulos en agosto de 2026.",
+        "fuente": "https://www.fyware.com/es/casos/simulador-de-operacion-de-gruas"
+      },
+      "verificado_el": "2026-12-03"
+    },
+    {
+      "id": "inmersys",
+      "nombre": "Inmersys",
+      "pais": "México",
+      "ciudad": "Ciudad de México",
+      "web": "https://inmersys.com",
+      "descripcion": "Realidad virtual y aumentada para capacitación, activaciones en ferias y filtros de realidad aumentada. También alquila equipos.",
+      "sectores": ["capacitación", "marketing", "eventos", "inmobiliarias", "educación", "museos"],
+      "proyecto": {
+        "nombre": "Capacitación de montacargas en realidad virtual para Colgate, con registro de movimientos en SAP",
+        "url": "https://blog.inmersys.com/capacitacion-vr-montacargas-colgate",
+        "evidencia": "Caso publicado en su blog el 12 de octubre de 2026.",
+        "fuente": "https://blog.inmersys.com/capacitacion-vr-montacargas-colgate"
+      },
+      "verificado_el": "2026-12-03"
+    },
+    {
+      "id": "studio-soup",
+      "nombre": "Studio Soup",
+      "pais": "Argentina",
+      "ciudad": "Buenos Aires",
+      "web": "https://studiosoup.tv",
+      "descripcion": "Realidad virtual para capacitación, experiencias en sala, realidad aumentada y mundos en Horizon Worlds. Trabaja con Unity y Unreal.",
+      "sectores": ["capacitación", "energía", "experiencias en sala"],
+      "proyecto": {
+        "nombre": "ABAC VR, entrenamiento industrial para petróleo y gas",
+        "url": "https://studiosoup.tv/projects/Abac",
+        "evidencia": "Se mostró en AOG Patagonia 2026, en Neuquén.",
+        "fuente": "https://studiosoup.tv/projects/Abac"
+      },
+      "verificado_el": "2026-11-09"
+    },
+    {
+      "id": "osoborroso",
+      "nombre": "osoBorroso",
+      "pais": "Chile",
+      "ciudad": "Santiago",
+      "web": "https://osoborroso.com",
+      "descripcion": "Realidad aumentada para redes sociales, WebAR y WebXR, y activaciones en eventos, casi siempre para agencias de publicidad. Ganó el primer Webby de Chile, en 2022, con un museo en WebAR para WWF.",
+      "sectores": ["marketing", "eventos", "cultura"],
+      "proyecto": {
+        "nombre": "Nescafé Tradición, un efecto de realidad aumentada para Instagram que sigue el frasco",
+        "url": "https://osoborroso.com/work/nescafe/",
+        "evidencia": "Caso de 2025 en su portafolio, hecho para Leo Burnett Chile.",
+        "fuente": "https://osoborroso.com/work/nescafe/"
+      },
+      "verificado_el": "2026-12-03"
+    }
+  ]
+}

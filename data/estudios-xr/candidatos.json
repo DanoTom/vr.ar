@@ -1,12 +1,12 @@
 {
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-10",
   "para_que": "Lista de trabajo de la fase 0 del directorio (docs/DIRECTORIO.md). Nada de esto se publica: data/ no se despliega.",
   "estados": {
     "candidato": "Apareció en una fuente secundaria. Falta revisar su web.",
     "verificado": "Web activa y al menos un proyecto XR público de los últimos 24 meses, comprobado en su web.",
     "descartado": "No cumple el criterio. Se anota por qué, para no volver a revisarlo."
   },
-  "aviso": "Desde el 3/11/2026 la red permite revisar las webs. Primera tanda (Argentina) el 9/11: 1 verificado, 5 descartados, 3 pendientes. Lección: los candidatos sacados de notas viejas casi nunca pasan; conviene buscar en fuentes con actividad reciente (expositores de ferias 2025-2026, festivales, premios). Segunda tanda (España) el 17/11: 7 verificados, todos finalistas de los Premios INMERSIVA XR 2025, con la web propia revisada. Esa página de premios es la mejor fuente encontrada hasta ahora: proyectos fechados, con enlace a cada estudio.",
+  "aviso": "Desde el 3/11/2026 la red permite revisar las webs. Primera tanda (Argentina) el 9/11: 1 verificado, 5 descartados, 3 pendientes. Lección: los candidatos sacados de notas viejas casi nunca pasan; conviene buscar en fuentes con actividad reciente (expositores de ferias 2025-2026, festivales, premios). Segunda tanda (España) el 17/11: 7 verificados, todos finalistas de los Premios INMERSIVA XR 2025, con la web propia revisada. Esa página de premios es la mejor fuente encontrada hasta ahora: proyectos fechados, con enlace a cada estudio. El 10/12 se publicó la página del directorio (/estudios-xr/) con las 11 verificadas; los datos públicos salen de data/estudios-xr.json, no de este archivo.",
   "estudios": [
     {
       "nombre": "Malak XR",
@@ -399,7 +399,7 @@
     {
       "nombre": "DeuSens",
       "pais": "España",
-      "ciudad": "",
+      "ciudad": "Zaragoza, Valencia, Barcelona y Madrid",
       "estado": "verificado",
       "web": "https://deusens.com",
       "verificado_el": "2026-11-17",
@@ -422,7 +422,7 @@
     {
       "nombre": "KarteX",
       "pais": "España",
-      "ciudad": "",
+      "ciudad": "Barcelona (también sala en Madrid)",
       "estado": "verificado",
       "web": "https://www.gokartex.com",
       "verificado_el": "2026-11-17",
@@ -467,7 +467,7 @@
     {
       "nombre": "Iralta",
       "pais": "España",
-      "ciudad": "",
+      "ciudad": "Madrid",
       "estado": "verificado",
       "web": "https://iralta.com",
       "verificado_el": "2026-11-17",
@@ -489,7 +489,7 @@
     {
       "nombre": "Imascono",
       "pais": "España",
-      "ciudad": "",
+      "ciudad": "Zaragoza",
       "estado": "verificado",
       "web": "https://imascono.com",
       "verificado_el": "2026-11-17",
@@ -511,7 +511,7 @@
     {
       "nombre": "Ludus",
       "pais": "España",
-      "ciudad": "",
+      "ciudad": "Bilbao (también oficina en Ciudad de México)",
       "estado": "verificado",
       "web": "https://www.ludusglobal.com",
       "verificado_el": "2026-11-17",
@@ -533,7 +533,7 @@
     {
       "nombre": "Virtual Zone",
       "pais": "España",
-      "ciudad": "",
+      "ciudad": "Alicante",
       "estado": "verificado",
       "web": "https://virtualzonevr.com",
       "verificado_el": "2026-11-17",
@@ -855,7 +855,7 @@
   ],
   "fuentes_para_seguir_buscando": [
     {
-      "nombre": "Premios INMERSIVA XR 2026: ceremonia el 26/11/2026 en Valencia. Al 3/12 la página todavía no publica finalistas ni ganadores.",
+      "nombre": "Premios INMERSIVA XR 2026: ceremonia el 26/11/2026 en Valencia. Al 10/12 la página todavía no publica finalistas ni ganadores.",
       "url": "https://inmersivaxr.com/premios-inmersiva-xr-26"
     },
     {
