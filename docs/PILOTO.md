@@ -208,6 +208,9 @@ Lo más nuevo arriba. Una entrada por semana.
   reemplazó westartmind@gmail.com por dano@vr.ar en todo el sitio, los datos abiertos,
   `license.xml`, `llms.txt` y `tools/gen-catalog.mjs`. Los avisos del martes salen
   desde dano@vr.ar. Una sola casilla, sin "hola@", para no atarla a un idioma.
+  Prueba del 10/12 a Gmail: SPF y DMARC pasan, pero el correo salió sin firma DKIM
+  (falta activarla en el panel de Zoho; el registro DNS ya está). Pendiente de Daniel
+  antes del martes, junto con probar que entra un correo de afuera.
 
 ### 2026-12-09 (más tarde) — estilo
 
