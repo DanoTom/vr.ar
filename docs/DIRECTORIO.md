@@ -93,7 +93,15 @@ no publicar páginas con uno o dos.
 Sumar fichas al ritmo que permita verificarlas bien. Se planeaba llegar a unas 100; al
 7/12/2026, el ritmo real (tres o cuatro por sesión) apunta a 50 o 60 para marzo. Sumar páginas por uso ("realidad virtual para capacitación",
 "realidad aumentada para eventos") solo donde haya al menos cinco estudios que las
-justifiquen. No se contacta a nadie.
+justifiquen. No se contacta a nadie para pedirle nada.
+
+**Corregido el 10/12/2026, a pedido de Daniel:** a cada estudio publicado se le avisa
+una vez que está en la lista, para que revise su ficha (`docs/correos-directorio.md`).
+No se pide enlace ni se ofrece nada pago. Los primeros 11 avisos salen el martes
+15/12; después, cada ficha nueva lleva su aviso cuando se publica. Efecto en la
+medición: si algún estudio comparte o enlaza la ficha, las impresiones del 1/3 ya lo
+incluyen. Por eso se anotan las fechas de envío y cada enlace o publicación que
+aparezca, para poder separarlos.
 
 **Criterio, el 1/3/2027**, con las impresiones mensuales de las páginas del directorio
 en Search Console:

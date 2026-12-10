@@ -83,7 +83,10 @@ directorio jueves", 8:39 hora de Argentina) que se desactiva sola después del
 26/02/2027.
 
 - **Un solo foco: el directorio.** No se tocan guías ni el resto del sitio, salvo los
-  datos y las páginas del directorio, y no se contacta a nadie.
+  datos y las páginas del directorio. No se contacta a nadie, salvo el aviso de
+  inclusión que Daniel manda por cada ficha publicada (desde el 15/12, ver
+  `docs/correos-directorio.md`): el jueves que se publica una ficha, se suma su
+  borrador a ese archivo.
 - **Meta:** todas las fichas que se puedan verificar bien antes de la decisión del
   1/3/2027 (`docs/DIRECTORIO.md`). Al ritmo de diciembre, unas 50 o 60; la meta de 100
   quedó corta de tiempo y se corrigió el 7/12.
@@ -116,6 +119,7 @@ directorio jueves", 8:39 hora de Argentina) que se desactiva sola después del
 | Hecho en parte el 30/11 (ver bitácora) | **Imágenes con Canva** (pedido de Daniel del 28/11): probar el flujo con la portada de la guía de regalos, usando el prompt del brief 6 de `docs/BRIEFS.md`, y después con la de la Quest 2. Si funciona, toda guía nueva sale con portada propia. Flujo: generar en 3:2 con `generate-image` (Daniel pidió que el prompt lo escriba el asistente) → bajar el archivo → JPG de 1536×1024 y menos de 200 KB (OPERACIONES §3) → usarla como portada, `og:image` y en el JSON-LD. Sin logos ni texto en la imagen. Si la imagen no se puede bajar directo, probar armar un diseño con ella y exportarlo; si tampoco, avisarle a Daniel. |
 | Hecho el 30/11 | Actualizar los precios de la guía de regalos con las ofertas reales de Black Friday (27/11). Revisar con `node tools/gsc-inspect.mjs --sitemaps <url>` si Google ya indexó la guía de regalos y la de la Quest 2. |
 | Jueves 10/12/2026 | **Directorio en línea, versión mínima.** Una sola página en español con las fichas verificadas, ordenadas por país dentro de la misma página. Página propia por país recién cuando un país sume cinco estudios. Con su archivo de datos legible por máquina, en el sitemap y enlazada desde el sitio. Si el 10/12 no alcanza, se termina el lunes 14. |
+| Martes 15/12/2026 | **Daniel manda los 11 avisos de inclusión del directorio** (`docs/correos-directorio.md`, ya personalizados). El motivo es que revisen su ficha, no pedir un enlace. Las respuestas, correcciones y enlaces se anotan en el registro de ese archivo. |
 | Lunes 28/12/2026 | **Quest 3 vs 3S: selector "¿3 o 3S?"** dentro de la guía, en inglés y español: tres o cuatro preguntas con la lógica del Finder que terminan en una recomendación. Es lo que no tiene ninguno de los primeros resultados. Con título y descripción revisados. Se mide el 25/1. No se promete que suba la posición; sí que la página sea más útil que las de arriba. |
 | Enero 2027 | Renovar las guías "(2026)" (OPERACIONES §7). |
 | Enero 2027 | **Antes de decidir sobre afiliados:** medir cuánta gente hace clic en los botones de compra que ya tienen las guías, sin monetizar nada. Cómo medirlo se resuelve sin tocar Cloudflare; si no hay forma, se le pregunta a Daniel. Con ese número se comparan los dos caminos el 1/3. |
@@ -191,7 +195,13 @@ Lo más nuevo arriba. Una entrada por semana.
   es un error. Dos de los cinco 404 eran las URLs viejas de Quest 3 vs 3S (renombrada
   el 17/6): ahora redirigen con `_redirects` (301). Los dos noindex son /404 y
   /extension-privacidad, a propósito. Faltan las URLs de los otros tres 404 y del 5xx:
-  la API no las da, Daniel las ve en el informe.
+  la API no las da, Daniel las ve en el informe. Daniel ya pidió la indexación de
+  las tres guías y de /estudios-xr/.
+- **Avisos a los estudios.** Daniel propuso avisarles a los estudios que están en el
+  directorio. Acordado: un correo por estudio, para que revisen su ficha, sin pedir
+  enlace. Los 11 quedaron listos hoy en `docs/correos-directorio.md` (9 con correo
+  público, DeuSens y Ludus por formulario) y Daniel los manda el martes 15/12. Cambio
+  anotado en `docs/DIRECTORIO.md`.
 
 ### 2026-12-09 (más tarde) — estilo
 
