@@ -163,6 +163,27 @@ chat.
 
 Lo más nuevo arriba. Una entrada por semana.
 
+### 2026-12-13 — consulta: artículo sobre SEO con agentes
+
+- Daniel mandó un artículo de X (de los creadores de ChatSEO, es publicidad). Se toman
+  tres cosas: mirar la primera página de Google antes de escribir (tipo de página que
+  gana, quién está, qué falta), priorizar búsquedas de evaluación, y que los enlaces
+  internos apunten a la URL final (los `.html`, para un lunes de enero). Se descarta la
+  herramienta, sacar `llms.txt` y la regla de esperar 90 días. Regla nueva: durante un
+  core update anunciado no se editan guías.
+- **Primera página de Google desde acá:** Serper por Composio, US$0,0003 por búsqueda
+  (crédito de prueba de Daniel, US$2). Primera tanda: 5 búsquedas, US$0,0015.
+  - "quest 3 vs quest 3s" (EE.UU.): Meta, Reddit, tres videos, PCMag, vr-compare y
+    vr.org. Mucho video y foro: la gente quiere decidir rápido. Respalda el selector
+    del 28/12. vr.org, un sitio parecido al nuestro, aparece acá y en anteojos, con
+    notas de hace días.
+  - "best smart glasses" (EE.UU.): listas de medios que probaron los productos y
+    tiendas. Mezclan los tres tipos en una sola lista: confirma el ángulo del lunes.
+  - "anteojos inteligentes" (Argentina): solo tiendas (Mercado Libre, Frávega) con
+    anteojos genéricos con cámara y traductor, más Meta. Ninguna guía. Ese es el hueco
+    de la versión en español.
+  - "gafas inteligentes" (España): primera página débil. owl3d publicó el 3/12 una guía
+    "qué son, tipos", parecida a nuestro ángulo.
 ### 2026-12-10 — jueves, directorio en línea
 
 - **Publicado** https://vr.ar/estudios-xr/ con las 11 fichas verificadas (España 7,
