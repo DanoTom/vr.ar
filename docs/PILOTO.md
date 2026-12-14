@@ -142,6 +142,8 @@ directorio jueves", 8:39 hora de Argentina) que se desactiva sola después del
 | Martes 15/12/2026 | **Daniel manda los 11 avisos de inclusión del directorio** (`docs/correos-directorio.md`, ya personalizados). El motivo es que revisen su ficha, no pedir un enlace. Las respuestas, correcciones y enlaces se anotan en el registro de ese archivo. |
 | Hecho el 14/12 | **Publicar la guía de anteojos** y corregir las guías de realidad aumentada y de VR vs AR en los dos idiomas (ver bitácora). |
 | Lunes 21/12/2026 | **Test de anteojos: preguntas y lógica** para que Daniel las revise (adelantado el 14/12 a pedido suyo). Va con la lista de modelos del archivo de datos. Antes de escribirlas, sacar con Serper las preguntas relacionadas ("Otras preguntas de los usuarios" y búsquedas relacionadas) de cuatro o cinco búsquedas de compra de anteojos, en inglés y español: son las preguntas que la gente se hace de verdad en el camino a comprar, y sirven para el test y para ver qué le falta a la guía. Con su OK se construye en enero. |
+| Lunes 21/12/2026 | **Precios del Finder antes del 31/12:** los 7 `data/headsets/*.json` tienen `valid_until` 2026-12-31 (sale como `priceValidUntil` en el schema de la home). Verificar cada precio, actualizar la fecha y regenerar con `build.py`. La home no es una guía, así que no la frena el core update. |
+| Enero 2027 | **Visores nuevos:** confirmar si Valve Steam Frame, Samsung Galaxy XR y Pimax Dream Air están a la venta y a qué precio. Si alguno cambia la recomendación para un perfil, propuesta según `docs/FINDER-AJUSTE.md` (necesita el OK de Daniel). Hoy Steam Frame aparece en 2 páginas; los otros dos, en ninguna. |
 | Hecho el 14/12 (ver bitácora) | **Comprobar el acceso de los rastreadores de IA:** que `https://vr.ar/robots.txt` sea el del repositorio (sin el bloque "Cloudflare Managed content") y que PerplexityBot, GPTBot y ClaudeBot reciban 200 (`curl -A`). Al 14/12 Cloudflare los bloqueaba con 403 y agregaba `Disallow` para Google-Extended, que deja al sitio fuera de las respuestas de la app de Gemini. Contradice ESTRATEGIA ("no se bloquea a los crawlers de IA"). |
 | Ya existe desde el 27/7/2026 | **IndexNow:** `.github/workflows/indexnow.yml` avisa a Bing cada `.html` que cambia en un push a `main` (el 14/12 mandó las 8 URLs de la guía de anteojos y Bing respondió 200). El 14/12 se anotó por error como tarea nueva; no hay nada que hacer. |
 | Enero 2027 | **Reescribir "What you need for PCVR"** (EN): Google la rastreó y no la indexa. 747 palabras, de junio, título genérico. Antes, mirar la primera página de Google. Copilot la cita (35 veces): la reescritura no le saca lo que ya responde. |
@@ -187,6 +189,40 @@ chat.
 ## Bitácora
 
 Lo más nuevo arriba. Una entrada por semana.
+
+### 2026-12-14 — consulta: auditoría de otra IA (Antigravity)
+
+- Daniel pasó una auditoría SEO/GEO hecha por otra IA sobre el repositorio. Se
+  comprobó cada hecho:
+  - **Falso:** que `/data/vr-games.json` da 404 (el deploy borra `data/` y después
+    copia los dos JSON; los dos dan 200). Que hay correos personales en el sitio (no hay
+    ninguno en las páginas públicas). Que "Quiénes somos" dice que hay publicidad y
+    Amazon (se corrigió esta mañana; leyó una copia vieja).
+  - **Falso según nuestros datos:** que `.ar` deja al sitio "estrictamente" atado a
+    Argentina en Google. En 28 días, EE.UU. es el 38% de las impresiones y el 27% de los
+    clics, con posición media 8,6 (Argentina, 9,2); el Reino Unido, 16% de las
+    impresiones. El dominio puede pesar algo, pero no impide estar en la primera página
+    en inglés. Se mantiene la meta en los dos idiomas.
+  - **Ya corregido hoy:** PS VR2 y PC; JSON-LD del FAQ de `/es/` en inglés.
+  - **Real, corregido en el momento (commit c803c15):** las 19 páginas de `guias/`, el
+    catálogo y las dos páginas de la extensión en español mandaban "Inicio", el logo y
+    el botón del test a la home en inglés, y su breadcrumb a `https://vr.ar/`. Ahora van
+    a `/es/`. `gen-catalog.mjs` toma la home por idioma; se regeneró con
+    `CATALOG_DATE=2026-08-23` para no fingir una verificación nueva.
+  - **Real, a fecha:** `priceValidUntil` vence el 31/12 (21/12) y faltan visores
+    nuevos (Steam Frame, Galaxy XR; enero). Anotado en Fechas.
+  - **Medio cierto:** "14 de 15 guías sin H2". Son 10 de 18 en inglés con 0 o 1; las
+    nuevas tienen estructura. Copilot cita igual dos de esas sin H2 (88 y 35 citas); la
+    más citada (juegos) tiene 22. Se ordena con H2 donde el texto tiene secciones
+    naturales, cuando se renueva cada guía; no una reescritura masiva.
+- **Se descarta:** la cuenta de US$ 550 por mes con afiliados (pide unas 100 ventas
+  por mes; el sitio tiene unos 300 clics de Google por mes en total), GA4 (contradice
+  la política de privacidad; para una venta, Search Console sirve de prueba), servidor
+  MCP, newsletter, 300 a 500 páginas por juego hechas en serie. Las cifras de "Peec AI"
+  y de multiplicadores de venta no se pudieron verificar.
+- **Para evaluar con datos:** páginas por juego, pocas y con demanda comprobada
+  (consultas de Search Console con nombre de juego), dado que lo que más cita Copilot
+  es la guía de juegos. Febrero, después de renovar esa guía.
 
 ### 2026-12-14 — consulta: informe de ChatGPT sobre citas en IA
 
