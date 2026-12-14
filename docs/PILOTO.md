@@ -213,7 +213,9 @@ Lo más nuevo arriba. Una entrada por semana.
     ISO de país en el schema.
 - **Cierto, pero para Daniel:** la rama por defecto del repo público sigue siendo la de
   agosto. Cambiarla a `main` no afecta el deploy ni las tareas programadas (las dos
-  traen `main`). Es una configuración de su cuenta de GitHub: se le pregunta.
+  traen `main`). Daniel dijo que sí, pero desde esta sesión no se puede: el proxy de GitHub no deja
+  cambiar la configuración del repo (403). Lo cambia él en Settings → General → Default
+  branch.
 - **Cierto, riesgo exagerado:** la URL del proyecto de Iralta lleva el nombre del tema
   ("ass-titties…"). Que eso dispare SafeSearch sobre la página es improbable (se
   clasifica por el contenido de la página, no por una URL saliente) y los filtros de
