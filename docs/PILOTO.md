@@ -144,9 +144,9 @@ directorio jueves", 8:39 hora de Argentina) que se desactiva sola después del
 | Lunes 21/12/2026 | **Test de anteojos: preguntas y lógica** para que Daniel las revise (adelantado el 14/12 a pedido suyo). Va con la lista de modelos del archivo de datos. Antes de escribirlas, sacar con Serper las preguntas relacionadas ("Otras preguntas de los usuarios" y búsquedas relacionadas) de cuatro o cinco búsquedas de compra de anteojos, en inglés y español: son las preguntas que la gente se hace de verdad en el camino a comprar, y sirven para el test y para ver qué le falta a la guía. Con su OK se construye en enero. |
 | Hecho el 14/12 (ver bitácora) | **Comprobar el acceso de los rastreadores de IA:** que `https://vr.ar/robots.txt` sea el del repositorio (sin el bloque "Cloudflare Managed content") y que PerplexityBot, GPTBot y ClaudeBot reciban 200 (`curl -A`). Al 14/12 Cloudflare los bloqueaba con 403 y agregaba `Disallow` para Google-Extended, que deja al sitio fuera de las respuestas de la app de Gemini. Contradice ESTRATEGIA ("no se bloquea a los crawlers de IA"). |
 | Ya existe desde el 27/7/2026 | **IndexNow:** `.github/workflows/indexnow.yml` avisa a Bing cada `.html` que cambia en un push a `main` (el 14/12 mandó las 8 URLs de la guía de anteojos y Bing respondió 200). El 14/12 se anotó por error como tarea nueva; no hay nada que hacer. |
-| Enero 2027 | **Reescribir "What you need for PCVR"** (EN): Google la rastreó y no la indexa. 747 palabras, de junio, título genérico. Antes, mirar la primera página de Google. |
+| Enero 2027 | **Reescribir "What you need for PCVR"** (EN): Google la rastreó y no la indexa. 747 palabras, de junio, título genérico. Antes, mirar la primera página de Google. Copilot la cita (35 veces): la reescritura no le saca lo que ya responde. |
 | Lunes 28/12/2026 | **Quest 3 vs 3S: selector "¿3 o 3S?"** dentro de la guía, en inglés y español: tres o cuatro preguntas con la lógica del Finder que terminan en una recomendación. Es lo que no tiene ninguno de los primeros resultados. Con título y descripción revisados. Se mide el 25/1. No se promete que suba la posición; sí que la página sea más útil que las de arriba. Si el core update de diciembre está en despliegue, espera a que termine. |
-| Enero 2027 | Renovar las guías "(2026)" (OPERACIONES §7). |
+| Primer lunes de enero sin core update en despliegue | Renovar las guías "(2026)" (OPERACIONES §7). **Primero, la guía de juegos** (EN/ES): es el 83% de las citas de Copilot, el 11,5% de todo lo que Copilot cita para "what are the best vr games of 2026", y en Google pasó de 481 a 3.230 impresiones en 28 días. La lista es de junio. Antes de tocarla: primera página de "best vr games 2027" y decidir la URL. El slug lleva el año (`best-vr-games-2026`); lo que hay que evaluar es pasarla una sola vez a una URL sin año con redirección 301, para no repetir el problema cada enero. |
 | Enero 2027 | **Antes de decidir sobre afiliados:** medir cuánta gente hace clic en los botones de compra que ya tienen las guías, sin monetizar nada. Cómo medirlo se resuelve sin tocar Cloudflare; si no hay forma, se le pregunta a Daniel. Con ese número se comparan los dos caminos el 1/3. |
 | Congelado el 7/12/2026 | **Extensión de Chrome:** sigue publicada y andando, pero no se le dedica más tiempo (15 usuarios). Se descarta revisar los 90 juegos del catálogo para separar la Quest 2 de la Quest 3; solo se corrige un error puntual si alguien lo reporta. |
 | Cada tres meses (próximo: marzo 2027) | Pedirle a Daniel el export de **Enlaces** de Search Console (la API no lo da) y compararlo con la línea de base del 9/12 en `docs/METRICAS.md`. En la misma tanda, el informe **AI Performance** de Bing Webmaster Tools (citas en Copilot y consultas). |
@@ -238,7 +238,11 @@ Lo más nuevo arriba. Una entrada por semana.
   prefirió no hacerlo (ver "Decisiones vigentes").
 - **Bing, mismo día.** Daniel mandó los exports de Bing Webmaster Tools: Copilot ya nos
   cita (2.280 citas del 12/11 al 12/12, pico de 1.851 en Black Friday). Línea de base en
-  `docs/METRICAS.md`. Falta el export por página y las consultas.
+  `docs/METRICAS.md`. Después mandó el export por página y de consultas: el 83% de las
+  citas son la guía de juegos en inglés, por "what are the best vr games of 2026" (el
+  11,5% de las citas de Copilot para esa consulta). Le había dicho que el salto del
+  12/11 podía ser la guía de PS5 y el pico de Black Friday la de regalos: las dos tienen
+  cero citas; se lo corregí. La renovación de enero empieza por la guía de juegos.
 
 ### 2026-12-14 — consulta: caso de un negocio local de turismo
 

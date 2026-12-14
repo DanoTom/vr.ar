@@ -69,15 +69,41 @@ junto con los Enlaces. Bing alimenta también buena parte de lo que encuentra Ch
 | **Total** | **2.280** | | **5.455** | | **8** |
 
 - Hasta el 11/11 Bing casi no mostraba el sitio. El 12/11 saltó a unas 250 impresiones
-  diarias y empezaron las citas, tres días después de corregir la guía de PS5 (9/11).
-  Es la hipótesis; el export por página lo confirmaría.
+  diarias y empezaron las citas. Qué lo disparó no se sabe: la guía de PS5 (corregida
+  el 9/11) no tiene ninguna cita, así que no fue eso.
 - Nunca más de 6 páginas citadas por día: Copilot usa pocas páginas nuestras, pero las
-  usa mucho. El pico de Black Friday coincide con la guía de regalos (17/11).
+  usa mucho. El pico de Black Friday es la guía de juegos, no la de regalos (que no
+  tiene citas).
 - Desde el 26/11 las impresiones bajaron a la mitad (de ~250 a ~115 por día).
 - Bing trae poco tráfico directo: 8 clics en tres meses, contra unos 110 por semana de
   Google.
-- Pendiente: el export por página y las consultas de AI Performance, para saber qué
-  guías cita Copilot y qué le preguntan.
+
+**Por página** (export del 14/12, mismo período):
+
+| Página | Citas |
+|---|---|
+| guides/best-vr-games-2026 | 1.891 (83%) |
+| guides/how-to-connect-quest-3-to-pc-wirelessly | 88 |
+| guias/mejores-juegos-vr-2026 | 71 |
+| guides/how-to-connect-quest-3-to-pc | 42 |
+| guides/quest-3-battery-life | 39 |
+| guides/what-you-need-for-pcvr | 35 |
+| Home (EN) | 32 |
+| guides/quest-2-end-of-support | 16 |
+| guides/using-vr-with-glasses | 15 |
+| Otras 8 (catálogo, lentes, hubs, versiones en español) | 38 |
+
+**Consultas:** una sola aparece en el informe, "what are the best vr games of 2026",
+con 1.844 citas a vr.ar: el **11,51% de todas las citas** que da Copilot para esa
+consulta.
+
+- Copilot cita sobre todo la guía de juegos y las guías prácticas (conectar a la PC,
+  batería, qué hace falta para PCVR, anteojos recetados). Las comparaciones que mejor
+  andan en Google (Quest 3 vs 3S, PS5) y la de regalos no tienen ninguna cita.
+- "What you need for PCVR" tiene 35 citas aunque Google no la indexa.
+- En Google, la guía de juegos en inglés también crece: 3.230 impresiones y 20 clics
+  en los 28 días al 11/12, contra 481 y 11 en los 28 anteriores (posición 9,3). En
+  español: 833 impresiones, 19 clics, posición 7,1.
 
 ## Qué significa cada resultado en noviembre
 

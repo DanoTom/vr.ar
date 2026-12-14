@@ -289,10 +289,10 @@ El contenido es mayormente evergreen, pero estas cosas tienen fecha:
 |---|---|---|
 | "principios de 2026" / "early-2026 update" | par de guías de PCVR inalámbrico | Revisar ~enero 2027; reescribir la referencia temporal |
 | "Updated June/July 2026" en `guide-meta` | todas las guías | Al hacer cualquier retoque real de una guía, actualizar el mes. Pasada general ~octubre 2026 |
-| Título "The Best VR Games (2026)" / "Los mejores juegos de VR (2026)" | par de juegos + hubs + `HOME_GUIDES` | **Enero 2027:** renovar lista y año |
+| Título "The Best VR Games (2026)" / "Los mejores juegos de VR (2026)" | par de juegos + hubs + `HOME_GUIDES` | **Enero 2027:** renovar lista y año. Es la página más citada por Copilot (ver METRICAS, "Bing y Copilot"); evaluar URL sin año con 301 |
 | "Which VR headset to buy in 2026" | hubs `guides/` y `guias/` (title, h1, textos) | Enero 2027 |
 | Precios: Quest 3 US$599 · Quest 3S US$349 (suba de abril 2026) · Pimax Crystal Light ~US$699 · Vision Pro ~US$3.500 · Ray-Ban Display US$799 (solo EE.UU.) | cornerstone, hubs, varias guías, `data/` | Verificar en cada pasada; si Meta/Apple cambian precios, buscar todas las menciones (`grep -r '599' guides guias index.html data`) |
-| Ray-Ban Display "solo en EE.UU., rollout internacional pausado" | cornerstone (par) | Cuando salga internacionalmente → actualizar y es el gatillo del brief "¿los anteojos inteligentes son AR?" |
+| Ray-Ban Display "solo en EE.UU., rollout internacional pausado" | cornerstone (par) | **Hecho el 14/12/2026:** llegó a Canadá, Reino Unido, Francia, Italia y Alemania; corregidas las guías de AR y de VR vs AR, y publicada la guía de anteojos |
 | Orion/AR "prototipos, 2027 al menos" | cornerstone (par) | Revisar ante anuncios grandes de Meta/Snap/Google |
 
 **Pasada de frescura programada: octubre 2026** (coincide con el arranque del contenido
