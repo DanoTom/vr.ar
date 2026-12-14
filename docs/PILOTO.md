@@ -208,8 +208,8 @@ Lo más nuevo arriba. Una entrada por semana.
     debajo de la introducción.
   - El directorio solo recibía un enlace interno (`guias/index.html`). Ahora también
     desde "Qué es la realidad virtual", "Qué es la realidad aumentada" y "VR vs AR",
-    en español. Tiene imagen para cuando se comparte (`og-estudios-xr.jpg`, recorte de
-    la portada de VR vs AR, provisoria hasta que Daniel haga una con Gemini) y códigos
+    en español. Tiene imagen para cuando se comparte (`og-estudios-xr.jpg`: primero un recorte
+    de la portada de VR vs AR; esa misma noche, la que hizo Daniel con Gemini) y códigos
     ISO de país en el schema.
 - **Cierto, pero para Daniel:** la rama por defecto del repo público sigue siendo la de
   agosto. Cambiarla a `main` no afecta el deploy ni las tareas programadas (las dos
