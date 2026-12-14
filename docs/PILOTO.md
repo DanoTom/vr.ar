@@ -139,7 +139,7 @@ directorio jueves", 8:39 hora de Argentina) que se desactiva sola después del
 | Martes 15/12/2026 | **Daniel manda los 11 avisos de inclusión del directorio** (`docs/correos-directorio.md`, ya personalizados). El motivo es que revisen su ficha, no pedir un enlace. Las respuestas, correcciones y enlaces se anotan en el registro de ese archivo. |
 | Hecho el 14/12 | **Publicar la guía de anteojos** y corregir las guías de realidad aumentada y de VR vs AR en los dos idiomas (ver bitácora). |
 | Lunes 21/12/2026 | **Test de anteojos: preguntas y lógica** para que Daniel las revise (adelantado el 14/12 a pedido suyo). Va con la lista de modelos del archivo de datos. Antes de escribirlas, sacar con Serper las preguntas relacionadas ("Otras preguntas de los usuarios" y búsquedas relacionadas) de cuatro o cinco búsquedas de compra de anteojos, en inglés y español: son las preguntas que la gente se hace de verdad en el camino a comprar, y sirven para el test y para ver qué le falta a la guía. Con su OK se construye en enero. |
-| Cuando Daniel avise que cambió Cloudflare | **Comprobar el acceso de los rastreadores de IA:** que `https://vr.ar/robots.txt` sea el del repositorio (sin el bloque "Cloudflare Managed content") y que PerplexityBot, GPTBot y ClaudeBot reciban 200 (`curl -A`). Al 14/12 Cloudflare los bloqueaba con 403 y agregaba `Disallow` para Google-Extended, que deja al sitio fuera de las respuestas de la app de Gemini. Contradice ESTRATEGIA ("no se bloquea a los crawlers de IA"). |
+| En curso desde el 14/12 (ver bitácora) | **Comprobar el acceso de los rastreadores de IA:** que `https://vr.ar/robots.txt` sea el del repositorio (sin el bloque "Cloudflare Managed content") y que PerplexityBot, GPTBot y ClaudeBot reciban 200 (`curl -A`). Al 14/12 Cloudflare los bloqueaba con 403 y agregaba `Disallow` para Google-Extended, que deja al sitio fuera de las respuestas de la app de Gemini. Contradice ESTRATEGIA ("no se bloquea a los crawlers de IA"). |
 | Lunes 21/12/2026 | **IndexNow en el deploy:** archivo de clave en la raíz y un paso al final de `deploy.yml` que avise a Bing las URLs del sitemap con `lastmod` del día. Que no frene el deploy si falla. Bing alimenta buena parte de lo que encuentra ChatGPT. |
 | Enero 2027 | **Reescribir "What you need for PCVR"** (EN): Google la rastreó y no la indexa. 747 palabras, de junio, título genérico. Antes, mirar la primera página de Google. |
 | Lunes 28/12/2026 | **Quest 3 vs 3S: selector "¿3 o 3S?"** dentro de la guía, en inglés y español: tres o cuatro preguntas con la lógica del Finder que terminan en una recomendación. Es lo que no tiene ninguno de los primeros resultados. Con título y descripción revisados. Se mide el 25/1. No se promete que suba la posición; sí que la página sea más útil que las de arriba. Si el core update de diciembre está en despliegue, espera a que termine. |
@@ -218,6 +218,16 @@ Lo más nuevo arriba. Una entrada por semana.
   vale más; se usa el informe de Bing), más esfuerzo en `llms.txt` (queda como está).
   El registro central de visores que propone ya existe para los 7 del Finder
   (`data/headsets/` + `build.py`).
+- **Cloudflare, mismo día.** Daniel abrió AI Crawl Control: en 7 días, 870 visitas de
+  rastreadores de IA, 765 permitidas; OAI-SearchBot entró 202 veces (OpenAI, 325
+  permitidas en total), Google 229, Apple 83, Bing 68. ChatGPT lee el sitio seguido:
+  que no nos cite no es un problema de acceso. Daniel pasó a permitir las reglas de
+  "AI Crawler and Agent access policies": a las 14:08 UTC todos los rastreadores
+  probados reciben 200 (GPTBot, ClaudeBot y PerplexityBot incluidos). Queda el
+  robots.txt: sigue con el bloque administrado de Cloudflare, que pone `Disallow` a
+  los de entrenamiento, entre ellos Google-Extended, GoogleOther y
+  Google-CloudVertexBot. PerplexityBot no figura ahí. Falta apagar "Enable Bot
+  Preference Sync" o la instrucción de robots.txt de la regla de entrenamiento.
 - **Propuesta pendiente de Daniel:** sumar en "Quiénes somos" que no probamos los
   visores en persona y que las recomendaciones salen de especificaciones, análisis y
   la experiencia de la comunidad.
