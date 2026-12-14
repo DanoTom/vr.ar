@@ -85,6 +85,22 @@ function serve(root) {
     [['en', ES.home], ['es', ES.url], ['x-default', ES.home]].forEach(([l, h]) => {
       const lk = document.createElement('link'); lk.setAttribute('rel', 'alternate'); lk.setAttribute('hreflang', l); lk.setAttribute('href', h); head.appendChild(lk);
     });
+    // FAQPage JSON-LD: rebuild it from the visible FAQ, which is Spanish by now, so the
+    // structured data matches what the page shows (index.html ships it in English).
+    document.querySelectorAll('script[type="application/ld+json"]').forEach(s => {
+      let data; try { data = JSON.parse(s.textContent); } catch (e) { return; }
+      const nodes = Array.isArray(data['@graph']) ? data['@graph'] : [data];
+      let changed = false;
+      nodes.forEach(n => {
+        if (n['@type'] !== 'FAQPage' || !Array.isArray(n.mainEntity)) return;
+        n['@id'] = ES.url + '#faq';
+        n.mainEntity.forEach((q, i) => {
+          const qe = document.getElementById('faq-q' + (i + 1)), ae = document.getElementById('faq-a' + (i + 1));
+          if (qe && ae && q.acceptedAnswer) { q.name = qe.textContent.trim(); q.acceptedAnswer.text = ae.textContent.trim(); changed = true; }
+        });
+      });
+      if (changed) s.textContent = '\n' + JSON.stringify(data, null, 2) + '\n';
+    });
     document.querySelectorAll('script').forEach(s => {
       if (s.textContent && s.textContent.indexOf('navigator.language') > -1) s.textContent = "try{ setLang('es'); }catch(e){}";
     });

@@ -15,10 +15,10 @@
     "valid_until": "2026-12-31"
   },
   "desc": {
-    "en": "The PSVR2 takes VR gaming to the next level for PS5 owners: native eye tracking, haptic feedback in the headset, and adaptive triggers for unmatched immersion. Note: requires PS5 — not standalone, not PC-compatible.",
-    "es": "El PSVR2 lleva el gaming VR a otro nivel para dueños de PS5: eye tracking nativo, feedback háptico y gatillos adaptativos para una inmersión sin igual. Requiere PS5 — no es standalone ni compatible con PC."
+    "en": "The PSVR2 takes VR gaming to the next level for PS5 owners: native eye tracking, haptic feedback in the headset, and adaptive triggers for unmatched immersion. Note: it needs a PS5 and isn't standalone. Sony's PC adapter, sold separately, also connects it to a gaming PC, but on PC you lose the eye tracking, HDR, headset vibration and adaptive triggers.",
+    "es": "El PSVR2 lleva el gaming VR a otro nivel para dueños de PS5: eye tracking nativo, feedback háptico y gatillos adaptativos para una inmersión sin igual. Ojo: necesita una PS5 y no es autónomo. Con el adaptador de Sony, que se compra aparte, también se conecta a una PC gamer, pero en PC perdés el seguimiento ocular, el HDR, la vibración del visor y los gatillos adaptativos."
   },
-  "schema_description": "Premium VR headset for PS5 owners with native eye tracking, haptic feedback, and adaptive triggers. Requires PlayStation 5.",
+  "schema_description": "Premium VR headset for PS5 owners with native eye tracking, haptic feedback, and adaptive triggers. Built for PlayStation 5; it also connects to a PC with Sony's PC adapter.",
   "commerce": {
     "url": "https://www.playstation.com/en-us/ps-vr2/",
     "link_note": {
