@@ -138,7 +138,7 @@ directorio jueves", 8:39 hora de Argentina) que se desactiva sola después del
 | Jueves 10/12/2026 | **Directorio en línea, versión mínima.** Una sola página en español con las fichas verificadas, ordenadas por país dentro de la misma página. Página propia por país recién cuando un país sume cinco estudios. Con su archivo de datos legible por máquina, en el sitemap y enlazada desde el sitio. Si el 10/12 no alcanza, se termina el lunes 14. |
 | Martes 15/12/2026 | **Daniel manda los 11 avisos de inclusión del directorio** (`docs/correos-directorio.md`, ya personalizados). El motivo es que revisen su ficha, no pedir un enlace. Las respuestas, correcciones y enlaces se anotan en el registro de ese archivo. |
 | Hecho el 14/12 | **Publicar la guía de anteojos** y corregir las guías de realidad aumentada y de VR vs AR en los dos idiomas (ver bitácora). |
-| Lunes 21/12/2026 | **Test de anteojos: preguntas y lógica** para que Daniel las revise (adelantado el 14/12 a pedido suyo). Va con la lista de modelos del archivo de datos. Con su OK se construye en enero. |
+| Lunes 21/12/2026 | **Test de anteojos: preguntas y lógica** para que Daniel las revise (adelantado el 14/12 a pedido suyo). Va con la lista de modelos del archivo de datos. Antes de escribirlas, sacar con Serper las preguntas relacionadas ("Otras preguntas de los usuarios" y búsquedas relacionadas) de cuatro o cinco búsquedas de compra de anteojos, en inglés y español: son las preguntas que la gente se hace de verdad en el camino a comprar, y sirven para el test y para ver qué le falta a la guía. Con su OK se construye en enero. |
 | Enero 2027 | **Reescribir "What you need for PCVR"** (EN): Google la rastreó y no la indexa. 747 palabras, de junio, título genérico. Antes, mirar la primera página de Google. |
 | Lunes 28/12/2026 | **Quest 3 vs 3S: selector "¿3 o 3S?"** dentro de la guía, en inglés y español: tres o cuatro preguntas con la lógica del Finder que terminan en una recomendación. Es lo que no tiene ninguno de los primeros resultados. Con título y descripción revisados. Se mide el 25/1. No se promete que suba la posición; sí que la página sea más útil que las de arriba. Si el core update de diciembre está en despliegue, espera a que termine. |
 | Enero 2027 | Renovar las guías "(2026)" (OPERACIONES §7). |
@@ -182,6 +182,24 @@ chat.
 ## Bitácora
 
 Lo más nuevo arriba. Una entrada por semana.
+
+### 2026-12-14 — consulta: caso de un negocio local de turismo
+
+- Daniel mandó un post de redes: un negocio de turismo que creció 43% en clics de
+  Google en 28 días y 50% en facturación en 90. Sirve más para llamar la atención que
+  como aporte: no da ni un número absoluto ni el nombre del negocio, ni dice contra
+  qué período compara; el "bookmark and infer" busca guardados, y promociona una
+  herramienta de contenido con IA (roborank). El propio autor cuenta que solo un 20% del
+  crecimiento vino de Google; el resto, de la ficha de Google Maps, las reseñas, el
+  circuito de reservas y los anuncios, que no aplican a vr.ar.
+- **Se toma una idea:** las búsquedas derivadas (lo que la gente pregunta camino a
+  comprar). El autor las saca simulando compradores con IA; acá se sacan de datos
+  reales ("Otras preguntas de los usuarios" y búsquedas relacionadas, con Serper) para
+  preparar el test de anteojos del 21/12. Anotado en Fechas.
+- **Ya lo hacemos:** sitio estático, mirar la competencia antes de escribir, hubs por
+  tema, conseguir enlaces de verdad (directorio, informe de abril).
+- **Se descarta:** publicar todo lo que tiene la competencia con una herramienta de IA,
+  traducir a 11 idiomas y medir "menciones en ChatGPT".
 
 ### 2026-12-14 — guía de anteojos publicada
 
