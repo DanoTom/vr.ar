@@ -116,7 +116,8 @@ const T = {
     ctaText: 'Nuestra extensión de Chrome usa este mismo catálogo y te avisa sobre las páginas que mencionan un juego.',
     ctaBtn: 'Ver la extensión →', ctaHref: 'extension.html',
     quiz: 'Hacer el test de VR Finder →',
-    nav: [['index.html', 'Inicio'], ['guias/', 'Guías'], ['extension.html', 'Extensión']],
+    home: 'es/',
+    nav: [['es/', 'Inicio'], ['guias/', 'Guías'], ['extension.html', 'Extensión']],
     updated: `Actualizado el ${TODAY}`, results: ['juego', 'juegos'], noResults: 'Ningún juego coincide con esa búsqueda.'
   },
   en: {
@@ -139,6 +140,7 @@ const T = {
     ctaText: 'Our Chrome extension uses this same catalogue and tells you on the pages that mention a game.',
     ctaBtn: 'See the extension →', ctaHref: 'chrome-extension.html',
     quiz: 'Take the VR Finder quiz →',
+    home: 'index.html',
     nav: [['index.html', 'Home'], ['guides/', 'Guides'], ['chrome-extension.html', 'Extension']],
     updated: `Updated ${TODAY}`, results: ['game', 'games'], noResults: 'No game matches that search.'
   }
@@ -208,7 +210,7 @@ function page(t) {
 
 <div id="app">
   <nav class="topbar">
-    <a class="topbar-logo" href="index.html" style="text-decoration:none">VR<span>.</span>AR</a>
+    <a class="topbar-logo" href="${t.home}" style="text-decoration:none">VR<span>.</span>AR</a>
     <div class="topbar-right">
       ${t.nav.map(([href, label]) => `<a class="topbar-link" href="${href}">${esc(label.toUpperCase())}</a>`).join('\n      ')}
     </div>
@@ -268,7 +270,7 @@ function page(t) {
       <p>${esc(t.ctaText)}</p>
       <div class="cat-cta-actions">
         <a class="cat-btn" href="${t.ctaHref}">${esc(t.ctaBtn)}</a>
-        <a class="cat-btn-ghost" href="index.html">${esc(t.quiz)}</a>
+        <a class="cat-btn-ghost" href="${t.home}">${esc(t.quiz)}</a>
       </div>
     </div>
   </div>
