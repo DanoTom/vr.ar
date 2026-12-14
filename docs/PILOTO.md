@@ -139,12 +139,14 @@ directorio jueves", 8:39 hora de Argentina) que se desactiva sola después del
 | Martes 15/12/2026 | **Daniel manda los 11 avisos de inclusión del directorio** (`docs/correos-directorio.md`, ya personalizados). El motivo es que revisen su ficha, no pedir un enlace. Las respuestas, correcciones y enlaces se anotan en el registro de ese archivo. |
 | Hecho el 14/12 | **Publicar la guía de anteojos** y corregir las guías de realidad aumentada y de VR vs AR en los dos idiomas (ver bitácora). |
 | Lunes 21/12/2026 | **Test de anteojos: preguntas y lógica** para que Daniel las revise (adelantado el 14/12 a pedido suyo). Va con la lista de modelos del archivo de datos. Antes de escribirlas, sacar con Serper las preguntas relacionadas ("Otras preguntas de los usuarios" y búsquedas relacionadas) de cuatro o cinco búsquedas de compra de anteojos, en inglés y español: son las preguntas que la gente se hace de verdad en el camino a comprar, y sirven para el test y para ver qué le falta a la guía. Con su OK se construye en enero. |
+| Cuando Daniel avise que cambió Cloudflare | **Comprobar el acceso de los rastreadores de IA:** que `https://vr.ar/robots.txt` sea el del repositorio (sin el bloque "Cloudflare Managed content") y que PerplexityBot, GPTBot y ClaudeBot reciban 200 (`curl -A`). Al 14/12 Cloudflare los bloqueaba con 403 y agregaba `Disallow` para Google-Extended, que deja al sitio fuera de las respuestas de la app de Gemini. Contradice ESTRATEGIA ("no se bloquea a los crawlers de IA"). |
+| Lunes 21/12/2026 | **IndexNow en el deploy:** archivo de clave en la raíz y un paso al final de `deploy.yml` que avise a Bing las URLs del sitemap con `lastmod` del día. Que no frene el deploy si falla. Bing alimenta buena parte de lo que encuentra ChatGPT. |
 | Enero 2027 | **Reescribir "What you need for PCVR"** (EN): Google la rastreó y no la indexa. 747 palabras, de junio, título genérico. Antes, mirar la primera página de Google. |
 | Lunes 28/12/2026 | **Quest 3 vs 3S: selector "¿3 o 3S?"** dentro de la guía, en inglés y español: tres o cuatro preguntas con la lógica del Finder que terminan en una recomendación. Es lo que no tiene ninguno de los primeros resultados. Con título y descripción revisados. Se mide el 25/1. No se promete que suba la posición; sí que la página sea más útil que las de arriba. Si el core update de diciembre está en despliegue, espera a que termine. |
 | Enero 2027 | Renovar las guías "(2026)" (OPERACIONES §7). |
 | Enero 2027 | **Antes de decidir sobre afiliados:** medir cuánta gente hace clic en los botones de compra que ya tienen las guías, sin monetizar nada. Cómo medirlo se resuelve sin tocar Cloudflare; si no hay forma, se le pregunta a Daniel. Con ese número se comparan los dos caminos el 1/3. |
 | Congelado el 7/12/2026 | **Extensión de Chrome:** sigue publicada y andando, pero no se le dedica más tiempo (15 usuarios). Se descarta revisar los 90 juegos del catálogo para separar la Quest 2 de la Quest 3; solo se corrige un error puntual si alguien lo reporta. |
-| Cada tres meses (próximo: marzo 2027) | Pedirle a Daniel el export de **Enlaces** de Search Console (la API no lo da) y compararlo con la línea de base del 9/12 en `docs/METRICAS.md`. |
+| Cada tres meses (próximo: marzo 2027) | Pedirle a Daniel el export de **Enlaces** de Search Console (la API no lo da) y compararlo con la línea de base del 9/12 en `docs/METRICAS.md`. En la misma tanda, el informe **AI Performance** de Bing Webmaster Tools (citas en Copilot y consultas). |
 | Abril 2027 | **Informe de estudios XR en Iberoamérica**, con los datos del directorio (por ejemplo, cuántos de los estudios que aparecen en notas y listados ya no existen o no hacen XR). Es la primera prueba de distribución: el asistente arma la lista y los borradores, Daniel manda unos 30 correos a medios, newsletters y universidades. **Criterio fijado antes:** si salen al menos cinco enlaces o menciones reales en seis semanas, la distribución funciona y se repite con cada pieza grande; si no, se cambia el enfoque antes de invertir más. |
 
 ## Novedades y contenido nuevo
@@ -161,8 +163,8 @@ Cola, en orden (máximo dos pares nuevos por mes):
 | Hecha el 23/11/2026 | **Qué pasa con la Quest 2** (y si conviene comprarla usada) | Meta cerró las funciones nuevas: la última actualización con funciones, v2.13, sale entre enero y marzo de 2027, y las de seguridad siguen hasta diciembre de 2027. Los juegos instalados siguen andando; desde diciembre de 2027 no se publican apps nuevas para ella. Mucha gente en Latinoamérica tiene una o la compra usada, y la confusión ("ya no tiene soporte") es grande. Fuentes: páginas de ayuda y de seguridad de Meta y su blog de desarrolladores. |
 | Hecha el 17/11/2026 | **Qué visor regalar** (brief 6 de `docs/BRIEFS.md`) | Black Friday y Navidad. Es la única guía del año con temporada. |
 | Hecha el 14/12/2026 | **Qué tipo de anteojos inteligentes te conviene**, en inglés y español. Borrador en el documento editable https://claude.ai/artifact/PXTV7V6FZtxu6iEx9mMQ6d (manda) y copia en `docs/borradores/anteojos-inteligentes.md`. Slugs: `guias/anteojos-inteligentes.html` y `guides/types-of-smart-glasses.html` | Los tres tipos (sin pantalla, con pantalla virtual grande, con pantalla en el lente), qué hace cada uno, precios con fecha y, en español, qué llega a Latinoamérica. Base de toda la sección. Reemplaza la guía solo en español: la excepción del 7/12 quedó sin efecto el 9/12. Daniel la aprobó sin cambios; portada hecha por él con Gemini. |
-| Diciembre 2026, antes del test | **Datos abiertos de anteojos** (`data/`, como el catálogo de juegos) | Unos 15 modelos con especificaciones del fabricante, precio con fecha, peso, compatibilidad y países donde se venden. Base del finder y algo que otros pueden citar. No cuenta como par de guías. |
-| Enero 2027 (adelantado el 14/12 a pedido de Daniel) | **Finder de anteojos**, en inglés y español | El 9/12 no encontramos ninguno independiente; el 14/12 aparecieron dos en la primera página de "smart glasses quiz" (ar-xr.com e iDevice, este último con productos que no están a la venta). Ninguno tiene en cuenta el país. Reutiliza el motor del VR Finder. **Antes de construirlo, Daniel revisa las preguntas y la lógica** (el 21/12). En la home ocupa el lugar del aviso de la extensión; ver "Guías y tests" en Decisiones vigentes. |
+| Diciembre 2026, antes del test | **Datos abiertos de anteojos** (`data/`, como el catálogo de juegos) | Unos 15 modelos con especificaciones del fabricante, precio con fecha, peso, compatibilidad y países donde se venden. Base del finder y algo que otros pueden citar. No cuenta como par de guías. Cada dato con su fuente y su fecha de verificación desde el principio (`source_url`, `verified_at`), para que se pueda citar. |
+| Enero 2027 (adelantado el 14/12 a pedido de Daniel) | **Finder de anteojos**, en inglés y español | El 9/12 no encontramos ninguno independiente; el 14/12 aparecieron dos en la primera página de "smart glasses quiz" (ar-xr.com e iDevice, este último con productos que no están a la venta). Ninguno tiene en cuenta el país. Reutiliza el motor del VR Finder. **Antes de construirlo, Daniel revisa las preguntas y la lógica** (el 21/12). En la home ocupa el lugar del aviso de la extensión; ver "Guías y tests" en Decisiones vigentes. Que el resultado tenga una URL que se pueda compartir, con un texto que explique la elección y sus límites. |
 | Febrero 2027, antes del lanzamiento | **Meta VR Glasses** | Salen en la primavera boreal de 2027 (unos US$ 1.300). Son un visor de VR con forma de anteojos: el puente entre las dos secciones. **En inglés y español**, enlazada con el finder. |
 | Después | Comparaciones entre modelos de anteojos | Según lo que muestre Search Console. |
 
@@ -182,6 +184,43 @@ chat.
 ## Bitácora
 
 Lo más nuevo arriba. Una entrada por semana.
+
+### 2026-12-14 — consulta: informe de ChatGPT sobre citas en IA
+
+- Daniel le preguntó a ChatGPT por visores, vr.ar no apareció como fuente, y le pidió
+  las razones: un informe largo, sensato en general, con tres errores nuestros reales.
+  Corregidos el mismo día (commit 308e154, deploy verde):
+  - La home (FAQ y su JSON-LD), la ficha de la PS VR2 en el resultado del Finder y el
+    schema de producto decían que la PS VR2 no funciona con PC. Sony vende el adaptador
+    para PC; ahora lo dice, con lo que se pierde en PC (como la guía de PS5). La ficha
+    se cambió en `data/headsets/psvr2.json` y se regeneró con `build.py`. La matriz
+    del Finder dio 10/10: la lógica no se tocó.
+  - El contador estático decía "QUESTION 1 / 6" hasta que corre el JavaScript; son 7.
+  - La tabla de los hubs decía que la Quest 3 es "la mejor opción para la mayoría",
+    y la comparación y la de regalos dicen la 3S. Alineado; la fila de la PS VR2 suma
+    "(+ PC con adaptador)".
+  - Encontrado de paso: la home en español tenía el JSON-LD del FAQ en inglés.
+    `tools/gen-es-home.js` ahora lo arma desde el FAQ visible, con su propio `@id`.
+- **Lo más importante no lo vio el informe:** Cloudflare tiene activos "Block AI
+  bots" y el robots.txt administrado. El robots.txt vivo no es el nuestro: suma
+  `Disallow` para GPTBot, ClaudeBot, Google-Extended, Applebot-Extended y otros, y
+  PerplexityBot, GPTBot y ClaudeBot reciben 403. OAI-SearchBot y ChatGPT-User pasan
+  (200), así que la búsqueda de ChatGPT no está bloqueada; Perplexity sí, y
+  Google-Extended deja al sitio fuera de las respuestas de la app de Gemini. Lo cambia
+  Daniel (es su cuenta); queda en Fechas para comprobarlo.
+- **Para Daniel:** mirar en Bing Webmaster Tools (ya tiene cuenta, julio 2026) cuántas
+  páginas indexó Bing y el informe AI Performance. Desde acá no se puede consultar Bing.
+- **Se toma para después:** fuente y fecha de verificación por dato (empieza con el
+  archivo de anteojos), resultado del test con URL propia, IndexNow (21/12), fuentes al
+  final de las guías viejas cuando se renueven en enero.
+- **Se descarta o ya está:** analítica (el sitio no rastrea a nadie y así lo dice la
+  política de privacidad), preguntas mensuales a cada asistente (el tiempo de Daniel
+  vale más; se usa el informe de Bing), más esfuerzo en `llms.txt` (queda como está).
+  El registro central de visores que propone ya existe para los 7 del Finder
+  (`data/headsets/` + `build.py`).
+- **Propuesta pendiente de Daniel:** sumar en "Quiénes somos" que no probamos los
+  visores en persona y que las recomendaciones salen de especificaciones, análisis y
+  la experiencia de la comunidad.
 
 ### 2026-12-14 — consulta: caso de un negocio local de turismo
 

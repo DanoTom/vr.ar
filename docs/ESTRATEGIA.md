@@ -105,7 +105,7 @@ de durabilidad:
 - La métrica principal deja de ser impresiones y pasa a ser **usuarios activos de
   la extensión**. Meta realista de los próximos meses: 1.000 usuarios. Recién con
   10.000 tiene sentido hablar de dinero.
-- No se bloquea a los crawlers de IA. Queremos ser citados.
+- No se bloquea a los crawlers de IA. Queremos ser citados. (Ojo: el 14/12/2026 se vio que Cloudflare los estaba bloqueando por su cuenta; ver la bitácora de PILOTO.)
 - No se insiste con publicidad. Ver "pendiente" más abajo.
 
 **Aprobadas por Daniel y ya aplicadas (23 de agosto de 2026):**
