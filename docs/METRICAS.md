@@ -52,6 +52,33 @@ meses. Lo que cuenta es la última fila: sitios que enlazan porque citan algo nu
 | Accidentales | Unos 15: sitios coreanos (concursos, una universidad, foros), dos filipinos de 2019 y 2023, perfiles de X | Escriben "VR.AR" como sigla y la página lo convierte en enlace. No tienen nada que ver con el sitio. |
 | **Citas editoriales** | **0** | Ningún medio, blog o sitio cita una guía, el Finder o el catálogo. Es la señal que falta para pasar del puesto 9. |
 
+## Bing y Copilot
+
+Daniel exporta de Bing Webmaster Tools el resumen de búsqueda y el de **AI Performance**
+(citas en las respuestas de Copilot y otros productos de Microsoft) cada tres meses,
+junto con los Enlaces. Bing alimenta también buena parte de lo que encuentra ChatGPT.
+
+**Línea de base, export del 14/12/2026** (14/9 al 12/12):
+
+| Período | Citas en IA | Por día | Impresiones en Bing | Por día | Clics |
+|---|---|---|---|---|---|
+| 14/9 a 11/11 | 5 | 0,1 | 49 | 0,8 | 0 |
+| 12/11 a 25/11 | 282 | 20 | 3.443 | 246 | 1 |
+| 26/11 a 29/11 (Black Friday) | 1.851 | 463 | 444 | 111 | 0 |
+| 30/11 a 12/12 | 142 | 11 | 1.519 | 117 | 7 |
+| **Total** | **2.280** | | **5.455** | | **8** |
+
+- Hasta el 11/11 Bing casi no mostraba el sitio. El 12/11 saltó a unas 250 impresiones
+  diarias y empezaron las citas, tres días después de corregir la guía de PS5 (9/11).
+  Es la hipótesis; el export por página lo confirmaría.
+- Nunca más de 6 páginas citadas por día: Copilot usa pocas páginas nuestras, pero las
+  usa mucho. El pico de Black Friday coincide con la guía de regalos (17/11).
+- Desde el 26/11 las impresiones bajaron a la mitad (de ~250 a ~115 por día).
+- Bing trae poco tráfico directo: 8 clics en tres meses, contra unos 110 por semana de
+  Google.
+- Pendiente: el export por página y las consultas de AI Performance, para saber qué
+  guías cita Copilot y qué le preguntan.
+
 ## Qué significa cada resultado en noviembre
 
 Esto se decide **ahora**, no en noviembre, para no interpretar los números a

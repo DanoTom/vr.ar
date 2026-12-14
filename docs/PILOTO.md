@@ -33,6 +33,9 @@
   hechas para que las citen (informe anual, guías base de sección, análisis) salen
   firmadas como **Dano**, con la pasada final de Daniel. Reglas en `docs/ESTILO.md`.
   Daniel no tiene visor ni anteojos; avisa si consigue alguno.
+- **"Quiénes somos" no dice que no probamos los visores** (Daniel, 14/12/2026: es un
+  punto débil y prefiere no remarcarlo). A cambio, ninguna página puede decir o dar a
+  entender que los probamos; revisado el 14/12, ninguna lo hace.
 - **Portadas con Gemini** (14/12/2026): las imágenes las genera Daniel con Gemini (Nano
   Banana 3), que da mejores resultados que Canva. El asistente escribe el prompt (3:2,
   sin logos ni texto) y se lo pide cuando una pieza está por salir; después la pasa a JPG
@@ -231,9 +234,11 @@ Lo más nuevo arriba. Una entrada por semana.
   Daniel apagó "Enable Bot Preference Sync". El bloque tardó unos minutos en irse: a
   las 14:17 UTC seguía y a las 14:22 el robots.txt vivo ya era idéntico al del
   repositorio. No hacía falta tocar nada más. **Resuelto.**
-- **Propuesta pendiente de Daniel:** sumar en "Quiénes somos" que no probamos los
-  visores en persona y que las recomendaciones salen de especificaciones, análisis y
-  la experiencia de la comunidad.
+- **Propuesta de sumar en "Quiénes somos" que no probamos los visores:** Daniel
+  prefirió no hacerlo (ver "Decisiones vigentes").
+- **Bing, mismo día.** Daniel mandó los exports de Bing Webmaster Tools: Copilot ya nos
+  cita (2.280 citas del 12/11 al 12/12, pico de 1.851 en Black Friday). Línea de base en
+  `docs/METRICAS.md`. Falta el export por página y las consultas.
 
 ### 2026-12-14 — consulta: caso de un negocio local de turismo
 
