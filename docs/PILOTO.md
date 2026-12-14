@@ -139,7 +139,7 @@ directorio jueves", 8:39 hora de Argentina) que se desactiva sola después del
 | Martes 15/12/2026 | **Daniel manda los 11 avisos de inclusión del directorio** (`docs/correos-directorio.md`, ya personalizados). El motivo es que revisen su ficha, no pedir un enlace. Las respuestas, correcciones y enlaces se anotan en el registro de ese archivo. |
 | Hecho el 14/12 | **Publicar la guía de anteojos** y corregir las guías de realidad aumentada y de VR vs AR en los dos idiomas (ver bitácora). |
 | Lunes 21/12/2026 | **Test de anteojos: preguntas y lógica** para que Daniel las revise (adelantado el 14/12 a pedido suyo). Va con la lista de modelos del archivo de datos. Antes de escribirlas, sacar con Serper las preguntas relacionadas ("Otras preguntas de los usuarios" y búsquedas relacionadas) de cuatro o cinco búsquedas de compra de anteojos, en inglés y español: son las preguntas que la gente se hace de verdad en el camino a comprar, y sirven para el test y para ver qué le falta a la guía. Con su OK se construye en enero. |
-| En curso desde el 14/12 (ver bitácora) | **Comprobar el acceso de los rastreadores de IA:** que `https://vr.ar/robots.txt` sea el del repositorio (sin el bloque "Cloudflare Managed content") y que PerplexityBot, GPTBot y ClaudeBot reciban 200 (`curl -A`). Al 14/12 Cloudflare los bloqueaba con 403 y agregaba `Disallow` para Google-Extended, que deja al sitio fuera de las respuestas de la app de Gemini. Contradice ESTRATEGIA ("no se bloquea a los crawlers de IA"). |
+| Hecho el 14/12 (ver bitácora) | **Comprobar el acceso de los rastreadores de IA:** que `https://vr.ar/robots.txt` sea el del repositorio (sin el bloque "Cloudflare Managed content") y que PerplexityBot, GPTBot y ClaudeBot reciban 200 (`curl -A`). Al 14/12 Cloudflare los bloqueaba con 403 y agregaba `Disallow` para Google-Extended, que deja al sitio fuera de las respuestas de la app de Gemini. Contradice ESTRATEGIA ("no se bloquea a los crawlers de IA"). |
 | Ya existe desde el 27/7/2026 | **IndexNow:** `.github/workflows/indexnow.yml` avisa a Bing cada `.html` que cambia en un push a `main` (el 14/12 mandó las 8 URLs de la guía de anteojos y Bing respondió 200). El 14/12 se anotó por error como tarea nueva; no hay nada que hacer. |
 | Enero 2027 | **Reescribir "What you need for PCVR"** (EN): Google la rastreó y no la indexa. 747 palabras, de junio, título genérico. Antes, mirar la primera página de Google. |
 | Lunes 28/12/2026 | **Quest 3 vs 3S: selector "¿3 o 3S?"** dentro de la guía, en inglés y español: tres o cuatro preguntas con la lógica del Finder que terminan en una recomendación. Es lo que no tiene ninguno de los primeros resultados. Con título y descripción revisados. Se mide el 25/1. No se promete que suba la posición; sí que la página sea más útil que las de arriba. Si el core update de diciembre está en despliegue, espera a que termine. |
@@ -228,11 +228,9 @@ Lo más nuevo arriba. Una entrada por semana.
   los de entrenamiento, entre ellos Google-Extended, GoogleOther y
   Google-CloudVertexBot. PerplexityBot no figura ahí. Falta apagar "Enable Bot
   Preference Sync" o la instrucción de robots.txt de la regla de entrenamiento.
-  A las 14:17 UTC, con las cuatro reglas en "Allow" y Sync apagado, el bloque seguía. El
-  robots.txt del origen (`vr-ar.pages.dev/robots.txt`) está limpio: lo agrega la zona.
-  Sospecha: el ajuste viejo "Instruct AI bot traffic with robots.txt" (o "AI bot
-  traffic management with robots.txt"), que la documentación de Cloudflare ubica en la
-  configuración de Bot Fight Mode.
+  Daniel apagó "Enable Bot Preference Sync". El bloque tardó unos minutos en irse: a
+  las 14:17 UTC seguía y a las 14:22 el robots.txt vivo ya era idéntico al del
+  repositorio. No hacía falta tocar nada más. **Resuelto.**
 - **Propuesta pendiente de Daniel:** sumar en "Quiénes somos" que no probamos los
   visores en persona y que las recomendaciones salen de especificaciones, análisis y
   la experiencia de la comunidad.
