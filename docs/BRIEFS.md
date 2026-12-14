@@ -249,6 +249,8 @@
 
 ### 8. ¿Los anteojos inteligentes son AR? (Ray-Ban, Display y lo que viene)
 
+> **Absorbido el 14/12/2026** por la guía base de anteojos (`docs/borradores/anteojos-inteligentes.md`), que cubre los tres tipos. Lo que queda de este brief sirve para una comparación posterior.
+
 - **Búsqueda:** "anteojos inteligentes que son", "ray-ban meta que hacen", "smart glasses
   vs AR glasses".
 - **Slugs:** `guias/anteojos-inteligentes-son-ar.html` ·

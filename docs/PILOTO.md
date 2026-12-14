@@ -120,6 +120,8 @@ directorio jueves", 8:39 hora de Argentina) que se desactiva sola después del
 | Hecho el 30/11 | Actualizar los precios de la guía de regalos con las ofertas reales de Black Friday (27/11). Revisar con `node tools/gsc-inspect.mjs --sitemaps <url>` si Google ya indexó la guía de regalos y la de la Quest 2. |
 | Jueves 10/12/2026 | **Directorio en línea, versión mínima.** Una sola página en español con las fichas verificadas, ordenadas por país dentro de la misma página. Página propia por país recién cuando un país sume cinco estudios. Con su archivo de datos legible por máquina, en el sitemap y enlazada desde el sitio. Si el 10/12 no alcanza, se termina el lunes 14. |
 | Martes 15/12/2026 | **Daniel manda los 11 avisos de inclusión del directorio** (`docs/correos-directorio.md`, ya personalizados). El motivo es que revisen su ficha, no pedir un enlace. Las respuestas, correcciones y enlaces se anotan en el registro de ese archivo. |
+| Cuando Daniel devuelva el borrador de anteojos | **Publicar la guía de anteojos** con su pasada y la portada de Canva (el prompt está en el documento). En la misma tanda: corregir la guía de realidad aumentada en los dos idiomas (dice que los Display se venden solo en EE.UU., que México es el único país latinoamericano con venta oficial y que los Ray-Ban Meta arrancan en US$379) y enlazarla con la nueva; sumar las dos páginas al sitemap, a los hubs de guías y a `llms.txt`. |
+| Enero 2027 | **Reescribir "What you need for PCVR"** (EN): Google la rastreó y no la indexa. 747 palabras, de junio, título genérico. Antes, mirar la primera página de Google. |
 | Lunes 28/12/2026 | **Quest 3 vs 3S: selector "¿3 o 3S?"** dentro de la guía, en inglés y español: tres o cuatro preguntas con la lógica del Finder que terminan en una recomendación. Es lo que no tiene ninguno de los primeros resultados. Con título y descripción revisados. Se mide el 25/1. No se promete que suba la posición; sí que la página sea más útil que las de arriba. |
 | Enero 2027 | Renovar las guías "(2026)" (OPERACIONES §7). |
 | Enero 2027 | **Antes de decidir sobre afiliados:** medir cuánta gente hace clic en los botones de compra que ya tienen las guías, sin monetizar nada. Cómo medirlo se resuelve sin tocar Cloudflare; si no hay forma, se le pregunta a Daniel. Con ese número se comparan los dos caminos el 1/3. |
@@ -140,7 +142,7 @@ Cola, en orden (máximo dos pares nuevos por mes):
 |---|---|---|
 | Hecha el 23/11/2026 | **Qué pasa con la Quest 2** (y si conviene comprarla usada) | Meta cerró las funciones nuevas: la última actualización con funciones, v2.13, sale entre enero y marzo de 2027, y las de seguridad siguen hasta diciembre de 2027. Los juegos instalados siguen andando; desde diciembre de 2027 no se publican apps nuevas para ella. Mucha gente en Latinoamérica tiene una o la compra usada, y la confusión ("ya no tiene soporte") es grande. Fuentes: páginas de ayuda y de seguridad de Meta y su blog de desarrolladores. |
 | Hecha el 17/11/2026 | **Qué visor regalar** (brief 6 de `docs/BRIEFS.md`) | Black Friday y Navidad. Es la única guía del año con temporada. |
-| Lunes 14/12/2026 | **Qué tipo de anteojos inteligentes te conviene**, en inglés y español | Los tres tipos (sin pantalla, con pantalla virtual grande, con pantalla en el lente), qué hace cada uno, precios con fecha y, en español, qué llega a Latinoamérica. Base de toda la sección. Reemplaza la guía solo en español: la excepción del 7/12 quedó sin efecto el 9/12. Con portada de Canva. |
+| Borrador el 14/12/2026; sale cuando Daniel lo devuelva | **Qué tipo de anteojos inteligentes te conviene**, en inglés y español. Borrador en el documento editable https://claude.ai/artifact/PXTV7V6FZtxu6iEx9mMQ6d (manda) y copia en `docs/borradores/anteojos-inteligentes.md`. Slugs: `guias/anteojos-inteligentes.html` y `guides/types-of-smart-glasses.html` | Los tres tipos (sin pantalla, con pantalla virtual grande, con pantalla en el lente), qué hace cada uno, precios con fecha y, en español, qué llega a Latinoamérica. Base de toda la sección. Reemplaza la guía solo en español: la excepción del 7/12 quedó sin efecto el 9/12. Con portada de Canva. |
 | Diciembre 2026 y enero 2027 | **Datos abiertos de anteojos** (`data/`, como el catálogo de juegos) | Unos 15 modelos con especificaciones del fabricante, precio con fecha, peso, compatibilidad y países donde se venden. Base del finder y algo que otros pueden citar. No cuenta como par de guías. |
 | Febrero 2027 | **Finder de anteojos**, en inglés y español | No encontramos ninguno independiente (9/12). Reutiliza el motor del VR Finder. **Antes de construirlo, Daniel revisa las preguntas y la lógica.** |
 | Febrero 2027, antes del lanzamiento | **Meta VR Glasses** | Salen en la primavera boreal de 2027 (unos US$ 1.300). Son un visor de VR con forma de anteojos: el puente entre las dos secciones. **En inglés y español**, enlazada con el finder. |
@@ -162,6 +164,37 @@ chat.
 ## Bitácora
 
 Lo más nuevo arriba. Una entrada por semana.
+
+### 2026-12-14 — rutina
+
+- **Números.** 28 días (14/11 al 11/12): 302 clics (antes 51), 85.880 impresiones
+  (antes 8.449), posición 8,6. Quest 3 vs 3S (EN): 51.750 impresiones, 63 clics, CTR
+  0,1%. PS5 (EN): 106 clics. Semana del 5 al 11/12: 112 clics (antes 86) y 25.349
+  impresiones (antes 27.307). Quest 3 vs 3S bajó a 12.157 impresiones y 17 clics; PS5
+  hizo 53 clics; batería (EN) está en posición 6,9 con 8 clics.
+- **Sitio vivo:** home, sitemap, directorio y cinco guías al azar en 200; los `.html`
+  redirigen con 308; los últimos tres deploys bien.
+- **Indexación:** el directorio quedó indexado el 10/12 y "cómo conectar la Quest 3 a la
+  PC sin cable" también. Siguen rastreadas y sin indexar `what-you-need-for-pcvr` y
+  `que-es-la-realidad-aumentada`, aunque el 10/12 se pidió el rastreo. Los enlaces
+  internos no lo explican (7 y 3). La de PC VR es corta y vieja: va a enero. La de
+  realidad aumentada tiene datos que quedaron viejos: se corrige cuando salga la de
+  anteojos, con enlace a ella.
+- **Arreglado:** "Quiénes somos" y la política de privacidad decían que el sitio tiene
+  publicidad, y "Quiénes somos" en inglés todavía nombraba el programa de Amazon.
+  AdSense salió del todo el 26/8 (`fa1ed76`). Ahora dicen que no hay publicidad ni
+  cookies. Queda `ads.txt` con el ID de AdSense de Daniel: se le pregunta si se saca.
+- **Guía base de anteojos:** borrador en inglés y español en el documento editable y
+  copia en `docs/borradores/`. El dato de entrada se sostuvo: según Counterpoint
+  (21/9), el 96% de los anteojos vendidos en el primer semestre no tenía pantalla y
+  Meta hizo el 94% de esos; IDC (16/9), contando distinto, da cinco de cada seis.
+  Hallazgos: Meta lanzó unos Ray-Ban sin cámara (Audio, US$349); los Display ya se
+  venden en Canadá, Reino Unido, Francia, Italia y Alemania, pero no en España ni en
+  Latinoamérica; hay venta oficial de los sin pantalla en México, Chile, Colombia y
+  Perú; en Argentina no, y Frávega muestra anteojos genéricos con cámara (CY01, GS4
+  Max, GS5 Max) a entre $110.000 y $290.000. Sale cuando Daniel la devuelva.
+- **Herramientas:** sin gasto en Composio (se buscó con WebSearch y se leyeron las
+  páginas). Mercado Libre y peru-retail dan 403 al lector; Frávega se lee bien.
 
 ### 2026-12-13 — consulta: artículo sobre SEO con agentes
 
