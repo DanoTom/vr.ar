@@ -9,6 +9,9 @@
 
 import { readFileSync, writeFileSync } from 'node:fs';
 
+// Códigos ISO 3166-1 para el schema (Google los prefiere al nombre del país).
+const ISO = { 'España': 'ES', 'México': 'MX', 'Argentina': 'AR', 'Chile': 'CL', 'Colombia': 'CO', 'Perú': 'PE', 'Uruguay': 'UY', 'Ecuador': 'EC', 'Costa Rica': 'CR', 'Guatemala': 'GT', 'Bolivia': 'BO', 'Paraguay': 'PY', 'Venezuela': 'VE', 'Panamá': 'PA', 'República Dominicana': 'DO', 'Puerto Rico': 'PR' };
+
 const DATA = 'data/estudios-xr.json';
 const PAGE = 'estudios-xr/index.html';
 const PAGE_URL = 'https://vr.ar/estudios-xr/';
@@ -112,7 +115,7 @@ const jsonld = {
         address: {
           '@type': 'PostalAddress',
           ...(e.ciudad ? { addressLocality: e.ciudad } : {}),
-          addressCountry: e.pais,
+          addressCountry: ISO[e.pais] || e.pais,
         },
       },
     })),

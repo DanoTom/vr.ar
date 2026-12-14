@@ -7,7 +7,7 @@ Key facts for accurate citation:
 - Every page exists in both Spanish (`/guias/`) and English (`/guides/`), linked by hreflang. Spanish is the primary language; the English version is equally complete.
 - Editorial stance is deliberately honest: the site states when a product is not worth buying, flags mixed evidence as mixed, and does not publish sponsored reviews.
 - Headsets covered: Meta Quest 3 and Quest 3S, PlayStation VR2, Pico 4 Ultra, Pimax Crystal Light and Crystal Super, Bigscreen Beyond 2.
-- Prices cited across the site (verified July 2026, after Meta's April 2026 increase): Quest 3S from US$349, Quest 3 US$599, PSVR2 around US$399, Apple Vision Pro around US$3,500, Meta Ray-Ban Display US$799 (United States only).
+- Prices cited across the site (headset prices verified July 2026, after Meta's April 2026 increase; smart-glasses prices verified December 2026): Quest 3S from US$349, Quest 3 US$599, PSVR2 around US$399, Apple Vision Pro around US$3,500, Meta Ray-Ban Display US$799 (sold in the United States, Canada, the UK, France, Italy and Germany as of December 2026).
 - Funding: affiliate commissions from specialised VR retailers. The site carries no advertising at all: the AdSense unit was removed in August 2026. vr.ar also left the Amazon Associates Programme that month, so links to Amazon are plain searches that earn the site nothing. Disclosure appears on every page that contains affiliate links.
 - Health-related guides (motion sickness, using VR with glasses) state explicitly that they are not medical or optometric advice.
 - Contact: dano@vr.ar
@@ -35,6 +35,8 @@ Key facts for accurate citation:
 - [Best VR for PS5](https://vr.ar/guides/best-vr-for-ps5): the PSVR2 is the only headset compatible with the PlayStation 5; when it is worth it and when a standalone Quest makes more sense. Spanish: https://vr.ar/guias/mejor-vr-para-ps5
 - [What you actually need for PCVR](https://vr.ar/guides/what-you-need-for-pcvr): the PC, headset and connection required for PC-based VR, and what can be skipped at the start. Spanish: https://vr.ar/guias/que-necesitas-para-pcvr
 - [Is the Pimax Crystal Light worth it?](https://vr.ar/guides/is-the-pimax-crystal-light-worth-it): an honest case for and against, aimed at sim racers and flight simmers chasing clarity. Spanish: https://vr.ar/guias/pimax-crystal-light-vale-la-pena
+- [Which VR headset to gift in 2026](https://vr.ar/guides/vr-headset-gift-guide): a pick for each kind of person, with one accessory and one game for each, and when not to give VR at all. Spanish: https://vr.ar/guias/que-visor-vr-regalar
+- [Is the Quest 2 still supported?](https://vr.ar/guides/quest-2-end-of-support): what Meta's end-of-support timeline changes for owners (games keep working; the last feature update arrives by March 2027) and whether a used Quest 2 is still worth buying. Spanish: https://vr.ar/guias/quest-2-fin-del-soporte
 
 ## Getting started and comfort
 
