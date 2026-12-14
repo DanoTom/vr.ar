@@ -140,7 +140,7 @@ directorio jueves", 8:39 hora de Argentina) que se desactiva sola después del
 | Hecho el 14/12 | **Publicar la guía de anteojos** y corregir las guías de realidad aumentada y de VR vs AR en los dos idiomas (ver bitácora). |
 | Lunes 21/12/2026 | **Test de anteojos: preguntas y lógica** para que Daniel las revise (adelantado el 14/12 a pedido suyo). Va con la lista de modelos del archivo de datos. Antes de escribirlas, sacar con Serper las preguntas relacionadas ("Otras preguntas de los usuarios" y búsquedas relacionadas) de cuatro o cinco búsquedas de compra de anteojos, en inglés y español: son las preguntas que la gente se hace de verdad en el camino a comprar, y sirven para el test y para ver qué le falta a la guía. Con su OK se construye en enero. |
 | En curso desde el 14/12 (ver bitácora) | **Comprobar el acceso de los rastreadores de IA:** que `https://vr.ar/robots.txt` sea el del repositorio (sin el bloque "Cloudflare Managed content") y que PerplexityBot, GPTBot y ClaudeBot reciban 200 (`curl -A`). Al 14/12 Cloudflare los bloqueaba con 403 y agregaba `Disallow` para Google-Extended, que deja al sitio fuera de las respuestas de la app de Gemini. Contradice ESTRATEGIA ("no se bloquea a los crawlers de IA"). |
-| Lunes 21/12/2026 | **IndexNow en el deploy:** archivo de clave en la raíz y un paso al final de `deploy.yml` que avise a Bing las URLs del sitemap con `lastmod` del día. Que no frene el deploy si falla. Bing alimenta buena parte de lo que encuentra ChatGPT. |
+| Ya existe desde el 27/7/2026 | **IndexNow:** `.github/workflows/indexnow.yml` avisa a Bing cada `.html` que cambia en un push a `main` (el 14/12 mandó las 8 URLs de la guía de anteojos y Bing respondió 200). El 14/12 se anotó por error como tarea nueva; no hay nada que hacer. |
 | Enero 2027 | **Reescribir "What you need for PCVR"** (EN): Google la rastreó y no la indexa. 747 palabras, de junio, título genérico. Antes, mirar la primera página de Google. |
 | Lunes 28/12/2026 | **Quest 3 vs 3S: selector "¿3 o 3S?"** dentro de la guía, en inglés y español: tres o cuatro preguntas con la lógica del Finder que terminan en una recomendación. Es lo que no tiene ninguno de los primeros resultados. Con título y descripción revisados. Se mide el 25/1. No se promete que suba la posición; sí que la página sea más útil que las de arriba. Si el core update de diciembre está en despliegue, espera a que termine. |
 | Enero 2027 | Renovar las guías "(2026)" (OPERACIONES §7). |
@@ -211,7 +211,7 @@ Lo más nuevo arriba. Una entrada por semana.
 - **Para Daniel:** mirar en Bing Webmaster Tools (ya tiene cuenta, julio 2026) cuántas
   páginas indexó Bing y el informe AI Performance. Desde acá no se puede consultar Bing.
 - **Se toma para después:** fuente y fecha de verificación por dato (empieza con el
-  archivo de anteojos), resultado del test con URL propia, IndexNow (21/12), fuentes al
+  archivo de anteojos), resultado del test con URL propia, IndexNow (ya andaba desde julio; ver Fechas), fuentes al
   final de las guías viejas cuando se renueven en enero.
 - **Se descarta o ya está:** analítica (el sitio no rastrea a nadie y así lo dice la
   política de privacidad), preguntas mensuales a cada asistente (el tiempo de Daniel
@@ -228,6 +228,11 @@ Lo más nuevo arriba. Una entrada por semana.
   los de entrenamiento, entre ellos Google-Extended, GoogleOther y
   Google-CloudVertexBot. PerplexityBot no figura ahí. Falta apagar "Enable Bot
   Preference Sync" o la instrucción de robots.txt de la regla de entrenamiento.
+  A las 14:17 UTC, con las cuatro reglas en "Allow" y Sync apagado, el bloque seguía. El
+  robots.txt del origen (`vr-ar.pages.dev/robots.txt`) está limpio: lo agrega la zona.
+  Sospecha: el ajuste viejo "Instruct AI bot traffic with robots.txt" (o "AI bot
+  traffic management with robots.txt"), que la documentación de Cloudflare ubica en la
+  configuración de Bot Fight Mode.
 - **Propuesta pendiente de Daniel:** sumar en "Quiénes somos" que no probamos los
   visores en persona y que las recomendaciones salen de especificaciones, análisis y
   la experiencia de la comunidad.
