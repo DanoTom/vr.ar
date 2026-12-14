@@ -144,7 +144,7 @@ Cola, en orden (máximo dos pares nuevos por mes):
 | Hecha el 17/11/2026 | **Qué visor regalar** (brief 6 de `docs/BRIEFS.md`) | Black Friday y Navidad. Es la única guía del año con temporada. |
 | Borrador el 14/12/2026; sale cuando Daniel lo devuelva | **Qué tipo de anteojos inteligentes te conviene**, en inglés y español. Borrador en el documento editable https://claude.ai/artifact/PXTV7V6FZtxu6iEx9mMQ6d (manda) y copia en `docs/borradores/anteojos-inteligentes.md`. Slugs: `guias/anteojos-inteligentes.html` y `guides/types-of-smart-glasses.html` | Los tres tipos (sin pantalla, con pantalla virtual grande, con pantalla en el lente), qué hace cada uno, precios con fecha y, en español, qué llega a Latinoamérica. Base de toda la sección. Reemplaza la guía solo en español: la excepción del 7/12 quedó sin efecto el 9/12. Con portada de Canva. |
 | Diciembre 2026 y enero 2027 | **Datos abiertos de anteojos** (`data/`, como el catálogo de juegos) | Unos 15 modelos con especificaciones del fabricante, precio con fecha, peso, compatibilidad y países donde se venden. Base del finder y algo que otros pueden citar. No cuenta como par de guías. |
-| Febrero 2027 | **Finder de anteojos**, en inglés y español | No encontramos ninguno independiente (9/12). Reutiliza el motor del VR Finder. **Antes de construirlo, Daniel revisa las preguntas y la lógica.** |
+| Febrero 2027 | **Finder de anteojos**, en inglés y español | El 9/12 no encontramos ninguno independiente; el 14/12 aparecieron dos en la primera página de "smart glasses quiz" (ar-xr.com e iDevice, este último con productos que no están a la venta). Ninguno tiene en cuenta el país. Reutiliza el motor del VR Finder. **Antes de construirlo, Daniel revisa las preguntas y la lógica.** |
 | Febrero 2027, antes del lanzamiento | **Meta VR Glasses** | Salen en la primavera boreal de 2027 (unos US$ 1.300). Son un visor de VR con forma de anteojos: el puente entre las dos secciones. **En inglés y español**, enlazada con el finder. |
 | Después | Comparaciones entre modelos de anteojos | Según lo que muestre Search Console. |
 
@@ -195,6 +195,14 @@ Lo más nuevo arriba. Una entrada por semana.
   Max, GS5 Max) a entre $110.000 y $290.000. Sale cuando Daniel la devuelva.
 - **Herramientas:** sin gasto en Composio (se buscó con WebSearch y se leyeron las
   páginas). Mercado Libre y peru-retail dan 403 al lector; Frávega se lee bien.
+- **Consulta de Daniel, después del informe:** propone un test para elegir anteojos, como
+  el VR Finder, y pregunta cómo convivirían los dos en la home. Ya estaba en el plan
+  para febrero. Primera página (Serper, 4 búsquedas, US$0,0012): "which smart glasses
+  should i buy" son videos, Reddit y listas, sin ningún test; "qué anteojos
+  inteligentes comprar" (AR) son tiendas, Wired y Xataka; "vr headset quiz" muestra
+  nuestro post de Reddit en el puesto 1, pero no el sitio. Propuesta: la guía trae
+  gente desde Google y el test decide; cada uno en su URL; en la home, el lugar del
+  aviso de la extensión (congelada) pasa a ser la puerta al test de anteojos.
 
 ### 2026-12-13 — consulta: artículo sobre SEO con agentes
 
