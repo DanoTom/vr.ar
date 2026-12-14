@@ -147,9 +147,11 @@ directorio jueves", 8:39 hora de Argentina) que se desactiva sola después del
 | Hecho el 14/12 (ver bitácora) | **Comprobar el acceso de los rastreadores de IA:** que `https://vr.ar/robots.txt` sea el del repositorio (sin el bloque "Cloudflare Managed content") y que PerplexityBot, GPTBot y ClaudeBot reciban 200 (`curl -A`). Al 14/12 Cloudflare los bloqueaba con 403 y agregaba `Disallow` para Google-Extended, que deja al sitio fuera de las respuestas de la app de Gemini. Contradice ESTRATEGIA ("no se bloquea a los crawlers de IA"). |
 | Ya existe desde el 27/7/2026 | **IndexNow:** `.github/workflows/indexnow.yml` avisa a Bing cada `.html` que cambia en un push a `main` (el 14/12 mandó las 8 URLs de la guía de anteojos y Bing respondió 200). El 14/12 se anotó por error como tarea nueva; no hay nada que hacer. |
 | Enero 2027 | **Reescribir "What you need for PCVR"** (EN): Google la rastreó y no la indexa. 747 palabras, de junio, título genérico. Antes, mirar la primera página de Google. Copilot la cita (35 veces): la reescritura no le saca lo que ya responde. |
-| Lunes 28/12/2026 | **Quest 3 vs 3S: selector "¿3 o 3S?"** dentro de la guía, en inglés y español: tres o cuatro preguntas con la lógica del Finder que terminan en una recomendación. Es lo que no tiene ninguno de los primeros resultados. Con título y descripción revisados. Se mide el 25/1. No se promete que suba la posición; sí que la página sea más útil que las de arriba. Si el core update de diciembre está en despliegue, espera a que termine. |
+| Jueves 17/12/2026 | **Título del directorio:** mirar la primera página de "empresas de realidad virtual", "estudios de realidad virtual" y "agencias de realidad aumentada" (Serper, España, México y Argentina) y decidir si el título suma "empresas". Si Iralta pidió otro proyecto, cambiarlo. |
+| Antes de cualquier negociación del dominio | **Cómo se transfiere un `.ar` a un comprador del exterior** (NIC Argentina): requisitos, plazos y si el período de gracia frena una transferencia. Solo investigar. |
+| Lunes 28/12/2026 | **Quest 3 vs 3S: selector "¿3 o 3S?"** dentro de la guía, en inglés y español: tres o cuatro preguntas con la lógica del Finder que terminan en una recomendación. Es lo que no tiene ninguno de los primeros resultados. Con título y descripción revisados: la descripción promete lo que el resultado de Google no puede dar (el selector, la tabla, el detalle del IPD) en vez de adelantar el veredicto. Punto de partida (28 días al 11/12): 51.750 impresiones, 63 clics, 0,12% de CTR, posición 8,6. Se mide el 25/1, junto con el título nuevo de la home ("VR Headset Quiz", cambiado el 14/12). No se promete que suba la posición; sí que la página sea más útil que las de arriba. Si el core update de diciembre está en despliegue, espera a que termine. |
 | Primer lunes de enero sin core update en despliegue | Renovar las guías "(2026)" (OPERACIONES §7). **Primero, la guía de juegos** (EN/ES): es el 83% de las citas de Copilot, el 11,5% de todo lo que Copilot cita para "what are the best vr games of 2026", y en Google pasó de 481 a 3.230 impresiones en 28 días. La lista es de junio. Antes de tocarla: primera página de "best vr games 2027" y decidir la URL. El slug lleva el año (`best-vr-games-2026`); lo que hay que evaluar es pasarla una sola vez a una URL sin año con redirección 301, para no repetir el problema cada enero. |
-| Enero 2027 | **Antes de decidir sobre afiliados:** medir cuánta gente hace clic en los botones de compra que ya tienen las guías, sin monetizar nada. Cómo medirlo se resuelve sin tocar Cloudflare; si no hay forma, se le pregunta a Daniel. Con ese número se comparan los dos caminos el 1/3. |
+| Enero 2027 | **Antes de decidir sobre afiliados:** medir cuánta gente hace clic en los botones de compra que ya tienen las guías, sin monetizar nada. Cómo medirlo se resuelve sin tocar Cloudflare; si no hay forma, se le pregunta a Daniel. Opción vista el 14/12: una función de Cloudflare Pages en `/go/<producto>` que suma un contador por producto (sin IP, sin cookies) y redirige; necesita que Daniel cree el almacenamiento en Cloudflare. Con ese número se comparan los dos caminos el 1/3. |
 | Congelado el 7/12/2026 | **Extensión de Chrome:** sigue publicada y andando, pero no se le dedica más tiempo (15 usuarios). Se descarta revisar los 90 juegos del catálogo para separar la Quest 2 de la Quest 3; solo se corrige un error puntual si alguien lo reporta. |
 | Cada tres meses (próximo: marzo 2027) | Pedirle a Daniel el export de **Enlaces** de Search Console (la API no lo da) y compararlo con la línea de base del 9/12 en `docs/METRICAS.md`. En la misma tanda, el informe **AI Performance** de Bing Webmaster Tools (citas en Copilot y consultas). |
 | Abril 2027 | **Informe de estudios XR en Iberoamérica**, con los datos del directorio (por ejemplo, cuántos de los estudios que aparecen en notas y listados ya no existen o no hacen XR). Es la primera prueba de distribución: el asistente arma la lista y los borradores, Daniel manda unos 30 correos a medios, newsletters y universidades. **Criterio fijado antes:** si salen al menos cinco enlaces o menciones reales en seis semanas, la distribución funciona y se repite con cada pieza grande; si no, se cambia el enfoque antes de invertir más. |
@@ -189,6 +191,53 @@ chat.
 ## Bitácora
 
 Lo más nuevo arriba. Una entrada por semana.
+
+### 2026-12-14 (noche) — consulta: segunda versión de la auditoría de Antigravity
+
+- La primera versión había leído la rama por defecto de GitHub
+  (`claude/gracious-cannon-4jk7g7`, congelada el 30/8), no `main`. La rehízo sobre
+  `main` (658c612). Esta vez casi todo lo técnico era cierto. Corregido en f427051:
+  - Un enlace a "Quiénes somos" metido por error dentro del breadcrumb de 8 guías.
+  - "2024–2025" en el texto y el schema del Quest 3, y "Updated February 2026" en el
+    schema `WebSite`. El título de la home suma "VR Headset Quiz" (ninguna consulta con
+    "quiz" nos dio impresiones en 28 días; la home vive de "vr finder"). El título en
+    español no se tocó: apunta a "lentes de realidad virtual".
+  - `llms.txt`: países de los Ray-Ban Display a diciembre, fecha de los precios de
+    anteojos y las guías de regalo y de la Quest 2, que faltaban.
+  - Las guías de juegos (EN/ES) no enlazaban al catálogo: ahora sí, con una línea
+    debajo de la introducción.
+  - El directorio solo recibía un enlace interno (`guias/index.html`). Ahora también
+    desde "Qué es la realidad virtual", "Qué es la realidad aumentada" y "VR vs AR",
+    en español. Tiene imagen para cuando se comparte (`og-estudios-xr.jpg`, recorte de
+    la portada de VR vs AR, provisoria hasta que Daniel haga una con Gemini) y códigos
+    ISO de país en el schema.
+- **Cierto, pero para Daniel:** la rama por defecto del repo público sigue siendo la de
+  agosto. Cambiarla a `main` no afecta el deploy ni las tareas programadas (las dos
+  traen `main`). Es una configuración de su cuenta de GitHub: se le pregunta.
+- **Cierto, riesgo exagerado:** la URL del proyecto de Iralta lleva el nombre del tema
+  ("ass-titties…"). Que eso dispare SafeSearch sobre la página es improbable (se
+  clasifica por el contenido de la página, no por una URL saliente) y los filtros de
+  empresa van por dominio. Igual es un directorio para empresas. Alternativa vista: el
+  gemelo digital de la Alhambra (iralta.com, publicado el 11/11/2026). El correo del
+  15/12 ya les ofrece mostrar otro proyecto; decide Daniel.
+- **Cierto, menor, no se hace:** 570 enlaces internos terminan en `.html` y Cloudflare
+  los redirige con 308. Las canónicas y el sitemap ya usan la URL limpia, y el
+  servidor local de verificación necesita el `.html`. El JSON-LD de `/es/` sigue con
+  las descripciones de producto en inglés; no es un error para Google.
+- **CTR, comprobado:** `quest-3-vs-quest-3s`, 51.750 impresiones y 63 clics (0,12%),
+  posición 8,6; "meta quest 3 vs 3s" sola: 11.825 impresiones, 0,09%. La de PS5, en
+  posición parecida, 0,74% (no 1,3% como decía el informe). La explicación del informe
+  (la descripción ya da el veredicto) es plausible pero no está probada; se prueba en
+  esta página el 28/12 y se mide el 25/1 antes de cambiar la regla de `ESTILO.md`.
+- **Se descarta:** que el `ItemList` sea la causa de las citas de Copilot (Copilot cita
+  lo que Bing rankea para "best vr games 2026"); `ItemList` en la guía de anteojos (no
+  es un ranking); `sameAs` y bloque de autor con perfiles de Daniel (son personales:
+  decide él); `x-default` en el sitemap (opcional).
+- **Para más adelante, anotado en Fechas:** título del directorio con "empresas"
+  (jueves 17/12, primero la primera página); estudio destacado por país o rubro como tercera
+  forma de la fase 3 (`DIRECTORIO.md`; el pedido de presupuesto ya estaba); contador `/go/` sin cookies para medir
+  clics de compra en enero; averiguar cómo se transfiere un `.ar` a un comprador del
+  exterior, antes de cualquier negociación.
 
 ### 2026-12-14 — consulta: auditoría de otra IA (Antigravity)
 

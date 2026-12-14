@@ -135,6 +135,10 @@ Se prueban dos formas, con los estudios que respondieron:
 1. **Ficha destacada** por una cuota mensual baja (del orden de US$ 20 a 50).
 2. **"Pedí presupuesto":** un formulario que reparte consultas de empresas entre los
    estudios que corresponden. Las primeras consultas, gratis; después, por consulta.
+3. **Estudio destacado por país o por rubro** (sumado el 14/12/2026, de una auditoría
+   externa): un solo lugar por página de país o de rubro, por mes. Con tres a cinco
+   estudios alcanza la meta, en vez de las 15 o 20 fichas pagas que pide la opción 1.
+   Solo tiene sentido si esas páginas tienen tráfico propio.
 
 **Meta:** unos cientos de dólares por mes, que es lo que Daniel considera razonable.
 Los precios los decide Daniel.
