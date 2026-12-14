@@ -130,7 +130,9 @@ asistente lo convierte al template y verifica. Paso a paso:
    - `.guide-disclosure`: versión completa de afiliados si la página tiene links de
      compra; versión corta si no. Páginas de salud (mareos, anteojos) agregan "esto no es
      consejo médico/óptico".
-3. **Imagen hero.** Daniel manda webp/png en zip → convertir a JPG con el pipeline de
+3. **Imagen hero.** Desde el 14/12/2026 la genera Daniel con Gemini (Nano Banana 3) a
+   partir de un prompt que le pasa el asistente (3:2, sin logos ni texto). Daniel manda
+   webp/png/jpg en zip → convertir a JPG con PIL o con el pipeline de
    Chromium (ver §6), calidad 70–82, objetivo <200KB, ~1536×1024. Guardar en
    `assets/img/`, usarla como hero **y** como `og:image` **y** en el JSON-LD.
 4. **Enlazado interno.** Mínimo: 1–2 links a guías relacionadas + 1 link al quiz. Revisar

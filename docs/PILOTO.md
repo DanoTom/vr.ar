@@ -33,6 +33,15 @@
   hechas para que las citen (informe anual, guías base de sección, análisis) salen
   firmadas como **Dano**, con la pasada final de Daniel. Reglas en `docs/ESTILO.md`.
   Daniel no tiene visor ni anteojos; avisa si consigue alguno.
+- **Portadas con Gemini** (14/12/2026): las imágenes las genera Daniel con Gemini (Nano
+  Banana 3), que da mejores resultados que Canva. El asistente escribe el prompt (3:2,
+  sin logos ni texto) y se lo pide cuando una pieza está por salir; después la pasa a JPG
+  según OPERACIONES §3. Canva queda como alternativa.
+- **Guías y tests** (14/12/2026): las guías traen la gente desde Google; los tests
+  ayudan a decidir. Cada test tiene su URL. La home sigue siendo el VR Finder, y el lugar
+  del aviso de la extensión pasa a ser la puerta al test de anteojos. Los dos tests se
+  derivan entre sí con un enlace, sin tocar la lógica del Finder. Llevar de las guías a
+  los tests solo donde sirva al lector.
 
 ## La rutina de cada lunes
 
@@ -75,6 +84,13 @@
 un error. Google tarda en reaccionar, y si todo cambia todo el tiempo no hay forma de
 saber qué funcionó.
 
+**Durante el despliegue de un core update no se edita ninguna guía** (regla del
+13/12/2026, aclarada el 14/12). Antes de editar, mirar el panel de estado de Google
+(`curl -s https://status.search.google.com/incidents.json`). Un core update anunciado
+que todavía no empezó no frena nada: las guías nuevas y las correcciones de errores
+pueden salir antes. Mientras dura, se trabaja en lo que no es una guía (directorio,
+datos, borradores) y lo demás espera a que termine.
+
 ## La sesión de los jueves (diciembre 2026 a febrero 2027)
 
 Acordada con Daniel el 30/11/2026, porque el directorio es investigación pesada y los
@@ -105,7 +121,8 @@ directorio jueves", 8:39 hora de Argentina) que se desactiva sola después del
 - Mandarle mensajes a terceros. El asistente deja borradores; los envía Daniel.
 - Gastar plata o contratar servicios.
 - Tocar DNS, Cloudflare, NIC Argentina o cualquier cuenta a nombre de Daniel. Excepción
-  autorizada el 28/11/2026: generar imágenes de portada con el Canva de Daniel.
+  autorizada el 28/11/2026: generar imágenes de portada con el Canva de Daniel (desde el
+  14/12 las hace él con Gemini; Canva queda como alternativa).
 - Todo lo que tenga que ver con la venta del dominio, más allá de investigar y preparar
   material.
 
@@ -116,13 +133,14 @@ directorio jueves", 8:39 hora de Argentina) que se desactiva sola después del
 | Primer lunes de cada mes | Completar la fila del mes en `docs/METRICAS.md`. Los usuarios de la extensión se leen de la ficha pública de la tienda; no hace falta pedirle el CSV a Daniel. |
 | Noviembre 2026 | Revisión de noviembre (criterios en `docs/METRICAS.md`) y contenido de regalos (`docs/BRIEFS.md`). |
 | Desde el 1/12/2026 | Recordarle a Daniel que renueve el dominio antes del 13/01/2027. Mientras corre el período de gracia, NIC no permite transferirlo: si hay una venta en curso, es crítico. |
-| Hecho en parte el 30/11 (ver bitácora) | **Imágenes con Canva** (pedido de Daniel del 28/11): probar el flujo con la portada de la guía de regalos, usando el prompt del brief 6 de `docs/BRIEFS.md`, y después con la de la Quest 2. Si funciona, toda guía nueva sale con portada propia. Flujo: generar en 3:2 con `generate-image` (Daniel pidió que el prompt lo escriba el asistente) → bajar el archivo → JPG de 1536×1024 y menos de 200 KB (OPERACIONES §3) → usarla como portada, `og:image` y en el JSON-LD. Sin logos ni texto en la imagen. Si la imagen no se puede bajar directo, probar armar un diseño con ella y exportarlo; si tampoco, avisarle a Daniel. |
+| Reemplazado el 14/12 | **Imágenes con Canva** (pedido del 28/11): ahora las portadas las hace Daniel con Gemini; ver "Decisiones vigentes". La prueba con Canva está en la bitácora del 30/11. |
 | Hecho el 30/11 | Actualizar los precios de la guía de regalos con las ofertas reales de Black Friday (27/11). Revisar con `node tools/gsc-inspect.mjs --sitemaps <url>` si Google ya indexó la guía de regalos y la de la Quest 2. |
 | Jueves 10/12/2026 | **Directorio en línea, versión mínima.** Una sola página en español con las fichas verificadas, ordenadas por país dentro de la misma página. Página propia por país recién cuando un país sume cinco estudios. Con su archivo de datos legible por máquina, en el sitemap y enlazada desde el sitio. Si el 10/12 no alcanza, se termina el lunes 14. |
 | Martes 15/12/2026 | **Daniel manda los 11 avisos de inclusión del directorio** (`docs/correos-directorio.md`, ya personalizados). El motivo es que revisen su ficha, no pedir un enlace. Las respuestas, correcciones y enlaces se anotan en el registro de ese archivo. |
-| Cuando Daniel devuelva el borrador de anteojos | **Publicar la guía de anteojos** con su pasada y la portada de Canva (el prompt está en el documento). En la misma tanda: corregir la guía de realidad aumentada en los dos idiomas (dice que los Display se venden solo en EE.UU., que México es el único país latinoamericano con venta oficial y que los Ray-Ban Meta arrancan en US$379) y enlazarla con la nueva; sumar las dos páginas al sitemap, a los hubs de guías y a `llms.txt`. |
+| Hecho el 14/12 | **Publicar la guía de anteojos** y corregir las guías de realidad aumentada y de VR vs AR en los dos idiomas (ver bitácora). |
+| Lunes 21/12/2026 | **Test de anteojos: preguntas y lógica** para que Daniel las revise (adelantado el 14/12 a pedido suyo). Va con la lista de modelos del archivo de datos. Con su OK se construye en enero. |
 | Enero 2027 | **Reescribir "What you need for PCVR"** (EN): Google la rastreó y no la indexa. 747 palabras, de junio, título genérico. Antes, mirar la primera página de Google. |
-| Lunes 28/12/2026 | **Quest 3 vs 3S: selector "¿3 o 3S?"** dentro de la guía, en inglés y español: tres o cuatro preguntas con la lógica del Finder que terminan en una recomendación. Es lo que no tiene ninguno de los primeros resultados. Con título y descripción revisados. Se mide el 25/1. No se promete que suba la posición; sí que la página sea más útil que las de arriba. |
+| Lunes 28/12/2026 | **Quest 3 vs 3S: selector "¿3 o 3S?"** dentro de la guía, en inglés y español: tres o cuatro preguntas con la lógica del Finder que terminan en una recomendación. Es lo que no tiene ninguno de los primeros resultados. Con título y descripción revisados. Se mide el 25/1. No se promete que suba la posición; sí que la página sea más útil que las de arriba. Si el core update de diciembre está en despliegue, espera a que termine. |
 | Enero 2027 | Renovar las guías "(2026)" (OPERACIONES §7). |
 | Enero 2027 | **Antes de decidir sobre afiliados:** medir cuánta gente hace clic en los botones de compra que ya tienen las guías, sin monetizar nada. Cómo medirlo se resuelve sin tocar Cloudflare; si no hay forma, se le pregunta a Daniel. Con ese número se comparan los dos caminos el 1/3. |
 | Congelado el 7/12/2026 | **Extensión de Chrome:** sigue publicada y andando, pero no se le dedica más tiempo (15 usuarios). Se descarta revisar los 90 juegos del catálogo para separar la Quest 2 de la Quest 3; solo se corrige un error puntual si alguien lo reporta. |
@@ -142,9 +160,9 @@ Cola, en orden (máximo dos pares nuevos por mes):
 |---|---|---|
 | Hecha el 23/11/2026 | **Qué pasa con la Quest 2** (y si conviene comprarla usada) | Meta cerró las funciones nuevas: la última actualización con funciones, v2.13, sale entre enero y marzo de 2027, y las de seguridad siguen hasta diciembre de 2027. Los juegos instalados siguen andando; desde diciembre de 2027 no se publican apps nuevas para ella. Mucha gente en Latinoamérica tiene una o la compra usada, y la confusión ("ya no tiene soporte") es grande. Fuentes: páginas de ayuda y de seguridad de Meta y su blog de desarrolladores. |
 | Hecha el 17/11/2026 | **Qué visor regalar** (brief 6 de `docs/BRIEFS.md`) | Black Friday y Navidad. Es la única guía del año con temporada. |
-| Borrador el 14/12/2026; sale cuando Daniel lo devuelva | **Qué tipo de anteojos inteligentes te conviene**, en inglés y español. Borrador en el documento editable https://claude.ai/artifact/PXTV7V6FZtxu6iEx9mMQ6d (manda) y copia en `docs/borradores/anteojos-inteligentes.md`. Slugs: `guias/anteojos-inteligentes.html` y `guides/types-of-smart-glasses.html` | Los tres tipos (sin pantalla, con pantalla virtual grande, con pantalla en el lente), qué hace cada uno, precios con fecha y, en español, qué llega a Latinoamérica. Base de toda la sección. Reemplaza la guía solo en español: la excepción del 7/12 quedó sin efecto el 9/12. Con portada de Canva. |
-| Diciembre 2026 y enero 2027 | **Datos abiertos de anteojos** (`data/`, como el catálogo de juegos) | Unos 15 modelos con especificaciones del fabricante, precio con fecha, peso, compatibilidad y países donde se venden. Base del finder y algo que otros pueden citar. No cuenta como par de guías. |
-| Febrero 2027 | **Finder de anteojos**, en inglés y español | El 9/12 no encontramos ninguno independiente; el 14/12 aparecieron dos en la primera página de "smart glasses quiz" (ar-xr.com e iDevice, este último con productos que no están a la venta). Ninguno tiene en cuenta el país. Reutiliza el motor del VR Finder. **Antes de construirlo, Daniel revisa las preguntas y la lógica.** |
+| Hecha el 14/12/2026 | **Qué tipo de anteojos inteligentes te conviene**, en inglés y español. Borrador en el documento editable https://claude.ai/artifact/PXTV7V6FZtxu6iEx9mMQ6d (manda) y copia en `docs/borradores/anteojos-inteligentes.md`. Slugs: `guias/anteojos-inteligentes.html` y `guides/types-of-smart-glasses.html` | Los tres tipos (sin pantalla, con pantalla virtual grande, con pantalla en el lente), qué hace cada uno, precios con fecha y, en español, qué llega a Latinoamérica. Base de toda la sección. Reemplaza la guía solo en español: la excepción del 7/12 quedó sin efecto el 9/12. Daniel la aprobó sin cambios; portada hecha por él con Gemini. |
+| Diciembre 2026, antes del test | **Datos abiertos de anteojos** (`data/`, como el catálogo de juegos) | Unos 15 modelos con especificaciones del fabricante, precio con fecha, peso, compatibilidad y países donde se venden. Base del finder y algo que otros pueden citar. No cuenta como par de guías. |
+| Enero 2027 (adelantado el 14/12 a pedido de Daniel) | **Finder de anteojos**, en inglés y español | El 9/12 no encontramos ninguno independiente; el 14/12 aparecieron dos en la primera página de "smart glasses quiz" (ar-xr.com e iDevice, este último con productos que no están a la venta). Ninguno tiene en cuenta el país. Reutiliza el motor del VR Finder. **Antes de construirlo, Daniel revisa las preguntas y la lógica** (el 21/12). En la home ocupa el lugar del aviso de la extensión; ver "Guías y tests" en Decisiones vigentes. |
 | Febrero 2027, antes del lanzamiento | **Meta VR Glasses** | Salen en la primavera boreal de 2027 (unos US$ 1.300). Son un visor de VR con forma de anteojos: el puente entre las dos secciones. **En inglés y español**, enlazada con el finder. |
 | Después | Comparaciones entre modelos de anteojos | Según lo que muestre Search Console. |
 
@@ -164,6 +182,28 @@ chat.
 ## Bitácora
 
 Lo más nuevo arriba. Una entrada por semana.
+
+### 2026-12-14 — guía de anteojos publicada
+
+- **Daniel aprobó la guía sin cambios** y mandó la portada hecha con Gemini (Nano
+  Banana 3): tres anteojos sobre un escritorio, uno de cada tipo, sin marcas. Desde
+  ahora las imágenes las hace él (ver "Decisiones vigentes").
+- **Publicadas** `guias/anteojos-inteligentes` y `guides/types-of-smart-glasses`
+  (commit 3d0318b), firmadas Dano, con la portada como hero, `og:image` y en el JSON-LD.
+  Sumadas a los dos hubs (Conocimiento base), al sitemap y a `llms.txt`. Antes de
+  publicar se miró el panel de estado de Google: el core update de diciembre estaba
+  anunciado y sin empezar.
+- **Correcciones de error**, fuera de la regla de las cuatro semanas: las guías de
+  realidad aumentada y de VR vs AR decían que los Display se venden solo en Estados
+  Unidos. Ahora dicen que llegaron a Canadá, Reino Unido, Francia, Italia y Alemania
+  entre septiembre y octubre de 2026, que los de Meta arrancan en US$249 y que en
+  Latinoamérica se venden oficialmente en México, Chile, Colombia y Perú. Las cuatro
+  enlazan a la guía nueva.
+- **Test de anteojos adelantado a enero**, a pedido de Daniel. Su dato: ningún conocido
+  suyo tiene visor y varios tienen los Ray-Ban Meta con cámara. Coincide con
+  Counterpoint e IDC. Las preguntas y la lógica van el lunes 21/12.
+- **Qué mirar:** el 11/1, si Google indexó las dos URLs nuevas (Daniel pide la
+  indexación en Search Console); las impresiones, en la medición de febrero.
 
 ### 2026-12-14 — rutina
 

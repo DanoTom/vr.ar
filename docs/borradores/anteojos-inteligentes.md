@@ -1,5 +1,9 @@
 # Borrador — guía base de anteojos inteligentes (14/12/2026)
 
+**Publicada el 14/12/2026**, sin cambios de Daniel: `guias/anteojos-inteligentes.html` y
+`guides/types-of-smart-glasses.html`. Este archivo queda como registro; lo que manda es
+la página publicada.
+
 Estado: borrador para la pasada de Daniel. No publicado. Firma: Dano.
 Documento editable para la pasada: https://claude.ai/artifact/PXTV7V6FZtxu6iEx9mMQ6d (manda sobre este archivo).
 Slugs: `guias/anteojos-inteligentes.html` · `guides/types-of-smart-glasses.html`
@@ -164,8 +168,8 @@ Same list as the Spanish version, minus the Latin American launch articles and t
 
 ---
 
-## Portada (Canva)
+## Portada (la hizo Daniel con Gemini)
 
-Prompt para generar en Canva (3:2, foto realista):
+Prompt (3:2, foto realista). Se pensó para Canva; Daniel la generó con Gemini (Nano Banana 3):
 
 > Photorealistic wide 3:2 photo: three pairs of modern smart glasses lying side by side on a light wooden desk near a window. Left: classic black sunglasses-style frames with a tiny camera lens in the corner of the frame. Middle: clear-frame everyday glasses with a small, faint glowing green rectangle on the right lens, like a tiny heads-up display. Right: slightly thicker dark glasses with a USB-C cable plugged into the end of one temple, the cable running to a smartphone lying on the desk. Soft natural daylight, shallow depth of field, realistic proportions. No logos, no brand names, no text.
