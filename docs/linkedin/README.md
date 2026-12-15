@@ -10,51 +10,75 @@ sin que Daniel lo lea.
 
 ## 1. Crear la página (una sola vez, unos 30 minutos)
 
+Completado el 16/12/2026 con todos los campos que pide LinkedIn, en el orden en que los
+pide. Hace falta una cuenta personal para crearla; quienes administran la página no se
+muestran en público. Si algún campo aparece distinto, Daniel avisa y se ajusta.
+
+### Paso 1: el formulario de creación
+
 En LinkedIn: menú **Para empresas** → **Crear una página de empresa** → **Empresa**.
-Hace falta una cuenta personal para crearla; quienes administran la página no se
-muestran en público.
 
 | Campo | Qué poner |
 |---|---|
-| Nombre | vr.ar |
-| URL pública | `linkedin.com/company/vr-ar` (si está tomada: `vr-ar-guias`) |
-| Sitio web | https://vr.ar |
+| Nombre | `vr.ar` |
+| URL pública de LinkedIn | `vr-ar` → queda `linkedin.com/company/vr-ar`. Si está tomada: `vr-ar-guias`. |
+| Sitio web | `https://vr.ar` |
 | Sector | Tecnología, información e internet |
-| Tamaño | 0-1 empleados |
-| Tipo | Autónomo |
-| Logo | `logo-400.png` (esta carpeta; el logo nuevo del 15/12) |
-| Eslogan | ver abajo |
-| Ubicación | opcional; si se pone, solo "Argentina" |
+| Tamaño de la organización | 0-1 empleados |
+| Tipo de organización | Empresa individual. (Antes decía "Autónomo"; en la página se lee como "freelancer", y vr.ar es un sitio con marca propia.) |
+| Logo | `logo-400.png` (esta carpeta) |
+| Eslogan | el de abajo, en español |
+| Casilla de verificación | marcarla (confirma que sos el representante de vr.ar) |
 
-Después de crearla, en **Editar página**:
+### Paso 2: Editar página, ya creada
 
-- **Imagen de portada:** `banner-2256x382.jpg` (la versión grande se ve más nítida; si
-  LinkedIn la rechaza, `banner-1128x191.jpg`). Es un recorte de la imagen de Gemini
-  del directorio.
-- **Descripción** (Acerca de) y **especialidades:** ver abajo.
-- **Idiomas:** en "Administrar idiomas" se suma el inglés y se pegan el eslogan y la
-  descripción en inglés. LinkedIn muestra cada versión según el idioma de quien mira.
-- **Botón:** "Visitar sitio web", a https://vr.ar
+| Sección | Campo | Qué poner |
+|---|---|---|
+| Encabezado | Imagen de portada | `banner-2256x382.jpg`. Si la rechaza, `banner-1128x191.jpg`. |
+| Encabezado | Botón personalizado | Activarlo. Texto: **Visitar sitio web**. URL: `https://vr.ar/estudios-xr/` (la página existe por el directorio, así que el botón lleva ahí). |
+| Información | Descripción | la de abajo, en español |
+| Información | Sitio web | `https://vr.ar` |
+| Información | Teléfono | vacío |
+| Información | Año de fundación | 2026 (o el año en que arrancó el sitio, si fue antes) |
+| Información | Especialidades | las de abajo, una por una |
+| Ubicaciones | Ubicación | Opcional. Si la pide: país Argentina y la ciudad, sin dirección. |
+| Idiomas | Agregar idioma | Inglés: nombre `vr.ar`, más el eslogan y la descripción en inglés. LinkedIn muestra cada versión según el idioma de quien mira. |
+| El resto | Compromisos, formularios, páginas de producto, boletín | nada |
+
+### Paso 3: antes del primer post
+
+- Si LinkedIn ofrece verificar la página, hacerlo con un correo `@vr.ar`.
+- Si deja seguir otras páginas como vr.ar, seguir a los 11 estudios de la tabla de abajo:
+  ven el seguimiento y etiquetarlos después funciona mejor.
+- Invitar a seguir la página solo a contactos del sector (tecnología, XR, educación,
+  empresas). A la familia y amigos no: no suman y LinkedIn da pocas invitaciones por mes.
+- No publicar nada hasta el jueves 17.
 
 Cuando esté creada, pasarle la URL al asistente: se suma al schema del sitio
 (`sameAs` de la organización) y a la página del directorio.
 
 ### Eslogan (máximo 120 caracteres)
 
-Español:
+Es la línea que aparece debajo del nombre. Ahora nombra el directorio, que es la razón de
+la página.
 
-> Guías, tests y datos abiertos sobre realidad virtual y aumentada, en español e inglés.
+Español (96 caracteres):
 
-Inglés:
+> Guías de realidad virtual y aumentada, y un directorio de estudios XR de Latinoamérica y España.
 
-> Plain-language guides, quizzes and open data on virtual and augmented reality, in English and Spanish.
+Inglés (90 caracteres):
 
-### Descripción (Acerca de)
+> Plain-language VR and AR guides, and a directory of XR studios in Latin America and Spain.
+
+### Descripción (Acerca de, máximo 2.000 caracteres)
+
+Google muestra las primeras líneas de la descripción cuando alguien busca la página, así
+que la primera oración dice qué es vr.ar y nombra el directorio.
 
 Español:
 
 > vr.ar es un sitio independiente y gratuito sobre realidad virtual y aumentada, en
-> español y en inglés.
+> español y en inglés, con un directorio de estudios XR de Latinoamérica y España.
 >
 > Tiene cuatro partes:
 >
@@ -63,9 +87,8 @@ Español:
 > marea, qué son los anteojos inteligentes.
 > • Un catálogo de compatibilidad de 90 juegos de VR, revisado tienda por tienda y
 > publicado como datos abiertos.
-> • Un directorio de estudios de realidad virtual y aumentada de Latinoamérica y España.
-> Para entrar, cada estudio necesita un proyecto reciente que se pueda ver, y figurar no
-> tiene costo.
+> • El directorio de estudios de realidad virtual y aumentada. Para entrar, cada estudio
+> necesita un proyecto reciente que se pueda ver, y figurar no tiene costo.
 >
 > El sitio no tiene publicidad y ninguna marca paga por una recomendación.
 >
@@ -74,7 +97,7 @@ Español:
 Inglés:
 
 > vr.ar is an independent, free site about virtual and augmented reality, in English and
-> Spanish.
+> Spanish, with a directory of XR studios in Latin America and Spain.
 >
 > It has four parts:
 >
@@ -84,17 +107,20 @@ Inglés:
 > about motion sickness, what smart glasses are.
 > • A compatibility catalogue of 90 VR games, checked store by store and published as
 > open data.
-> • A directory of VR and AR studios in Latin America and Spain. To be listed, each
-> studio needs a recent project anyone can see, and listing is free.
+> • The directory of VR and AR studios. To be listed, each studio needs a recent project
+> anyone can see, and listing is free.
 >
 > The site carries no advertising, and no brand pays for a recommendation.
 >
 > Contact: dano@vr.ar
 
-### Especialidades
+### Especialidades (hasta 20)
 
-Realidad virtual, Realidad aumentada, Visores de VR, Anteojos inteligentes, Realidad
-mixta, Estudios XR, Datos abiertos
+No cambian con el idioma, así que van en los dos:
+
+Realidad virtual, Realidad aumentada, Realidad mixta, Visores de VR, Anteojos
+inteligentes, Estudios XR, Datos abiertos, Virtual reality, Augmented reality, VR
+headsets, Smart glasses, XR studios
 
 ## 2. Primer post: jueves 17/12, cuando esté en línea la versión en inglés
 
