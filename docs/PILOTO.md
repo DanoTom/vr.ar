@@ -55,8 +55,8 @@
   post por mes más los hitos. Se evalúa el 1/3/2027.
 - **Logo nuevo** (15/12/2026): el visor con un lente lleno (VR) y un aro (AR), generado
   por Daniel con Gemini y redibujado en SVG (`docs/marca/`). Ya está en los íconos del
-  sitio y en LinkedIn. El encabezado "VR.AR" en Orbitron se cambia en un segundo paso,
-  con OK de Daniel después de ver cómo queda.
+  sitio, en el encabezado de todas las páginas, en la imagen para compartir de la home y
+  en LinkedIn. Medidas, archivos y kit para redes en `docs/marca/README.md`.
 
 ## La rutina de cada lunes
 
@@ -205,6 +205,24 @@ chat.
 
 Lo más nuevo arriba. Una entrada por semana.
 
+### 2026-12-15 (noche) — medidas del logo, kit para redes y encabezado
+
+- Gemini mandó una lámina de especificaciones técnicas. Sus números no coinciden con su
+  propio dibujo (cápsula, lentes y hueco del aro), así que se tomó como guía y no al pie
+  de la letra. Se adoptó lo que servía: los dos lentes del mismo tamaño y el aro con el
+  mismo trazo que la cápsula. Detalle en `docs/marca/README.md`.
+- Medidas fijadas en `tools/gen-marca.py`, que arma los SVG (símbolo en tres colores,
+  ícono cuadrado, logo horizontal en cuatro versiones, la palabra convertida en trazos)
+  y la fuente del encabezado. `tools/gen-marca-png.js` arma los PNG: kit para redes en
+  `docs/marca/kit/` (perfil 400 y 1080, logo horizontal con y sin fondo, firma de
+  correo, símbolo solo), más `apple-touch-icon.png`, `logo-512.png` y el logo de
+  LinkedIn. El favicon dibujado para 16 px no cambió.
+- Encabezado: el "VR.AR" en Orbitron pasó a símbolo + "vr.ar" en Inter Display Bold en
+  las 49 páginas, solo con CSS (`.topbar-logo` y una fuente de 1,5 KB). El HTML no se
+  tocó. Mide 79 × 21 px; probado en escritorio y a 390 px.
+- `og-image.jpg` y `og-image-es.jpg`: el "VR.AR" viejo reemplazado por el logo nuevo.
+  LinkedIn, WhatsApp y X guardan la imagen vieja un tiempo.
+
 ### 2026-12-15 (noche) — logo nuevo
 
 - Daniel propuso renovar el logo antes de salir a LinkedIn. Prompt del asistente;
@@ -218,8 +236,7 @@ Lo más nuevo arriba. Una entrada por semana.
 - Reemplazados: `favicon.svg`, `favicon.ico` (16, 32 y 48; antes solo 48),
   `favicon-48.png`, `favicon-96.png`, `apple-touch-icon.png`, `assets/img/logo-512.png`
   (logo del schema) y `docs/linkedin/logo-400.png`. Fuentes y reglas en `docs/marca/`.
-- Pendiente, segundo paso: la palabra "vr.ar" (Inter Display Bold) en el encabezado y en
-  `og-image.jpg`. Se le muestra a Daniel antes.
+- Segundo paso (encabezado y `og-image.jpg`): hecho, ver la entrada de arriba.
 
 ### 2026-12-15 (noche) — página de LinkedIn
 

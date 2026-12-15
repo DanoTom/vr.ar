@@ -53,6 +53,9 @@ Las tipografías (Orbitron, Unbounded, Exo 2) **se sirven desde vr.ar**, no desd
 Fonts: `assets/fonts/*.woff2` (15 archivos, subsets `latin` y `latin-ext`) declarados en
 `assets/css/fonts.css`, que va enlazado **antes** de `styles.css` en las 35 páginas. Cada
 página además hace `preload` de `exo2-400-latin.woff2`, que es la fuente del texto.
+Desde el 15/12/2026 hay una más, `interdisplay-700-vrar.woff2` (Inter Display Bold, OFL,
+1,5 KB, solo las letras de "vr.ar"), para el logo del encabezado. Sale de
+`tools/gen-marca.py`; ver `docs/marca/README.md`.
 
 Motivo: cargarlas desde `fonts.googleapis.com` obligaba al visitante a resolver y
 negociar dos dominios externos antes de ver texto — en un celular con 4G lento eso son

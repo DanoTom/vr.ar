@@ -52,14 +52,27 @@ body{
   display:flex;align-items:center;justify-content:space-between;
   padding:24px 0 0;
 }
+/* Logo: símbolo (visor VR + anillo AR) y "vr.ar" en Inter Display Bold.
+   Medidas sacadas del logo horizontal de docs/marca/ (tools/gen-marca.py):
+   el símbolo mide 0.889em de alto y 1.689em de ancho, queda a 0.25em del texto
+   y su centro cae en la mitad de la altura de la x. El HTML dice "VR<span>.</span>AR". */
 .topbar-logo{
-  font-family:'Orbitron',monospace;
-  font-size:1rem;font-weight:700;
-  letter-spacing:0.16em;
-  color:rgba(255,255,255,0.4);
-  transition: color 0.2s ease;
+  font-family:'vr.ar logo','Inter',system-ui,sans-serif;
+  font-size:1.3rem;font-weight:700;line-height:1;
+  letter-spacing:-0.035em;
+  text-transform:lowercase;
+  color:#fff;
+  white-space:nowrap;
+  transition:opacity 0.2s ease;
 }
-.topbar-logo:hover { color: rgba(255,255,255,0.75); }
+.topbar-logo::before{
+  content:"";display:inline-block;
+  width:1.689em;height:0.889em;
+  margin-right:0.25em;
+  vertical-align:-0.187em;
+  background:url('../img/simbolo.svg') no-repeat center/contain;
+}
+.topbar-logo:hover { opacity:0.8; }
 .topbar-logo span{color:var(--cyan)}
 
 /* ─── LANG SWITCH ────────────── */
