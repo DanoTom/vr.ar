@@ -85,6 +85,10 @@ no publicar páginas con uno o dos.
 - **Solo en español.** Es una excepción a la regla del par EN/ES de
   `docs/OPERACIONES.md`, porque el público es hispanohablante. Brasil queda afuera por
   ahora: es otro idioma y otro mercado.
+  **Corregido el 15/12/2026, a pedido de Daniel:** se publica también en inglés, con las
+  mismas fichas, para empresas de EE.UU., Canadá y el Reino Unido que buscan un estudio
+  de la región. Siguen sin entrar estudios de países de habla inglesa. Motivo y primera
+  página revisada: bitácora del 15/12 en `docs/PILOTO.md`.
 - Las fichas se suman en las rutinas de los lunes, además de la acción SEO de la
   semana. No cuentan para el máximo de dos pares de guías nuevas por mes.
 

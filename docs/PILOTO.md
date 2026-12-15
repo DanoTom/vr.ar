@@ -45,6 +45,11 @@
   del aviso de la extensión pasa a ser la puerta al test de anteojos. Los dos tests se
   derivan entre sí con un enlace, sin tocar la lógica del Finder. Llevar de las guías a
   los tests solo donde sirva al lector.
+- **Directorio también en inglés** (15/12/2026): las mismas fichas de estudios de
+  Latinoamérica y España, traducidas, para empresas de EE.UU., Canadá y el Reino Unido que
+  buscan un estudio en su zona horaria. No se suman estudios de países de habla inglesa
+  (ahí mandan Clutch y compañía). Se mide aparte; el criterio del 1/3 sigue siendo el de
+  la página en español.
 
 ## La rutina de cada lunes
 
@@ -147,6 +152,7 @@ directorio jueves", 8:39 hora de Argentina) que se desactiva sola después del
 | Hecho el 14/12 (ver bitácora) | **Comprobar el acceso de los rastreadores de IA:** que `https://vr.ar/robots.txt` sea el del repositorio (sin el bloque "Cloudflare Managed content") y que PerplexityBot, GPTBot y ClaudeBot reciban 200 (`curl -A`). Al 14/12 Cloudflare los bloqueaba con 403 y agregaba `Disallow` para Google-Extended, que deja al sitio fuera de las respuestas de la app de Gemini. Contradice ESTRATEGIA ("no se bloquea a los crawlers de IA"). |
 | Ya existe desde el 27/7/2026 | **IndexNow:** `.github/workflows/indexnow.yml` avisa a Bing cada `.html` que cambia en un push a `main` (el 14/12 mandó las 8 URLs de la guía de anteojos y Bing respondió 200). El 14/12 se anotó por error como tarea nueva; no hay nada que hacer. |
 | Enero 2027 | **Reescribir "What you need for PCVR"** (EN): Google la rastreó y no la indexa. 747 palabras, de junio, título genérico. Antes, mirar la primera página de Google. Copilot la cita (35 veces): la reescritura no le saca lo que ya responde. |
+| Jueves 17/12/2026 | **Directorio en inglés** (OK de Daniel del 15/12; esa semana va antes que verificar estudios nuevos). Antes, la primera página de "vr development company latin america", "nearshore vr development" y "xr studios latin america" (Serper, EE.UU.) para elegir URL y título. Las fichas en inglés salen del mismo `data/estudios-xr.json` (campos en inglés al lado de los de español) y las genera `gen-directorio.mjs`, en par con hreflang con `/estudios-xr/`. Sumar al sitemap, al hub `guides/`, a `llms.txt` (sacar el "Spanish only") y la misma imagen para compartir. Desde entonces, cada ficha nueva se publica en los dos idiomas. |
 | Jueves 17/12/2026 | **Título del directorio:** mirar la primera página de "empresas de realidad virtual", "estudios de realidad virtual" y "agencias de realidad aumentada" (Serper, España, México y Argentina) y decidir si el título suma "empresas". Si Iralta pidió otro proyecto, cambiarlo. |
 | Antes de cualquier negociación del dominio | **Cómo se transfiere un `.ar` a un comprador del exterior** (NIC Argentina): requisitos, plazos y si el período de gracia frena una transferencia. Solo investigar. |
 | Lunes 28/12/2026 | **Quest 3 vs 3S: selector "¿3 o 3S?"** dentro de la guía, en inglés y español: tres o cuatro preguntas con la lógica del Finder que terminan en una recomendación. Es lo que no tiene ninguno de los primeros resultados. Con título y descripción revisados: la descripción promete lo que el resultado de Google no puede dar (el selector, la tabla, el detalle del IPD) en vez de adelantar el veredicto. Punto de partida (28 días al 11/12): 51.750 impresiones, 63 clics, 0,12% de CTR, posición 8,6. Se mide el 25/1, junto con el título nuevo de la home ("VR Headset Quiz", cambiado el 14/12). No se promete que suba la posición; sí que la página sea más útil que las de arriba. Si el core update de diciembre está en despliegue, espera a que termine. |
@@ -208,7 +214,7 @@ Lo más nuevo arriba. Una entrada por semana.
     artículo de Fyware (uno de nuestros 11) que compara estudios XR "en tu zona
     horaria" para equipos de EE.UU. Los estudios de la región buscan clientes en
     EE.UU.
-- **Propuesta a Daniel, pendiente de su OK:** no un directorio de estudios de habla
+- **Propuesta a Daniel, aprobada el mismo día ("armala el jueves"):** no un directorio de estudios de habla
   inglesa, sino la versión en inglés del mismo directorio (estudios de Latinoamérica y
   España para empresas de EE.UU., Canadá y el Reino Unido). Son los mismos datos
   verificados, traducidos; no suma investigación, solo la traducción de cada ficha
