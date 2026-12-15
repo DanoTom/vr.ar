@@ -22,7 +22,7 @@ muestran en público.
 | Sector | Tecnología, información e internet |
 | Tamaño | 0-1 empleados |
 | Tipo | Autónomo |
-| Logo | `logo-400.png` (esta carpeta) |
+| Logo | `logo-400.png` (esta carpeta; el logo nuevo del 15/12) |
 | Eslogan | ver abajo |
 | Ubicación | opcional; si se pone, solo "Argentina" |
 

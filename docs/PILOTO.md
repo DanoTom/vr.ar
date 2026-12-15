@@ -53,6 +53,10 @@
 - **Página de LinkedIn de vr.ar** (15/12/2026): chica, de apoyo al directorio. La crea y
   la usa Daniel; el asistente prepara textos e imágenes (`docs/linkedin/README.md`). Un
   post por mes más los hitos. Se evalúa el 1/3/2027.
+- **Logo nuevo** (15/12/2026): el visor con un lente lleno (VR) y un aro (AR), generado
+  por Daniel con Gemini y redibujado en SVG (`docs/marca/`). Ya está en los íconos del
+  sitio y en LinkedIn. El encabezado "VR.AR" en Orbitron se cambia en un segundo paso,
+  con OK de Daniel después de ver cómo queda.
 
 ## La rutina de cada lunes
 
@@ -200,6 +204,22 @@ chat.
 ## Bitácora
 
 Lo más nuevo arriba. Una entrada por semana.
+
+### 2026-12-15 (noche) — logo nuevo
+
+- Daniel propuso renovar el logo antes de salir a LinkedIn. Prompt del asistente;
+  Gemini dio un sistema con símbolo, palabra "vr.ar" en minúscula, tres variantes y
+  versiones de un color. Se eligió la principal (= variante 1). Las variantes 2 y 3
+  rompen la idea (el lente lleno pasa a ser aro, o al revés).
+- Gemini lo entregó como imagen; se redibujó en SVG. Su "favicon de 16 px" era
+  decorativo: a 16 px el símbolo escalado se empasta, así que se dibujó una versión
+  propia para 16 (sin el punto del puente, trazos en la grilla), que a 32 también se ve
+  mejor que la anterior.
+- Reemplazados: `favicon.svg`, `favicon.ico` (16, 32 y 48; antes solo 48),
+  `favicon-48.png`, `favicon-96.png`, `apple-touch-icon.png`, `assets/img/logo-512.png`
+  (logo del schema) y `docs/linkedin/logo-400.png`. Fuentes y reglas en `docs/marca/`.
+- Pendiente, segundo paso: la palabra "vr.ar" (Inter Display Bold) en el encabezado y en
+  `og-image.jpg`. Se le muestra a Daniel antes.
 
 ### 2026-12-15 (noche) — página de LinkedIn
 
