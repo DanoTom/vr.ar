@@ -198,6 +198,22 @@ chat.
 
 Lo más nuevo arriba. Una entrada por semana.
 
+### 2026-12-15 (tarde) — primeras respuestas al aviso del directorio
+
+- Respondieron 2 de 11 el mismo día (18%). Es temprano para concluir; el 15% de
+  `DIRECTORIO.md` es el criterio de la fase 2, en marzo.
+- **Fyware** (marketing): la ficha está bien y pidió los dos enlaces con parámetros UTM,
+  para medir lo que les llega desde vr.ar. Hecho: `gen-directorio.mjs` usa `web_enlace`
+  y `proyecto.url_enlace` solo en los enlaces visibles; el schema y los datos abiertos
+  siguen con la URL limpia. Que quieran medirlo es buena señal para la fase 3. Para la
+  versión en inglés del jueves: su sitio en inglés es la raíz (`fyware.com/`) y el caso,
+  `/cases/crane-operator-training-simulator`; en la respuesta se les pregunta qué
+  enlaces quieren ahí.
+- **Studio Soup** (el director): agradece y avisa cuando publiquen un proyecto
+  "location based". Cuando llegue, se verifica y se decide si reemplaza al de la ficha.
+- Borradores de respuesta para Daniel, en el chat (llevan nombres; no van al repo, que
+  es público).
+
 ### 2026-12-15 — avisos enviados; consulta: ¿directorio en inglés?
 
 - Daniel mandó hoy los 11 avisos a los estudios. Fecha anotada en el registro de

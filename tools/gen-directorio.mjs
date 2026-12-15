@@ -6,6 +6,9 @@
 // (el JSON-LD del <head> y las secciones por país). El resto de la página
 // (la entrada, "Cómo se arma esta lista") se edita a mano.
 // Para sumar o corregir un estudio: editar el JSON, correr esto y revisar el diff.
+// Si un estudio pide enlaces con parámetros (UTM), van en `web_enlace` y
+// `proyecto.url_enlace`: se usan solo en los enlaces visibles. `web` y `proyecto.url`
+// quedan limpios para el schema y los datos abiertos.
 
 import { readFileSync, writeFileSync } from 'node:fs';
 
@@ -66,9 +69,9 @@ const ficha = (e) => {
     ? `\n        <p class="studio-tags">${e.sectores.map(esc).join(' · ')}</p>` : '';
   return `      <article class="studio" id="${esc(e.id)}">
         <h3>${esc(e.nombre)}</h3>
-        <p class="studio-where">${lugar} · <a href="${esc(e.web)}" target="_blank" rel="noopener">${esc(dominio(e.web))}</a></p>
+        <p class="studio-where">${lugar} · <a href="${esc(e.web_enlace || e.web)}" target="_blank" rel="noopener">${esc(dominio(e.web))}</a></p>
         <p>${esc(e.descripcion)}</p>
-        <p><strong>Proyecto:</strong> <a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.nombre)}</a>. ${esc(p.evidencia)}${fuente}</p>${sectores}
+        <p><strong>Proyecto:</strong> <a href="${esc(p.url_enlace || p.url)}" target="_blank" rel="noopener">${esc(p.nombre)}</a>. ${esc(p.evidencia)}${fuente}</p>${sectores}
         <p class="studio-date">Verificado en ${mes(e.verificado_el)}</p>
       </article>`;
 };

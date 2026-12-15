@@ -252,7 +252,7 @@ vr.ar
 | KarteX | 15/12/2026 | | | |
 | Ludus | 15/12/2026 | | | |
 | Virtual Zone | 15/12/2026 | | | |
-| Fyware | 15/12/2026 | | | |
+| Fyware | 15/12/2026 | 15/12, de marketing | Datos correctos. Enlaces a la web y al proyecto con sus parámetros UTM: hecho el 15/12 (campos `web_enlace` y `url_enlace`) | No, por ahora |
 | Inmersys | 15/12/2026 | | | |
-| Studio Soup | 15/12/2026 | | | |
+| Studio Soup | 15/12/2026 | 15/12, el director | Nada. Avisan cuando publiquen un proyecto "location based" que están haciendo; ahí se evalúa cambiar el proyecto de la ficha | No, por ahora |
 | osoBorroso | 15/12/2026 | | | |

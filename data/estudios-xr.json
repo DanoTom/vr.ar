@@ -131,11 +131,13 @@
       "pais": "México",
       "ciudad": "San Luis Potosí",
       "web": "https://www.fyware.com",
+      "web_enlace": "https://www.fyware.com/es/?utm_source=vr.ar&utm_medium=referral&utm_campaign=directorios&utm_content=home",
       "descripcion": "Simuladores de realidad virtual a medida para capacitación industrial, además de realidad aumentada y recorridos inmobiliarios. Publica casos con cifras del cliente.",
       "sectores": ["industria", "capacitación", "salud", "inmobiliarias"],
       "proyecto": {
         "nombre": "Simuladores de realidad virtual para operadores de grúa de Gerdau Corsa",
         "url": "https://www.fyware.com/es/casos/simulador-de-operacion-de-gruas",
+        "url_enlace": "https://www.fyware.com/es/casos/simulador-de-operacion-de-gruas?utm_source=vr.ar&utm_medium=referral&utm_campaign=directorios&utm_content=caso-gruas",
         "evidencia": "El programa sumaba 11 módulos en agosto de 2026.",
         "fuente": "https://www.fyware.com/es/casos/simulador-de-operacion-de-gruas"
       },
