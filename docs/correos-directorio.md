@@ -245,14 +245,14 @@ vr.ar
 
 | Estudio | Enviado | Respuesta | Pidió | Compartió o enlazó |
 |---|---|---|---|---|
-| DeuSens | | | | |
-| Futura Space | | | | |
-| Imascono | | | | |
-| Iralta | | | | |
-| KarteX | | | | |
-| Ludus | | | | |
-| Virtual Zone | | | | |
-| Fyware | | | | |
-| Inmersys | | | | |
-| Studio Soup | | | | |
-| osoBorroso | | | | |
+| DeuSens | 15/12/2026 | | | |
+| Futura Space | 15/12/2026 | | | |
+| Imascono | 15/12/2026 | | | |
+| Iralta | 15/12/2026 | | | |
+| KarteX | 15/12/2026 | | | |
+| Ludus | 15/12/2026 | | | |
+| Virtual Zone | 15/12/2026 | | | |
+| Fyware | 15/12/2026 | | | |
+| Inmersys | 15/12/2026 | | | |
+| Studio Soup | 15/12/2026 | | | |
+| osoBorroso | 15/12/2026 | | | |

@@ -192,6 +192,29 @@ chat.
 
 Lo más nuevo arriba. Una entrada por semana.
 
+### 2026-12-15 — avisos enviados; consulta: ¿directorio en inglés?
+
+- Daniel mandó hoy los 11 avisos a los estudios. Fecha anotada en el registro de
+  `docs/correos-directorio.md`; las respuestas se anotan ahí.
+- Preguntó si no conviene lo mismo para EE.UU., Canadá y el Reino Unido. Ya se había
+  descartado el 24/10 (`DIRECTORIO.md`: "En inglés no hay lugar"). Se volvió a mirar la
+  primera página (Serper, 4 consultas, US$ 0,0012):
+  - "vr development company" (EE.UU.) y "ar vr development companies uk": Clutch, The
+    Manifest, Built In, TechBehemoths y las webs de las propias empresas. Un directorio
+    de estudios de esos países competiría con todos ellos, con cientos de estudios para
+    verificar. Se mantiene el descarte.
+  - "vr development company latin america": primero Clutch, con una lista donde varias
+    de las primeras no son de Latinoamérica. "nearshore ar vr development": segundo, un
+    artículo de Fyware (uno de nuestros 11) que compara estudios XR "en tu zona
+    horaria" para equipos de EE.UU. Los estudios de la región buscan clientes en
+    EE.UU.
+- **Propuesta a Daniel, pendiente de su OK:** no un directorio de estudios de habla
+  inglesa, sino la versión en inglés del mismo directorio (estudios de Latinoamérica y
+  España para empresas de EE.UU., Canadá y el Reino Unido). Son los mismos datos
+  verificados, traducidos; no suma investigación, solo la traducción de cada ficha
+  nueva. Se mide aparte y no cambia el criterio del 1/3, que es sobre la página en
+  español.
+
 ### 2026-12-14 (noche) — consulta: segunda versión de la auditoría de Antigravity
 
 - La primera versión había leído la rama por defecto de GitHub
