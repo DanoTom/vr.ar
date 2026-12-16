@@ -21,7 +21,7 @@ En LinkedIn: menú **Para empresas** → **Crear una página de empresa** → **
 | Campo | Qué poner |
 |---|---|
 | Nombre | `vr.ar` |
-| URL pública de LinkedIn | `vr-ar` → queda `linkedin.com/company/vr-ar`. Si está tomada: `vr-ar-guias`. |
+| URL pública de LinkedIn | `vr-ar` estaba tomada: quedó **`linkedin.com/company/vr-ar-guias`** (creada el 16/12/2026). |
 | Sitio web | `https://vr.ar` |
 | Sector | Tecnología, información e internet |
 | Tamaño de la organización | 0-1 empleados |
@@ -54,8 +54,12 @@ En LinkedIn: menú **Para empresas** → **Crear una página de empresa** → **
   empresas). A la familia y amigos no: no suman y LinkedIn da pocas invitaciones por mes.
 - No publicar nada hasta el jueves 17.
 
-Cuando esté creada, pasarle la URL al asistente: se suma al schema del sitio
-(`sameAs` de la organización) y a la página del directorio.
+Creada por Daniel el 16/12/2026: https://www.linkedin.com/company/vr-ar-guias/ (logo,
+portada, eslogan en los dos idiomas, descripción, especialidades; fundación 2025). Ese
+mismo día se sumó al sitio: `sameAs` de la organización en la home (EN y ES), en
+`about.html` y en el `publisher` de la página del directorio (`gen-directorio.mjs`), más
+un enlace visible en "Cómo se arma esta lista" del directorio. La versión en inglés del
+directorio tiene que llevar el mismo `publisher`.
 
 ### Eslogan (máximo 120 caracteres)
 

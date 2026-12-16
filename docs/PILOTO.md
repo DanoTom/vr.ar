@@ -51,7 +51,8 @@
   (ahí mandan Clutch y compañía). Se mide aparte; el criterio del 1/3 sigue siendo el de
   la página en español.
 - **Página de LinkedIn de vr.ar** (15/12/2026): chica, de apoyo al directorio. La crea y
-  la usa Daniel; el asistente prepara textos e imágenes (`docs/linkedin/README.md`). Un
+  la usa Daniel; el asistente prepara textos e imágenes (`docs/linkedin/README.md`).
+  Creada el 16/12: linkedin.com/company/vr-ar-guias (`vr-ar` estaba tomada). Un
   post por mes más los hitos. Se evalúa el 1/3/2027.
 - **Logo nuevo** (15/12/2026): el visor con un lente lleno (VR) y un aro (AR), generado
   por Daniel con Gemini y redibujado en SVG (`docs/marca/`). Ya está en los íconos del
@@ -159,7 +160,7 @@ directorio jueves", 8:39 hora de Argentina) que se desactiva sola después del
 | Hecho el 14/12 (ver bitácora) | **Comprobar el acceso de los rastreadores de IA:** que `https://vr.ar/robots.txt` sea el del repositorio (sin el bloque "Cloudflare Managed content") y que PerplexityBot, GPTBot y ClaudeBot reciban 200 (`curl -A`). Al 14/12 Cloudflare los bloqueaba con 403 y agregaba `Disallow` para Google-Extended, que deja al sitio fuera de las respuestas de la app de Gemini. Contradice ESTRATEGIA ("no se bloquea a los crawlers de IA"). |
 | Ya existe desde el 27/7/2026 | **IndexNow:** `.github/workflows/indexnow.yml` avisa a Bing cada `.html` que cambia en un push a `main` (el 14/12 mandó las 8 URLs de la guía de anteojos y Bing respondió 200). El 14/12 se anotó por error como tarea nueva; no hay nada que hacer. |
 | Enero 2027 | **Reescribir "What you need for PCVR"** (EN): Google la rastreó y no la indexa. 747 palabras, de junio, título genérico. Antes, mirar la primera página de Google. Copilot la cita (35 veces): la reescritura no le saca lo que ya responde. |
-| Jueves 17/12/2026 | **Directorio en inglés** (OK de Daniel del 15/12; esa semana va antes que verificar estudios nuevos). Antes, la primera página de "vr development company latin america", "nearshore vr development" y "xr studios latin america" (Serper, EE.UU.) para elegir URL y título. Las fichas en inglés salen del mismo `data/estudios-xr.json` (campos en inglés al lado de los de español) y las genera `gen-directorio.mjs`, en par con hreflang con `/estudios-xr/`. Sumar al sitemap, al hub `guides/`, a `llms.txt` (sacar el "Spanish only") y la misma imagen para compartir. Desde entonces, cada ficha nueva se publica en los dos idiomas. Al final, completar el primer post de LinkedIn en `docs/linkedin/README.md` (URL en inglés y cantidad de estudios) y pasárselo a Daniel. |
+| Jueves 17/12/2026 | **Directorio en inglés** (OK de Daniel del 15/12; esa semana va antes que verificar estudios nuevos). Antes, la primera página de "vr development company latin america", "nearshore vr development" y "xr studios latin america" (Serper, EE.UU.) para elegir URL y título. Las fichas en inglés salen del mismo `data/estudios-xr.json` (campos en inglés al lado de los de español) y las genera `gen-directorio.mjs`, en par con hreflang con `/estudios-xr/`. Sumar al sitemap, al hub `guides/`, a `llms.txt` (sacar el "Spanish only") y la misma imagen para compartir. Desde entonces, cada ficha nueva se publica en los dos idiomas. La página en inglés lleva el mismo `publisher` con el `sameAs` de LinkedIn que la española. Al final, completar el primer post de LinkedIn en `docs/linkedin/README.md` (URL en inglés y cantidad de estudios) y pasárselo a Daniel. |
 | Jueves 17/12/2026 | **Título del directorio:** mirar la primera página de "empresas de realidad virtual", "estudios de realidad virtual" y "agencias de realidad aumentada" (Serper, España, México y Argentina) y decidir si el título suma "empresas". Si Iralta pidió otro proyecto, cambiarlo. |
 | Antes de cualquier negociación del dominio | **Cómo se transfiere un `.ar` a un comprador del exterior** (NIC Argentina): requisitos, plazos y si el período de gracia frena una transferencia. Solo investigar. |
 | Lunes 28/12/2026 | **Quest 3 vs 3S: selector "¿3 o 3S?"** dentro de la guía, en inglés y español: tres o cuatro preguntas con la lógica del Finder que terminan en una recomendación. Es lo que no tiene ninguno de los primeros resultados. Con título y descripción revisados: la descripción promete lo que el resultado de Google no puede dar (el selector, la tabla, el detalle del IPD) en vez de adelantar el veredicto. Punto de partida (28 días al 11/12): 51.750 impresiones, 63 clics, 0,12% de CTR, posición 8,6. Se mide el 25/1, junto con el título nuevo de la home ("VR Headset Quiz", cambiado el 14/12). No se promete que suba la posición; sí que la página sea más útil que las de arriba. Si el core update de diciembre está en despliegue, espera a que termine. |
@@ -204,6 +205,17 @@ chat.
 ## Bitácora
 
 Lo más nuevo arriba. Una entrada por semana.
+
+### 2026-12-16 — LinkedIn creado
+
+- Daniel armó la página: linkedin.com/company/vr-ar-guias (`vr-ar` estaba tomada).
+  Revisada la versión pública: logo, portada, eslogan en inglés y en español,
+  descripción, especialidades, fundación 2025. En la vista en inglés la descripción
+  sale en español. Figura "2-10 empleados".
+- Sumada al sitio: `sameAs` de la organización en la home (EN y ES), en `about.html` y
+  en la página del directorio, más un enlace visible en el directorio ("Cada estudio que
+  entra se anuncia en la página de vr.ar en LinkedIn").
+- Correos: sin respuestas nuevas. Daniel ya les contestó a Fyware y a Studio Soup.
 
 ### 2026-12-15 (noche) — medidas del logo, kit para redes y encabezado
 

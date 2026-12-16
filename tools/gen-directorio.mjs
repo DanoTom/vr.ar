@@ -97,6 +97,10 @@ const jsonld = {
   inLanguage: 'es',
   dateModified: data.updated,
   isPartOf: { '@type': 'WebSite', name: 'vr.ar', url: 'https://vr.ar/' },
+  publisher: {
+    '@type': 'Organization', '@id': 'https://vr.ar/#org', name: 'vr.ar', url: 'https://vr.ar/',
+    sameAs: ['https://www.linkedin.com/company/vr-ar-guias/'],
+  },
   breadcrumb: {
     '@type': 'BreadcrumbList',
     itemListElement: [
