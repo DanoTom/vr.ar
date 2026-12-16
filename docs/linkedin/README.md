@@ -126,11 +126,28 @@ Realidad virtual, Realidad aumentada, Realidad mixta, Visores de VR, Anteojos
 inteligentes, Estudios XR, Datos abiertos, Virtual reality, Augmented reality, VR
 headsets, Smart glasses, XR studios
 
-## 2. Primer post: jueves 17/12, cuando esté en línea la versión en inglés
+## 2. Primer post: jueves 17/12 a la mañana
 
-Se publica como vr.ar (no desde el perfil personal). Para etiquetar, escribir @ y el
-nombre, y elegir la página que coincide con la de la tabla. La URL en inglés y la
-cantidad de estudios se confirman el jueves.
+Decidido el 16/12: el primer post va solo en español y no espera a la versión en inglés
+del directorio. La versión en inglés tiene su propio post, en inglés, cuando esté en
+línea (sección 3).
+
+Va con imagen, no con video: no hay nada que mostrar en movimiento, y la lista de
+estudios se lee de un vistazo. Imagen: `post-01-directorio.jpg` (1200 × 1200, al doble
+de resolución). Sale de `post-01-directorio.html` con
+`node tools/gen-linkedin-post.js docs/linkedin/post-01-directorio.html`.
+
+Cómo publicarlo:
+
+1. Entrar a la página como administrador y elegir **Crear** → **Empezar una publicación**.
+   Tiene que decir "vr.ar" arriba, no el nombre personal.
+2. Pegar el texto de abajo. En cada @, borrar el nombre, escribir @ y las primeras
+   letras, y elegir la página que coincide con la de la tabla.
+3. Agregar la imagen y, en "Texto alternativo", pegar el de abajo.
+4. Publicar. El enlace queda en el texto; LinkedIn no arma la vista previa cuando hay
+   imagen, y está bien así.
+
+Texto:
 
 > Publicamos un directorio de estudios de realidad virtual y aumentada de Latinoamérica
 > y España: https://vr.ar/estudios-xr/
@@ -146,11 +163,20 @@ cantidad de estudios se confirman el jueves.
 > Vamos a sumar más todos los meses. Si conocés un estudio que debería estar, escribinos
 > a dano@vr.ar.
 >
-> In English: the same directory, for companies in the US, Canada and the UK looking for
-> an XR studio in their time zone. Every studio listed has a recent project you can
-> see. {URL EN INGLÉS}
->
 > #realidadvirtual #realidadaumentada #XR
+
+Texto alternativo de la imagen:
+
+> Directorio de vr.ar: 11 estudios de realidad virtual y aumentada en 4 países. España:
+> DeuSens, Futura Space, Imascono, Iralta, KarteX, Ludus y Virtual Zone. México: Fyware e
+> Inmersys. Argentina: Studio Soup. Chile: osoBorroso.
+
+Después de publicarlo:
+
+- Si a Daniel no le molesta que se vea que está detrás de vr.ar, compartirlo desde su
+  perfil personal con una línea propia. Una página nueva casi no tiene alcance; el
+  perfil personal sí.
+- Recién ahí, invitar contactos a seguir la página (ver sección 1, paso 3).
 
 | Estudio | Página de LinkedIn |
 |---|---|
@@ -169,7 +195,14 @@ cantidad de estudios se confirman el jueves.
 Sacadas el 15/12/2026 de la web de cada estudio; las de Imascono, KARTeX y la de Studio
 Soup que está activa, de la primera página de Google.
 
-## 3. Después
+## 3. Segundo post: el directorio en inglés
+
+Cuando esté en línea la versión en inglés (prevista para el 17/12). En inglés, pensado
+para empresas de EE.UU., Canadá y el Reino Unido que buscan un estudio en su huso
+horario. Lo redacta el asistente con la URL definitiva; se publica unos días después
+del primero, no el mismo día.
+
+## 4. Después
 
 - **Un post por mes**, más los hitos: estudios nuevos del directorio, el test de
   anteojos (enero), el informe de estudios XR (abril). El asistente deja el texto en la
