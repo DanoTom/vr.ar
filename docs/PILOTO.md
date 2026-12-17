@@ -176,7 +176,7 @@ recordatorio aparte esa mañana. Lo hecho se marca acá y se saca del mapa.
 | Martes 5/1/2027 | **Segundo post de LinkedIn** (en inglés) y, ese mismo día, **activar el mes gratis de Premium**. Avisar al asistente la fecha de activación para agendar la cancelación. | 20 min | `docs/linkedin/README.md`, secciones 3 y 4 |
 | Jueves 7/1/2027 | **Correo a Studio Soup** con las dos preguntas y su imagen, y **avisos de los estudios nuevos** que hayan entrado desde el 24/12, cada uno con su imagen. | 20–40 min | `docs/correos-directorio.md` |
 | Tres días antes de que termine el mes de Premium (hacia el 2/2/2027) | **Cancelar Premium.** El recordatorio se agenda cuando Daniel avise que lo activó. | 5 min | — |
-| 1/3/2027 | **Decidir el paso de fase del directorio** con el informe del asistente (impresiones y consultas). | 15 min | `docs/DIRECTORIO.md` |
+| 1/3/2027 | **Decidir el paso de fase del directorio** con el informe del asistente (impresiones y consultas). Ese día también se retoma, si Daniel quiere, si suma vr.ar a su perfil de LinkedIn (charla del 17/12; por escalones: primero solo como experiencia). | 15 min | `docs/DIRECTORIO.md` |
 | Abril 2027 | **Informe de estudios XR:** unos 30 correos a medios y universidades. | — | Se prepara antes |
 | Cuando pase | **Pasarle al asistente** cualquier consulta de una empresa que busque estudio y lo que respondan los estudios. La respuesta a una consulta sale en uno o dos días hábiles. | — | `docs/DIRECTORIO.md`, "Consultas de empresas" |
 
