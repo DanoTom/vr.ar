@@ -170,7 +170,7 @@ recordatorio aparte esa mañana. Lo hecho se marca acá y se saca del mapa.
 
 | Cuándo | Qué | Tiempo | Material |
 |---|---|---|---|
-| Antes del 23/12/2026 | **Responderle a Fyware** (al correo del 17/12 en que ofrece ayuda) con las dos preguntas y su imagen en español e inglés. | 10 min | Borrador en el chat del 17/12; base en `docs/correos-directorio.md` ("Preguntas a los que respondieron"); imágenes en `docs/linkedin/estudios/` |
+| ~~Antes del 23/12/2026~~ **Hecho el 17/12** | **Responderle a Fyware** (al correo del 17/12 en que ofrece ayuda) con las dos preguntas y su imagen en español e inglés. | 10 min | Borrador en el chat del 17/12; base en `docs/correos-directorio.md` ("Preguntas a los que respondieron"); imágenes en `docs/linkedin/estudios/` |
 | Lunes 21/12/2026 | **Revisar las preguntas y la lógica del test de anteojos** antes de que se construya en enero. | 20–30 min | Informe del lunes |
 | Antes del 31/12/2026 | **Renovar el dominio en NIC Argentina.** Vence el 13/01/2027; en el período de gracia no se puede transferir. | 10 min | — |
 | Martes 5/1/2027 | **Segundo post de LinkedIn** (en inglés) y, ese mismo día, **activar el mes gratis de Premium**. Avisar al asistente la fecha de activación para agendar la cancelación. | 20 min | `docs/linkedin/README.md`, secciones 3 y 4 |
@@ -259,6 +259,7 @@ Lo más nuevo arriba. Una entrada por semana.
   8:31 hora de Argentina; antes de avisar, revisa que el post en inglés tenga el número
   de estudios al día).
 - Los avisos de fichas nuevas de las fiestas se juntan para el jueves 7/1.
+- Daniel le mandó a Fyware las dos preguntas con sus imágenes el mismo 17/12.
 
 ### 2026-12-17 (noche) — lo que nos dejan los primeros 1.000 usuarios de otros
 

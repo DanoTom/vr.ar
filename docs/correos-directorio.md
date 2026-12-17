@@ -336,7 +336,7 @@ se ajusta.
 | KarteX | 15/12/2026 | | | |
 | Ludus | 15/12/2026 | | | |
 | Virtual Zone | 15/12/2026 | | | |
-| Fyware | 15/12/2026 | 15/12, de marketing (Daniel respondió el 16/12) | Datos correctos. Enlaces a la web y al proyecto con sus parámetros UTM: hecho el 15/12 (campos `web_enlace` y `url_enlace`). En la página en inglés: el 17/12 mandaron sus propios enlaces con UTM (`home-en` y `crane-case-en`), puestos ese mismo día. El 17/12 confirmó que está todo en orden y ofreció apoyo; se le responde con las dos preguntas (ver "Preguntas a los que respondieron") | No, por ahora |
+| Fyware | 15/12/2026 | 15/12, de marketing (Daniel respondió el 16/12) | Datos correctos. Enlaces a la web y al proyecto con sus parámetros UTM: hecho el 15/12 (campos `web_enlace` y `url_enlace`). En la página en inglés: el 17/12 mandaron sus propios enlaces con UTM (`home-en` y `crane-case-en`), puestos ese mismo día. El 17/12 confirmó que está todo en orden y ofreció apoyo; Daniel le respondió ese mismo día con las dos preguntas y las imágenes en español e inglés (ver "Preguntas a los que respondieron") | No, por ahora |
 | Inmersys | 15/12/2026 | | | |
 | Studio Soup | 15/12/2026 | 15/12, el director (Daniel respondió el 16/12) | Nada. Avisan cuando publiquen un proyecto "location based" que están haciendo; ahí se evalúa cambiar el proyecto de la ficha | No, por ahora |
 | osoBorroso | 15/12/2026 | | | |
