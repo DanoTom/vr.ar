@@ -197,10 +197,46 @@ Soup que está activa, de la primera página de Google.
 
 ## 3. Segundo post: el directorio en inglés
 
-Cuando esté en línea la versión en inglés (prevista para el 17/12). En inglés, pensado
-para empresas de EE.UU., Canadá y el Reino Unido que buscan un estudio en su huso
-horario. Lo redacta el asistente con la URL definitiva; se publica unos días después
-del primero, no el mismo día.
+Listo el 17/12/2026, el día que salió `/xr-studios/`. En inglés, para empresas de EE.UU.,
+Canadá y el Reino Unido. **Cuándo:** la primera semana de enero (por ejemplo, el martes
+5/1), cuando vuelven de las fiestas; en la semana de Navidad casi nadie mira LinkedIn por
+trabajo. A media mañana en EE.UU. es mediodía en Argentina.
+
+**Sin etiquetas esta vez:** a los 11 estudios ya se los etiquetó en el primero, y
+etiquetarlos de nuevo a las pocas semanas se siente insistente. Los nombres van escritos,
+sin @.
+
+Imagen: `post-02-xr-studios-en.jpg` (sale de `post-02-xr-studios-en.html`).
+
+Texto:
+
+> We've published an English version of our directory of VR and AR development studios
+> in Latin America and Spain: https://vr.ar/xr-studios/
+>
+> It's for companies in the US, Canada and the UK looking for an XR studio. The studios
+> in Mexico work on or near US Central time, the ones in Argentina and Chile are at most
+> two hours ahead of New York, and the ones in Spain are one hour ahead of London.
+>
+> To be listed, each studio needs a recent XR project anyone can see. Of the 26 we
+> reviewed, 11 made it. Every entry is built only from what the studio publishes, and
+> no one pays to be listed.
+>
+> Spain: DeuSens, Futura Space, Imascono, Iralta, KarteX, Ludus and Virtual Zone.
+> Mexico: Fyware and Inmersys. Argentina: Studio Soup. Chile: osoBorroso.
+>
+> We add new studios every month. If you know one that should be here, write to
+> dano@vr.ar.
+>
+> #virtualreality #augmentedreality #XR
+
+Texto alternativo de la imagen:
+
+> vr.ar directory: 11 VR and AR development studios in 4 countries. Spain: DeuSens,
+> Futura Space, Imascono, Iralta, KarteX, Ludus and Virtual Zone. Mexico: Fyware and
+> Inmersys. Argentina: Studio Soup. Chile: osoBorroso.
+
+Si para entonces entró algún estudio nuevo, se actualizan el número, la lista y la
+imagen antes de publicar.
 
 ## 4. Después
 

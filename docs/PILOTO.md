@@ -154,14 +154,16 @@ directorio jueves", 8:39 hora de Argentina) que se desactiva sola después del
 | Jueves 10/12/2026 | **Directorio en línea, versión mínima.** Una sola página en español con las fichas verificadas, ordenadas por país dentro de la misma página. Página propia por país recién cuando un país sume cinco estudios. Con su archivo de datos legible por máquina, en el sitemap y enlazada desde el sitio. Si el 10/12 no alcanza, se termina el lunes 14. |
 | Martes 15/12/2026 | **Daniel manda los 11 avisos de inclusión del directorio** (`docs/correos-directorio.md`, ya personalizados). El motivo es que revisen su ficha, no pedir un enlace. Las respuestas, correcciones y enlaces se anotan en el registro de ese archivo. |
 | Hecho el 14/12 | **Publicar la guía de anteojos** y corregir las guías de realidad aumentada y de VR vs AR en los dos idiomas (ver bitácora). |
+| Lunes 21/12/2026 | **Enlaces al directorio en inglés** desde las tres guías en inglés que equivalen a las españolas que ya enlazan `/estudios-xr/` (qué es la realidad virtual, qué es la realidad aumentada, VR vs AR), con el mismo criterio: una mención en contexto, no un bloque. Es tocar guías: solo si el core update de diciembre no está en despliegue. |
+| Jueves 24/12/2026 | Se retoma la **verificación de candidatos** (`data/estudios-xr/candidatos.json`; prioridad México, Colombia y Chile). Cada ficha nueva entra en los dos idiomas. |
 | Lunes 21/12/2026 | **Test de anteojos: preguntas y lógica** para que Daniel las revise (adelantado el 14/12 a pedido suyo). Va con la lista de modelos del archivo de datos. Antes de escribirlas, sacar con Serper las preguntas relacionadas ("Otras preguntas de los usuarios" y búsquedas relacionadas) de cuatro o cinco búsquedas de compra de anteojos, en inglés y español: son las preguntas que la gente se hace de verdad en el camino a comprar, y sirven para el test y para ver qué le falta a la guía. Con su OK se construye en enero. |
 | Lunes 21/12/2026 | **Precios del Finder antes del 31/12:** los 7 `data/headsets/*.json` tienen `valid_until` 2026-12-31 (sale como `priceValidUntil` en el schema de la home). Verificar cada precio, actualizar la fecha y regenerar con `build.py`. La home no es una guía, así que no la frena el core update. |
 | Enero 2027 | **Visores nuevos:** confirmar si Valve Steam Frame, Samsung Galaxy XR y Pimax Dream Air están a la venta y a qué precio. Si alguno cambia la recomendación para un perfil, propuesta según `docs/FINDER-AJUSTE.md` (necesita el OK de Daniel). Hoy Steam Frame aparece en 2 páginas; los otros dos, en ninguna. |
 | Hecho el 14/12 (ver bitácora) | **Comprobar el acceso de los rastreadores de IA:** que `https://vr.ar/robots.txt` sea el del repositorio (sin el bloque "Cloudflare Managed content") y que PerplexityBot, GPTBot y ClaudeBot reciban 200 (`curl -A`). Al 14/12 Cloudflare los bloqueaba con 403 y agregaba `Disallow` para Google-Extended, que deja al sitio fuera de las respuestas de la app de Gemini. Contradice ESTRATEGIA ("no se bloquea a los crawlers de IA"). |
 | Ya existe desde el 27/7/2026 | **IndexNow:** `.github/workflows/indexnow.yml` avisa a Bing cada `.html` que cambia en un push a `main` (el 14/12 mandó las 8 URLs de la guía de anteojos y Bing respondió 200). El 14/12 se anotó por error como tarea nueva; no hay nada que hacer. |
 | Enero 2027 | **Reescribir "What you need for PCVR"** (EN): Google la rastreó y no la indexa. 747 palabras, de junio, título genérico. Antes, mirar la primera página de Google. Copilot la cita (35 veces): la reescritura no le saca lo que ya responde. |
-| Jueves 17/12/2026 | **Directorio en inglés** (OK de Daniel del 15/12; esa semana va antes que verificar estudios nuevos). Antes, la primera página de "vr development company latin america", "nearshore vr development" y "xr studios latin america" (Serper, EE.UU.) para elegir URL y título. Las fichas en inglés salen del mismo `data/estudios-xr.json` (campos en inglés al lado de los de español) y las genera `gen-directorio.mjs`, en par con hreflang con `/estudios-xr/`. Sumar al sitemap, al hub `guides/`, a `llms.txt` (sacar el "Spanish only") y la misma imagen para compartir. Desde entonces, cada ficha nueva se publica en los dos idiomas. La página en inglés lleva el mismo `publisher` con el `sameAs` de LinkedIn que la española. Al final, redactar el segundo post de LinkedIn, en inglés, con la URL nueva (`docs/linkedin/README.md`, sección 3). El primero, en español, ya quedó listo el 16/12 y Daniel lo publica el 17 a la mañana. |
-| Jueves 17/12/2026 | **Título del directorio:** mirar la primera página de "empresas de realidad virtual", "estudios de realidad virtual" y "agencias de realidad aumentada" (Serper, España, México y Argentina) y decidir si el título suma "empresas". Si Iralta pidió otro proyecto, cambiarlo. |
+| Jueves 17/12/2026 | **Directorio en inglés** (OK de Daniel del 15/12; esa semana va antes que verificar estudios nuevos). Antes, la primera página de "vr development company latin america", "nearshore vr development" y "xr studios latin america" (Serper, EE.UU.) para elegir URL y título. Las fichas en inglés salen del mismo `data/estudios-xr.json` (campos en inglés al lado de los de español) y las genera `gen-directorio.mjs`, en par con hreflang con `/estudios-xr/`. Sumar al sitemap, al hub `guides/`, a `llms.txt` (sacar el "Spanish only") y la misma imagen para compartir. Desde entonces, cada ficha nueva se publica en los dos idiomas. La página en inglés lleva el mismo `publisher` con el `sameAs` de LinkedIn que la española. Al final, redactar el segundo post de LinkedIn, en inglés, con la URL nueva (`docs/linkedin/README.md`, sección 3). El primero, en español, ya quedó listo el 16/12 y Daniel lo publica el 17 a la mañana. **Hecho el 17/12.** |
+| Jueves 17/12/2026 | **Título del directorio:** mirar la primera página de "empresas de realidad virtual", "estudios de realidad virtual" y "agencias de realidad aumentada" (Serper, España, México y Argentina) y decidir si el título suma "empresas". Si Iralta pidió otro proyecto, cambiarlo. **Hecho el 17/12.** |
 | Antes de cualquier negociación del dominio | **Cómo se transfiere un `.ar` a un comprador del exterior** (NIC Argentina): requisitos, plazos y si el período de gracia frena una transferencia. Solo investigar. |
 | Lunes 28/12/2026 | **Quest 3 vs 3S: selector "¿3 o 3S?"** dentro de la guía, en inglés y español: tres o cuatro preguntas con la lógica del Finder que terminan en una recomendación. Es lo que no tiene ninguno de los primeros resultados. Con título y descripción revisados: la descripción promete lo que el resultado de Google no puede dar (el selector, la tabla, el detalle del IPD) en vez de adelantar el veredicto. Punto de partida (28 días al 11/12): 51.750 impresiones, 63 clics, 0,12% de CTR, posición 8,6. Se mide el 25/1, junto con el título nuevo de la home ("VR Headset Quiz", cambiado el 14/12). No se promete que suba la posición; sí que la página sea más útil que las de arriba. Si el core update de diciembre está en despliegue, espera a que termine. |
 | Primer lunes de enero sin core update en despliegue | Renovar las guías "(2026)" (OPERACIONES §7). **Primero, la guía de juegos** (EN/ES): es el 83% de las citas de Copilot, el 11,5% de todo lo que Copilot cita para "what are the best vr games of 2026", y en Google pasó de 481 a 3.230 impresiones en 28 días. La lista es de junio. Antes de tocarla: primera página de "best vr games 2027" y decidir la URL. El slug lleva el año (`best-vr-games-2026`); lo que hay que evaluar es pasarla una sola vez a una URL sin año con redirección 301, para no repetir el problema cada enero. |
@@ -205,6 +207,28 @@ chat.
 ## Bitácora
 
 Lo más nuevo arriba. Una entrada por semana.
+
+### 2026-12-17 — directorio en inglés y título en español
+
+- Sesión del jueves dedicada al directorio en inglés, como estaba acordado; la
+  verificación de candidatos se retoma el 24/12.
+- `/xr-studios/` en línea: "VR and AR development studios in Latin America and Spain".
+  Las 11 fichas traducidas en `data/estudios-xr.json` (campos `_en` al lado de los de
+  español) y `tools/gen-directorio.mjs` arma las dos páginas. Enlaces a la web y al
+  proyecto en inglés cuando el estudio los tiene (8 de 11 proyectos, 10 de 11 webs);
+  los que solo están en español se marcan "(in Spanish)". A Fyware, en inglés, con los
+  mismos parámetros UTM que pidieron. Un párrafo para empresas de EE.UU., Canadá y el
+  Reino Unido con los husos horarios. hreflang entre las dos páginas, sitemap, tarjeta
+  "For businesses" en `guides/` y `llms.txt` sin el "Spanish only". URL y título
+  elegidos con la primera página que ya se había mirado el 15/12 (Clutch y similares
+  arriba); no hizo falta volver a buscar.
+- Título en español: de "Estudios de…" a "Empresas de realidad virtual y aumentada en
+  Latinoamérica y España", también en la descripción, el schema, el JSON y la tarjeta
+  de `guias/`. En España, México y Argentina, "estudios de realidad virtual" devuelve
+  cursos e investigación; "empresas de realidad virtual" devuelve estudios, rankings y
+  directorios (Serper, 9 consultas, US$ 0,0027). Search Console: 21 impresiones desde
+  el 10/12, una de ellas de "empresas de realidad virtual".
+- Segundo post de LinkedIn, en inglés, redactado en `docs/linkedin/README.md`.
 
 ### 2026-12-16 — LinkedIn creado
 

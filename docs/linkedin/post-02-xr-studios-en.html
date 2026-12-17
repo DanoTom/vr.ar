@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Post 2 de LinkedIn: directorio en inglés</title>
+<!-- Imagen del segundo post de LinkedIn, en inglés (1200 x 1200). Se renderiza con
+     tools/gen-linkedin-post.js; usa las fuentes del sitio y el logo de docs/marca/. -->
+<link rel="stylesheet" href="../../assets/css/fonts.css">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1200px;height:1200px;background:#040711;overflow:hidden}
+  body{
+    position:relative;color:#e8f0ff;font-family:'Exo 2',sans-serif;
+    padding:84px 84px 76px;display:flex;flex-direction:column;
+    background:
+      radial-gradient(700px 520px at 8% 0%, rgba(0,212,255,.16), transparent 70%),
+      radial-gradient(760px 600px at 100% 100%, rgba(123,111,255,.20), transparent 70%),
+      #040711;
+  }
+  body::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:
+      linear-gradient(rgba(0,210,255,.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0,210,255,.045) 1px, transparent 1px);
+    background-size:60px 60px;
+  }
+  .top{display:flex;align-items:center;justify-content:space-between;position:relative}
+  .top img{height:44px;display:block}
+  .label{font-family:'Orbitron',monospace;font-weight:600;font-size:17px;letter-spacing:.32em;color:#00d4ff}
+  h1{
+    position:relative;margin-top:64px;
+    font-family:'Unbounded',sans-serif;font-weight:800;font-size:58px;line-height:1.08;
+    letter-spacing:-.01em;color:#fff;
+  }
+  h1 .g{
+    background:linear-gradient(90deg,#00d4ff 0%,#7b6fff 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .sub{position:relative;margin-top:26px;font-size:28px;font-weight:400;line-height:1.4;color:rgba(200,215,255,.78);max-width:960px}
+  .grid{position:relative;margin-top:48px;display:grid;grid-template-columns:1.08fr 1fr;gap:22px;flex:1;min-height:0}
+  .col{display:flex;flex-direction:column;gap:22px}
+  .card{
+    background:rgba(8,14,30,.82);border:1px solid rgba(0,210,255,.18);border-radius:18px;
+    padding:26px 30px;
+  }
+  .col .card{flex:1}
+  .pais{font-family:'Orbitron',monospace;font-weight:600;font-size:15px;letter-spacing:.24em;color:#00d4ff;text-transform:uppercase;display:flex;justify-content:space-between}
+  .pais span{font-family:'Exo 2',sans-serif;font-weight:500;font-size:21px;letter-spacing:0;line-height:15px;color:rgba(200,215,255,.6)}
+  ul{list-style:none;margin-top:16px}
+  li{font-size:30px;font-weight:500;line-height:1.5;color:#fff}
+  .card.alto li{font-size:31px;line-height:1.78}
+  .foot{position:relative;margin-top:40px;display:flex;align-items:baseline;justify-content:space-between}
+  .count{font-family:'Unbounded',sans-serif;font-weight:700;font-size:30px;color:#fff}
+  .count b{color:#00d4ff;font-weight:700}
+  .url{font-size:30px;font-weight:500;color:#fff}
+  .url span{color:#00d4ff}
+</style>
+</head>
+<body>
+  <div class="top">
+    <img src="../marca/logo-horizontal-fondo-oscuro.svg" alt="vr.ar">
+    <div class="label">DIRECTORY</div>
+  </div>
+
+  <h1>VR and AR development studios <span class="g">in Latin America and Spain</span></h1>
+  <p class="sub">Each one has a recent XR project anyone can see.<br>No one pays to be listed.</p>
+
+  <div class="grid">
+    <div class="card alto">
+      <div class="pais">Spain <span>7</span></div>
+      <ul>
+        <li>DeuSens</li>
+        <li>Futura Space</li>
+        <li>Imascono</li>
+        <li>Iralta</li>
+        <li>KarteX</li>
+        <li>Ludus</li>
+        <li>Virtual Zone</li>
+      </ul>
+    </div>
+    <div class="col">
+      <div class="card">
+        <div class="pais">Mexico <span>2</span></div>
+        <ul><li>Fyware</li><li>Inmersys</li></ul>
+      </div>
+      <div class="card">
+        <div class="pais">Argentina <span>1</span></div>
+        <ul><li>Studio Soup</li></ul>
+      </div>
+      <div class="card">
+        <div class="pais">Chile <span>1</span></div>
+        <ul><li>osoBorroso</li></ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <div class="count"><b>11</b> studios · <b>4</b> countries</div>
+    <div class="url">vr.ar<span>/</span>xr-studios</div>
+  </div>
+</body>
+</html>

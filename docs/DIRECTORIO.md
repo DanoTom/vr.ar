@@ -89,6 +89,15 @@ no publicar páginas con uno o dos.
   mismas fichas, para empresas de EE.UU., Canadá y el Reino Unido que buscan un estudio
   de la región. Siguen sin entrar estudios de países de habla inglesa. Motivo y primera
   página revisada: bitácora del 15/12 en `docs/PILOTO.md`.
+  **En línea desde el 17/12/2026** en `/xr-studios/` ("VR and AR development studios in
+  Latin America and Spain"), en par con hreflang con `/estudios-xr/`. Las dos páginas
+  salen de `data/estudios-xr.json` con `tools/gen-directorio.mjs`; cada ficha nueva
+  necesita sus campos `_en` o el script no la publica. Se mide aparte; el criterio de
+  1/3 del 1/3/2027 se sigue mirando sobre la página en español.
+  **Título en español, 17/12/2026:** pasó de "Estudios de…" a "Empresas de realidad
+  virtual y aumentada en Latinoamérica y España". En España, México y Argentina, Google
+  lee "estudios de realidad virtual" como cursos e investigación; "empresas de realidad
+  virtual" trae estudios, rankings y directorios, que es lo que es la página.
 - Las fichas se suman en las rutinas de los lunes, además de la acción SEO de la
   semana. No cuentan para el máximo de dos pares de guías nuevas por mes.
 
