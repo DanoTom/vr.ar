@@ -172,7 +172,7 @@
       "web": "https://www.fyware.com",
       "web_en": "https://www.fyware.com/",
       "web_enlace": "https://www.fyware.com/es/?utm_source=vr.ar&utm_medium=referral&utm_campaign=directorios&utm_content=home",
-      "web_enlace_en": "https://www.fyware.com/?utm_source=vr.ar&utm_medium=referral&utm_campaign=directorios&utm_content=home",
+      "web_enlace_en": "https://www.fyware.com/?utm_source=vr.ar&utm_medium=referral&utm_campaign=directorios&utm_content=home-en",
       "descripcion": "Simuladores de realidad virtual a medida para capacitación industrial, además de realidad aumentada y recorridos inmobiliarios. Publica casos con cifras del cliente.",
       "descripcion_en": "Custom virtual reality simulators for industrial training, plus augmented reality and real estate tours. Publishes case studies with client figures.",
       "sectores": ["industria", "capacitación", "salud", "inmobiliarias"],
@@ -182,7 +182,7 @@
         "url": "https://www.fyware.com/es/casos/simulador-de-operacion-de-gruas",
         "url_en": "https://www.fyware.com/cases/crane-operator-training-simulator",
         "url_enlace": "https://www.fyware.com/es/casos/simulador-de-operacion-de-gruas?utm_source=vr.ar&utm_medium=referral&utm_campaign=directorios&utm_content=caso-gruas",
-        "url_enlace_en": "https://www.fyware.com/cases/crane-operator-training-simulator?utm_source=vr.ar&utm_medium=referral&utm_campaign=directorios&utm_content=caso-gruas",
+        "url_enlace_en": "https://www.fyware.com/cases/crane-operator-training-simulator?utm_source=vr.ar&utm_medium=referral&utm_campaign=directorios&utm_content=crane-case-en",
         "evidencia": "El programa sumaba 11 módulos en agosto de 2026.",
         "evidencia_en": "The program had grown to 11 modules by August 2026.",
         "fuente": "https://www.fyware.com/es/casos/simulador-de-operacion-de-gruas"
