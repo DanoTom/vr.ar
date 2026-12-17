@@ -64,10 +64,12 @@
      para elegir": la empresa cuenta qué necesita a dano@vr.ar y le sugerimos dos o tres
      estudios. Daniel responde; el asistente arma la sugerencia. Cada consulta se anota
      en `docs/DIRECTORIO.md` y pesa más que las impresiones para decidir la fase 3.
-  2. **Preguntarles a los que respondieron.** En enero, un correo a Fyware y a Studio
-     Soup con dos preguntas: de dónde les llegan los clientes y qué tendría que tener la
-     lista para servirles. Es la única excepción a "no se le pide nada a nadie" de la
-     fase 1, y solo con quien ya está hablando con Daniel.
+  2. **Preguntarles a los que respondieron.** Un correo a Fyware y a Studio Soup con
+     dos preguntas: de dónde les llegan los clientes y qué tendría que tener la lista
+     para servirles. Es la única excepción a "no se le pide nada a nadie" de la fase 1,
+     y solo con quien ya está hablando con Daniel. A Fyware se le adelantó a diciembre,
+     porque el 17/12 ofreció ayuda ("si hay algo en lo que podamos apoyarles, cuenta con
+     nosotros"); Studio Soup, el jueves 7/1.
   3. **Algo para compartir.** Cada aviso de ficha nueva lleva una imagen "Estudio
      verificado en vr.ar" (`docs/linkedin/estudio-verificado.html`). No se ofrece un
      sello con enlace para su web: eso es pedir un link, y queda para la fase 2.
@@ -99,8 +101,10 @@
 7. **Anotar en la bitácora** qué se cambió, por qué, qué se espera que pase y cuándo
    mirarlo.
 8. **Informarle a Daniel, en español** (rioplatense, con voseo, como todo lo que se le
-   escribe), corto: los números de la semana, qué se hizo, qué necesita de él (si hace
-   falta algo) y qué sigue.
+   escribe), corto. **Arranca con "Esta semana te toca"**: lo de la "Agenda de Daniel"
+   que cae entre ese lunes y el domingo, con el día, el tiempo que lleva y dónde está el
+   material; si no hay nada, se dice en una línea. Después, los números de la semana,
+   qué se hizo y qué sigue. Lo que Daniel confirma que hizo se tacha de la agenda.
 9. **Actualizar el Mapa de vr.ar**, la página privada de una pantalla donde Daniel ve en
    qué estamos sin tener que acordarse: https://claude.ai/artifact/MfSbf6aqFMhEJu6YBGsqTP.
    La fuente es `docs/mapa.html`. Se cambia la fecha, los números (clics de la última
@@ -141,7 +145,9 @@ directorio jueves", 8:39 hora de Argentina) que se desactiva sola después del
   `data/estudios-xr/candidatos.json` los verificados, descartados y pendientes, con su
   evidencia. La búsqueda web, con moderación: ya se tocó el límite de gasto una vez.
 - **Cierre corto:** una línea en la bitácora, el número del directorio actualizado en el
-  mapa, y dos o tres líneas para Daniel.
+  mapa, y dos o tres líneas para Daniel. Si la "Agenda de Daniel" tiene algo para ese
+  día, el cierre arranca por ahí. Los avisos de fichas nuevas publicadas entre el 24/12
+  y el 6/1 no se mandan en las fiestas: se juntan para el jueves 7/1.
 - Si una semana hay pocos tokens, se saltea.
 
 ## Lo que necesita el OK de Daniel
@@ -156,6 +162,24 @@ directorio jueves", 8:39 hora de Argentina) que se desactiva sola después del
 - Todo lo que tenga que ver con la venta del dominio, más allá de investigar y preparar
   material.
 
+## Agenda de Daniel
+
+Lo que le toca a Daniel, por fecha. El informe del lunes arranca con lo de esa semana y
+el cierre del jueves con lo de ese día; los días que no son lunes ni jueves llega un
+recordatorio aparte esa mañana. Lo hecho se marca acá y se saca del mapa.
+
+| Cuándo | Qué | Tiempo | Material |
+|---|---|---|---|
+| Antes del 23/12/2026 | **Responderle a Fyware** (al correo del 17/12 en que ofrece ayuda) con las dos preguntas y su imagen en español e inglés. | 10 min | Borrador en el chat del 17/12; base en `docs/correos-directorio.md` ("Preguntas a los que respondieron"); imágenes en `docs/linkedin/estudios/` |
+| Lunes 21/12/2026 | **Revisar las preguntas y la lógica del test de anteojos** antes de que se construya en enero. | 20–30 min | Informe del lunes |
+| Antes del 31/12/2026 | **Renovar el dominio en NIC Argentina.** Vence el 13/01/2027; en el período de gracia no se puede transferir. | 10 min | — |
+| Martes 5/1/2027 | **Segundo post de LinkedIn** (en inglés) y, ese mismo día, **activar el mes gratis de Premium**. Avisar al asistente la fecha de activación para agendar la cancelación. | 20 min | `docs/linkedin/README.md`, secciones 3 y 4 |
+| Jueves 7/1/2027 | **Correo a Studio Soup** con las dos preguntas y su imagen, y **avisos de los estudios nuevos** que hayan entrado desde el 24/12, cada uno con su imagen. | 20–40 min | `docs/correos-directorio.md` |
+| Tres días antes de que termine el mes de Premium (hacia el 2/2/2027) | **Cancelar Premium.** El recordatorio se agenda cuando Daniel avise que lo activó. | 5 min | — |
+| 1/3/2027 | **Decidir el paso de fase del directorio** con el informe del asistente (impresiones y consultas). | 15 min | `docs/DIRECTORIO.md` |
+| Abril 2027 | **Informe de estudios XR:** unos 30 correos a medios y universidades. | — | Se prepara antes |
+| Cuando pase | **Pasarle al asistente** cualquier consulta de una empresa que busque estudio y lo que respondan los estudios. La respuesta a una consulta sale en uno o dos días hábiles. | — | `docs/DIRECTORIO.md`, "Consultas de empresas" |
+
 ## Fechas que vigila la rutina
 
 | Cuándo | Qué |
@@ -169,8 +193,8 @@ directorio jueves", 8:39 hora de Argentina) que se desactiva sola después del
 | Martes 15/12/2026 | **Daniel manda los 11 avisos de inclusión del directorio** (`docs/correos-directorio.md`, ya personalizados). El motivo es que revisen su ficha, no pedir un enlace. Las respuestas, correcciones y enlaces se anotan en el registro de ese archivo. |
 | Hecho el 14/12 | **Publicar la guía de anteojos** y corregir las guías de realidad aumentada y de VR vs AR en los dos idiomas (ver bitácora). |
 | Lunes 21/12/2026 | **Enlaces al directorio en inglés** desde las tres guías en inglés que equivalen a las españolas que ya enlazan `/estudios-xr/` (qué es la realidad virtual, qué es la realidad aumentada, VR vs AR), con el mismo criterio: una mención en contexto, no un bloque. Es tocar guías: solo si el core update de diciembre no está en despliegue. |
-| Primera semana de enero de 2027 | **LinkedIn:** Daniel publica el segundo post (en inglés, listo en `docs/linkedin/README.md`) y ese mismo día activa la prueba gratis de un mes de Premium de página. La cancela antes de que termine el mes. |
-| Primera semana de enero de 2027 | **Preguntas a Fyware y Studio Soup:** Daniel manda el borrador de `docs/correos-directorio.md` ("Preguntas a los que respondieron"), como respuesta en el hilo de cada uno, con su imagen adjunta. Las respuestas se anotan en el registro de ese archivo. |
+| Martes 5/1/2027 | **LinkedIn:** Daniel publica el segundo post (en inglés, listo en `docs/linkedin/README.md`) y ese mismo día activa la prueba gratis de un mes de Premium de página. La cancela antes de que termine el mes (recordatorio agendado por el asistente). Ese día a la mañana le llega un recordatorio aparte. |
+| Diciembre (Fyware) y jueves 7/1/2027 (Studio Soup) | **Preguntas a los que respondieron:** Daniel manda el borrador de `docs/correos-directorio.md` ("Preguntas a los que respondieron"), como respuesta en el hilo de cada uno, con su imagen adjunta. Las respuestas se anotan en el registro de ese archivo. Ver "Agenda de Daniel". |
 | Jueves 24/12/2026 | Se retoma la **verificación de candidatos** (`data/estudios-xr/candidatos.json`; prioridad México, Colombia y Chile). Cada ficha nueva entra en los dos idiomas. |
 | Lunes 21/12/2026 | **Test de anteojos: preguntas y lógica** para que Daniel las revise (adelantado el 14/12 a pedido suyo). Va con la lista de modelos del archivo de datos. Antes de escribirlas, sacar con Serper las preguntas relacionadas ("Otras preguntas de los usuarios" y búsquedas relacionadas) de cuatro o cinco búsquedas de compra de anteojos, en inglés y español: son las preguntas que la gente se hace de verdad en el camino a comprar, y sirven para el test y para ver qué le falta a la guía. Con su OK se construye en enero. |
 | Lunes 21/12/2026 | **Precios del Finder antes del 31/12:** los 7 `data/headsets/*.json` tienen `valid_until` 2026-12-31 (sale como `priceValidUntil` en el schema de la home). Verificar cada precio, actualizar la fecha y regenerar con `build.py`. La home no es una guía, así que no la frena el core update. |
@@ -223,6 +247,18 @@ chat.
 ## Bitácora
 
 Lo más nuevo arriba. Una entrada por semana.
+
+### 2026-12-17 (noche, más tarde) — Fyware ofrece ayuda; agenda de Daniel
+
+- Fyware respondió que está todo en orden y ofreció apoyo ("si hay algo en lo que
+  podamos apoyarles desde Fyware, cuenta con nosotros"). Se aprovecha para mandarles ya
+  las dos preguntas, en vez de esperar a enero.
+- Daniel pidió tener todo con fechas y que se le avise el día. Nueva sección "Agenda de
+  Daniel"; el informe del lunes y el cierre del jueves arrancan por ahí, y el martes 5/1
+  llega un recordatorio aparte (tarea programada de una vez, `trig_01CHidqs9azdSdtRJnLpLRcc`,
+  8:31 hora de Argentina; antes de avisar, revisa que el post en inglés tenga el número
+  de estudios al día).
+- Los avisos de fichas nuevas de las fiestas se juntan para el jueves 7/1.
 
 ### 2026-12-17 (noche) — lo que nos dejan los primeros 1.000 usuarios de otros
 

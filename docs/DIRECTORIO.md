@@ -124,8 +124,8 @@ aparezca, para poder separarlos.
   Es la prueba más barata de que del otro lado hay empresas que quieren contratar: las
   impresiones dicen si nos encuentran, no si alguien compra. Cómo se responde y el
   registro, más abajo en "Consultas de empresas".
-- **Preguntas a los que respondieron.** En enero, Fyware y Studio Soup reciben dos
-  preguntas (de dónde les llegan los clientes, qué tendría que tener la lista para
+- **Preguntas a los que respondieron.** Fyware (en diciembre, después de que ofreció
+  ayuda el 17/12) y Studio Soup (el 7/1) reciben dos preguntas (de dónde les llegan los clientes, qué tendría que tener la lista para
   servirles). Es la única excepción a no pedirle nada a nadie, y solo con quien ya está
   en conversación con Daniel. Sus respuestas orientan la fase 3.
 
