@@ -155,6 +155,7 @@ directorio jueves", 8:39 hora de Argentina) que se desactiva sola después del
 | Martes 15/12/2026 | **Daniel manda los 11 avisos de inclusión del directorio** (`docs/correos-directorio.md`, ya personalizados). El motivo es que revisen su ficha, no pedir un enlace. Las respuestas, correcciones y enlaces se anotan en el registro de ese archivo. |
 | Hecho el 14/12 | **Publicar la guía de anteojos** y corregir las guías de realidad aumentada y de VR vs AR en los dos idiomas (ver bitácora). |
 | Lunes 21/12/2026 | **Enlaces al directorio en inglés** desde las tres guías en inglés que equivalen a las españolas que ya enlazan `/estudios-xr/` (qué es la realidad virtual, qué es la realidad aumentada, VR vs AR), con el mismo criterio: una mención en contexto, no un bloque. Es tocar guías: solo si el core update de diciembre no está en despliegue. |
+| Primera semana de enero de 2027 | **LinkedIn:** Daniel publica el segundo post (en inglés, listo en `docs/linkedin/README.md`) y ese mismo día activa la prueba gratis de un mes de Premium de página. La cancela antes de que termine el mes. |
 | Jueves 24/12/2026 | Se retoma la **verificación de candidatos** (`data/estudios-xr/candidatos.json`; prioridad México, Colombia y Chile). Cada ficha nueva entra en los dos idiomas. |
 | Lunes 21/12/2026 | **Test de anteojos: preguntas y lógica** para que Daniel las revise (adelantado el 14/12 a pedido suyo). Va con la lista de modelos del archivo de datos. Antes de escribirlas, sacar con Serper las preguntas relacionadas ("Otras preguntas de los usuarios" y búsquedas relacionadas) de cuatro o cinco búsquedas de compra de anteojos, en inglés y español: son las preguntas que la gente se hace de verdad en el camino a comprar, y sirven para el test y para ver qué le falta a la guía. Con su OK se construye en enero. |
 | Lunes 21/12/2026 | **Precios del Finder antes del 31/12:** los 7 `data/headsets/*.json` tienen `valid_until` 2026-12-31 (sale como `priceValidUntil` en el schema de la home). Verificar cada precio, actualizar la fecha y regenerar con `build.py`. La home no es una guía, así que no la frena el core update. |
@@ -207,6 +208,15 @@ chat.
 ## Bitácora
 
 Lo más nuevo arriba. Una entrada por semana.
+
+### 2026-12-17 (tarde) — primer post de LinkedIn
+
+- Daniel publicó el primer post (en español, con la imagen de los 11 estudios) e invitó
+  a seguir la página a unas 50 personas de su red vinculadas a la tecnología (el cupo que
+  tenía).
+- Fyware mandó sus propios enlaces con UTM para la ficha en inglés; puestos ese día.
+- LinkedIn le ofreció a Daniel un mes gratis de Premium de página. Se usa en enero, con
+  el segundo post (ver Fechas y `docs/linkedin/README.md`).
 
 ### 2026-12-17 — directorio en inglés y título en español
 

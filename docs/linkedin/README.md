@@ -245,6 +245,13 @@ imagen antes de publicar.
   rutina del lunes que corresponda; Daniel lo publica.
 - **Cada estudio nuevo** se etiqueta en el post del mes en que entra.
 - **No:** publicar todos los días, anuncios pagos, newsletter de LinkedIn.
+- **Prueba de Premium de página (un mes gratis):** LinkedIn se la ofreció a Daniel el
+  17/12. Lo que trae que sirve acá: invita sola a seguir la página a quien reacciona o
+  comenta un post, y suma datos de visitantes y un botón propio. Sirve solo si hay posts
+  que generen movimiento, así que conviene activarla el mismo día del segundo post
+  (primera semana de enero), para que el mes cubra ese post y el del test de anteojos.
+  Pide tarjeta y se renueva sola: Daniel la cancela antes de que termine el mes (se
+  agenda el día que la active). La activa y la cancela él, desde su cuenta.
 - **Evaluación, 1/3/2027:** seguidores del sector, estudios que etiquetaron o
   compartieron, y si alguno llegó al directorio por ahí. Si no movió nada, la página
   queda quieta, sin costo.
