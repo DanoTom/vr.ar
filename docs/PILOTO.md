@@ -58,6 +58,19 @@
   por Daniel con Gemini y redibujado en SVG (`docs/marca/`). Ya está en los íconos del
   sitio, en el encabezado de todas las páginas, en la imagen para compartir de la home y
   en LinkedIn. Medidas, archivos y kit para redes en `docs/marca/README.md`.
+- **Tres agregados al directorio** (17/12/2026, a partir de historias de cómo
+  consiguieron sus primeros usuarios Cal AI, Lovable, Linear, DoorDash y otros):
+  1. **Medir demanda real, no solo impresiones.** Las dos páginas tienen una caja "Ayuda
+     para elegir": la empresa cuenta qué necesita a dano@vr.ar y le sugerimos dos o tres
+     estudios. Daniel responde; el asistente arma la sugerencia. Cada consulta se anota
+     en `docs/DIRECTORIO.md` y pesa más que las impresiones para decidir la fase 3.
+  2. **Preguntarles a los que respondieron.** En enero, un correo a Fyware y a Studio
+     Soup con dos preguntas: de dónde les llegan los clientes y qué tendría que tener la
+     lista para servirles. Es la única excepción a "no se le pide nada a nadie" de la
+     fase 1, y solo con quien ya está hablando con Daniel.
+  3. **Algo para compartir.** Cada aviso de ficha nueva lleva una imagen "Estudio
+     verificado en vr.ar" (`docs/linkedin/estudio-verificado.html`). No se ofrece un
+     sello con enlace para su web: eso es pedir un link, y queda para la fase 2.
 
 ## La rutina de cada lunes
 
@@ -118,7 +131,8 @@ directorio jueves", 8:39 hora de Argentina) que se desactiva sola después del
   datos y las páginas del directorio. No se contacta a nadie, salvo el aviso de
   inclusión que Daniel manda por cada ficha publicada (desde el 15/12, ver
   `docs/correos-directorio.md`): el jueves que se publica una ficha, se suma su
-  borrador a ese archivo.
+  borrador a ese archivo y se genera su imagen "Estudio verificado" para adjuntar
+  (`docs/linkedin/README.md`, sección 5).
 - **Meta:** todas las fichas que se puedan verificar bien antes de la decisión del
   1/3/2027 (`docs/DIRECTORIO.md`). Al ritmo de diciembre, unas 50 o 60; la meta de 100
   quedó corta de tiempo y se corrigió el 7/12.
@@ -156,6 +170,7 @@ directorio jueves", 8:39 hora de Argentina) que se desactiva sola después del
 | Hecho el 14/12 | **Publicar la guía de anteojos** y corregir las guías de realidad aumentada y de VR vs AR en los dos idiomas (ver bitácora). |
 | Lunes 21/12/2026 | **Enlaces al directorio en inglés** desde las tres guías en inglés que equivalen a las españolas que ya enlazan `/estudios-xr/` (qué es la realidad virtual, qué es la realidad aumentada, VR vs AR), con el mismo criterio: una mención en contexto, no un bloque. Es tocar guías: solo si el core update de diciembre no está en despliegue. |
 | Primera semana de enero de 2027 | **LinkedIn:** Daniel publica el segundo post (en inglés, listo en `docs/linkedin/README.md`) y ese mismo día activa la prueba gratis de un mes de Premium de página. La cancela antes de que termine el mes. |
+| Primera semana de enero de 2027 | **Preguntas a Fyware y Studio Soup:** Daniel manda el borrador de `docs/correos-directorio.md` ("Preguntas a los que respondieron"), como respuesta en el hilo de cada uno, con su imagen adjunta. Las respuestas se anotan en el registro de ese archivo. |
 | Jueves 24/12/2026 | Se retoma la **verificación de candidatos** (`data/estudios-xr/candidatos.json`; prioridad México, Colombia y Chile). Cada ficha nueva entra en los dos idiomas. |
 | Lunes 21/12/2026 | **Test de anteojos: preguntas y lógica** para que Daniel las revise (adelantado el 14/12 a pedido suyo). Va con la lista de modelos del archivo de datos. Antes de escribirlas, sacar con Serper las preguntas relacionadas ("Otras preguntas de los usuarios" y búsquedas relacionadas) de cuatro o cinco búsquedas de compra de anteojos, en inglés y español: son las preguntas que la gente se hace de verdad en el camino a comprar, y sirven para el test y para ver qué le falta a la guía. Con su OK se construye en enero. |
 | Lunes 21/12/2026 | **Precios del Finder antes del 31/12:** los 7 `data/headsets/*.json` tienen `valid_until` 2026-12-31 (sale como `priceValidUntil` en el schema de la home). Verificar cada precio, actualizar la fecha y regenerar con `build.py`. La home no es una guía, así que no la frena el core update. |
@@ -208,6 +223,20 @@ chat.
 ## Bitácora
 
 Lo más nuevo arriba. Una entrada por semana.
+
+### 2026-12-17 (noche) — lo que nos dejan los primeros 1.000 usuarios de otros
+
+- Daniel compartió ocho historias de fundadores (Cal AI, Lovable, Cursor, Linear,
+  Discord, Tinder, DoorDash, Airbnb) sobre cómo consiguieron sus primeros usuarios.
+  Lectura: la mayoría no aplica (eran productos que se contagian entre usuarios, con
+  inversión y equipos completos; vr.ar vive de Google), pero tres ideas sí. Daniel dio
+  el OK a las tres (ver Decisiones vigentes).
+- Hecho: caja "Ayuda para elegir" en `/estudios-xr/` y `/xr-studios/` (antes del listado,
+  con asunto prearmado en el correo para contarlas); molde de imagen por estudio, en
+  español e inglés, que sale de `data/estudios-xr.json`; borradores de la respuesta a
+  una consulta y del correo de enero a Fyware y Studio Soup.
+- Dato: respondieron 2 de 11 avisos (18%), arriba del 15% que se fijó para la fase 2.
+  Muestra chica y otro mensaje, pero va bien.
 
 ### 2026-12-17 (tarde) — primer post de LinkedIn
 

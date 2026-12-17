@@ -29,9 +29,17 @@ publica, con este mismo texto.
 > desactualizado, o prefieren que mostremos otro proyecto, respondan este correo y lo
 > corregimos. Figurar no tiene costo.
 >
+> Les dejo adjunta una imagen con la ficha, por si quieren contarlo en LinkedIn. Si lo
+> publican y mencionan a vr.ar, lo compartimos desde nuestra página.
+>
 > Saludos,
 > Dano
 > vr.ar
+
+**Imagen adjunta (desde el 17/12/2026):** `docs/linkedin/estudios/{id}-es.jpg`, y también
+la `-en` si el estudio tiene web en inglés. Se genera el mismo jueves que la ficha
+(`docs/linkedin/README.md`, sección 5). Los 11 avisos del 15/12 salieron sin imagen y sin
+ese párrafo.
 
 "De los 26 que revisamos, quedaron 11" vale para esta primera tanda. En los avisos de
 fichas nuevas se actualizan los números con `data/estudios-xr/candidatos.json` o se
@@ -240,6 +248,81 @@ Dano
 vr.ar
 
 ---
+
+## Respuesta a una consulta
+
+Para cuando una empresa escribe a dano@vr.ar pidiendo un estudio (proceso en
+`docs/DIRECTORIO.md`, "Consultas de empresas"). Los estudios y el motivo de cada uno los
+pone el asistente. Va en "ustedes" porque escriben de cualquier país.
+
+> **Asunto:** Re: Busco un estudio XR
+>
+> Hola, {nombre}:
+>
+> Gracias por escribir. Con lo que nos contaron, estos son los estudios de la lista que
+> mejor encajan:
+>
+> - **{Estudio}** ({ciudad, país}): {por qué encaja, con el proyecto que lo muestra}.
+>   {web}
+> - **{Estudio}** ({ciudad, país}): {…}. {web}
+>
+> Lo mejor es escribirles directamente. Ningún estudio nos paga por figurar ni por esta
+> sugerencia. Si ninguno termina de encajar, avísennos y buscamos otros.
+>
+> Saludos,
+> Dano
+> vr.ar
+
+> **Subject:** Re: Looking for an XR studio
+>
+> Hi {name},
+>
+> Thanks for getting in touch. Based on what you told us, these are the studios on the
+> list that fit best:
+>
+> - **{Studio}** ({city, country}): {why it fits, with the project that shows it}. {web}
+> - **{Studio}** ({city, country}): {…}. {web}
+>
+> It's best to contact them directly. No studio pays us to be listed or to be suggested.
+> If none of them is quite right, let us know and we'll look for others.
+>
+> Best,
+> Dano
+> vr.ar
+
+Aviso opcional a cada estudio sugerido (una línea, sin nombrar a la empresa):
+
+> Les cuento que le pasamos su nombre a una empresa de {rubro} de {país} que busca
+> {qué}. Si los contactan, no hace falta que nos digan nada, pero nos ayuda saberlo.
+
+## Preguntas a los que respondieron (primera semana de enero de 2027)
+
+Para Fyware y Studio Soup, como respuesta en el mismo hilo del aviso (así tienen el
+contexto). Daniel pone el nombre de la persona con la que habló y adjunta la imagen del
+estudio (`docs/linkedin/estudios/`: la `-es` y la `-en`, porque los dos tienen web en inglés). Si alguno contestó algo nuevo antes,
+se ajusta.
+
+> Hola, {nombre}:
+>
+> ¿Cómo están? Les escribo por algo corto. El directorio va a ir creciendo de a poco
+> este año, y antes de sumarle cosas prefiero preguntarles a los estudios que están, en
+> vez de suponer qué les sirve. Son dos preguntas, y con un par de líneas alcanza:
+>
+> 1. ¿De dónde les llegan hoy los clientes nuevos? Recomendaciones, LinkedIn, Google,
+>    licitaciones, ferias, otros directorios…
+> 2. ¿Qué tendría que tener una lista como esta para que les traiga algo? Lo que se les
+>    ocurra: otro dato en la ficha, consultas de empresas, otra forma de mostrar los
+>    proyectos.
+>
+> Figurar sigue sin costo. Desde diciembre, además, la página invita a las empresas que
+> no saben a qué estudio escribir a contarnos qué necesitan; si llega algo que encaje
+> con ustedes, se lo pasamos.
+>
+> Les dejo adjunta una imagen con su ficha, por si en algún momento quieren contarlo en
+> LinkedIn.
+>
+> Saludos,
+> Dano
 
 ## Registro
 

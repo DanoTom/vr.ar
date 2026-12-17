@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Imagen "Estudio verificado" para cada estudio del directorio</title>
+<!-- Imagen de 1200 x 1200 que se le manda a cada estudio nuevo con su aviso, para que
+     la comparta si quiere. Toma los datos de data/estudios-xr.json según ?id= y ?lang=
+     (es o en). Se renderiza con tools/gen-linkedin-post.js; ver docs/linkedin/README.md. -->
+<link rel="stylesheet" href="../../assets/css/fonts.css">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1200px;height:1200px;background:#040711;overflow:hidden}
+  body{
+    position:relative;color:#e8f0ff;font-family:'Exo 2',sans-serif;
+    padding:84px 84px 76px;display:flex;flex-direction:column;
+    background:
+      radial-gradient(700px 520px at 8% 0%, rgba(0,212,255,.16), transparent 70%),
+      radial-gradient(760px 600px at 100% 100%, rgba(123,111,255,.20), transparent 70%),
+      #040711;
+  }
+  body::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:
+      linear-gradient(rgba(0,210,255,.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0,210,255,.045) 1px, transparent 1px);
+    background-size:60px 60px;
+  }
+  .top{display:flex;align-items:center;justify-content:space-between;position:relative}
+  .top img{height:44px;display:block}
+  .label{font-family:'Orbitron',monospace;font-weight:600;font-size:17px;letter-spacing:.32em;color:#00d4ff}
+  .main{position:relative;flex:1;display:flex;flex-direction:column;justify-content:center;padding-bottom:20px}
+  .kicker{
+    position:relative;display:flex;align-items:center;gap:16px;
+    font-family:'Orbitron',monospace;font-weight:600;font-size:21px;letter-spacing:.24em;
+    text-transform:uppercase;color:#00d4ff;
+  }
+  .kicker svg{width:40px;height:40px;flex:none}
+  h1{
+    position:relative;margin-top:30px;max-width:1032px;
+    font-family:'Unbounded',sans-serif;font-weight:800;font-size:120px;line-height:1.04;
+    letter-spacing:-.015em;
+    background:linear-gradient(90deg,#ffffff 0%,#ffffff 55%,#9fe9ff 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .where{position:relative;margin-top:22px;font-size:32px;font-weight:400;line-height:1.35;color:rgba(200,215,255,.78)}
+  .card{
+    position:relative;margin-top:52px;
+    background:rgba(8,14,30,.82);border:1px solid rgba(0,210,255,.18);border-radius:18px;
+    padding:30px 34px 28px;
+  }
+  .card-label{font-family:'Orbitron',monospace;font-weight:600;font-size:15px;letter-spacing:.24em;color:#00d4ff;text-transform:uppercase}
+  .proj{margin-top:16px;font-size:42px;font-weight:500;line-height:1.32;color:#fff}
+  .date{margin-top:20px;font-size:22px;font-weight:400;color:rgba(200,215,255,.6)}
+  .note{position:relative;font-size:26px;font-weight:400;line-height:1.45;color:rgba(200,215,255,.78);max-width:1000px}
+  .foot{position:relative;margin-top:34px;padding-top:30px;border-top:1px solid rgba(0,210,255,.16);display:flex;align-items:baseline;justify-content:space-between}
+  .count{font-family:'Unbounded',sans-serif;font-weight:700;font-size:28px;color:#fff}
+  .count b{color:#00d4ff;font-weight:700}
+  .url{font-size:30px;font-weight:500;color:#fff}
+  .url span{color:#00d4ff}
+</style>
+</head>
+<body data-pending>
+  <div class="top">
+    <img src="../marca/logo-horizontal-fondo-oscuro.svg" alt="vr.ar">
+    <div class="label" id="label"></div>
+  </div>
+
+  <div class="main">
+  <div class="kicker">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="#00d4ff" stroke-width="3"/><path d="M12 20.5l5.5 5.5L28.5 14" fill="none" stroke="#00d4ff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span id="kicker"></span>
+  </div>
+  <h1 id="name"></h1>
+  <p class="where" id="where"></p>
+
+  <div class="card">
+    <div class="card-label" id="cardlabel"></div>
+    <p class="proj" id="proj"></p>
+    <p class="date" id="date"></p>
+  </div>
+  </div>
+
+  <p class="note" id="note"></p>
+
+  <div class="foot">
+    <div class="count" id="count"></div>
+    <div class="url" id="url"></div>
+  </div>
+
+<script>
+const TXT = {
+  es: {
+    label: 'DIRECTORIO', kicker: 'Estudio XR verificado', card: 'Proyecto comprobado',
+    date: (m, y) => `Verificado en ${m} de ${y}`,
+    months: ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'],
+    note: 'Figura en el directorio de estudios de realidad virtual y aumentada de Latinoamérica y España de vr.ar. Para entrar, cada estudio tiene que mostrar un proyecto reciente. Nadie paga por figurar.',
+    count: (n, p) => `<b>${n}</b> estudios · <b>${p}</b> países`,
+    url: 'vr.ar<span>/</span>estudios-xr',
+  },
+  en: {
+    label: 'DIRECTORY', kicker: 'Verified XR studio', card: 'Verified project',
+    date: (m, y) => `Verified in ${m} ${y}`,
+    months: ['January','February','March','April','May','June','July','August','September','October','November','December'],
+    note: 'Listed in vr.ar\u2019s directory of VR and AR studios in Latin America and Spain. To get in, a studio has to show a recent project. No one pays to be listed.',
+    count: (n, p) => `<b>${n}</b> studios · <b>${p}</b> countries`,
+    url: 'vr.ar<span>/</span>xr-studios',
+  },
+};
+// Mismos nombres que PAIS_EN en tools/gen-directorio.mjs. Si falta un país, la imagen no se genera.
+const PAIS_EN = { 'España': 'Spain', 'México': 'Mexico', 'Argentina': 'Argentina', 'Chile': 'Chile', 'Colombia': 'Colombia', 'Perú': 'Peru', 'Uruguay': 'Uruguay', 'Ecuador': 'Ecuador', 'Costa Rica': 'Costa Rica', 'Guatemala': 'Guatemala', 'Bolivia': 'Bolivia', 'Paraguay': 'Paraguay', 'Venezuela': 'Venezuela', 'Panamá': 'Panama', 'República Dominicana': 'Dominican Republic', 'Puerto Rico': 'Puerto Rico' };
+
+(async () => {
+  const q = new URLSearchParams(location.search);
+  const lang = q.get('lang') === 'en' ? 'en' : 'es';
+  const t = TXT[lang];
+  const data = await (await fetch('../../data/estudios-xr.json')).json();
+  const e = data.estudios.find(s => s.id === q.get('id'));
+  if (!e) throw new Error('No hay ningún estudio con id=' + q.get('id'));
+  const pais = lang === 'en' ? PAIS_EN[e.pais] : e.pais;
+  if (!pais) throw new Error('Falta el país en inglés: ' + e.pais);
+  const ciudad = lang === 'en' ? (e.ciudad_en || e.ciudad) : e.ciudad;
+  const [y, m] = e.verificado_el.split('-').map(Number);
+  const paises = new Set(data.estudios.map(s => s.pais)).size;
+
+  document.documentElement.lang = lang;
+  document.getElementById('label').textContent = t.label;
+  document.getElementById('kicker').textContent = t.kicker;
+  document.getElementById('name').textContent = e.nombre;
+  document.getElementById('where').textContent = ciudad ? `${ciudad}, ${pais}` : pais;
+  document.getElementById('cardlabel').textContent = t.card;
+  document.getElementById('proj').textContent = lang === 'en' ? (e.proyecto.nombre_en || e.proyecto.nombre) : e.proyecto.nombre;
+  document.getElementById('date').textContent = t.date(t.months[m - 1], y);
+  document.getElementById('note').textContent = t.note;
+  document.getElementById('count').innerHTML = t.count(data.estudios.length, paises);
+  document.getElementById('url').innerHTML = t.url;
+
+  await document.fonts.ready;
+  // El nombre va en una sola línea: se achica hasta que entre.
+  const h1 = document.getElementById('name');
+  let size = 120;
+  h1.style.whiteSpace = 'nowrap';
+  while (h1.scrollWidth > h1.clientWidth && size > 60) { size -= 4; h1.style.fontSize = size + 'px'; }
+  document.body.removeAttribute('data-pending');
+})().catch(err => { document.body.setAttribute('data-error', err.message); document.body.removeAttribute('data-pending'); });
+</script>
+</body>
+</html>

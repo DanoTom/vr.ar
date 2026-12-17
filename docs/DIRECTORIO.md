@@ -116,8 +116,22 @@ medición: si algún estudio comparte o enlaza la ficha, las impresiones del 1/3
 incluyen. Por eso se anotan las fechas de envío y cada enlace o publicación que
 aparezca, para poder separarlos.
 
+**Sumado el 17/12/2026, con el OK de Daniel:** dos cosas más en esta fase.
+
+- **Consultas de empresas.** Las dos páginas tienen una caja "Ayuda para elegir": quien
+  no sabe a qué estudio escribir cuenta qué necesita a dano@vr.ar (el enlace trae el
+  asunto "Busco un estudio XR" o "Looking for an XR studio") y le sugerimos dos o tres.
+  Es la prueba más barata de que del otro lado hay empresas que quieren contratar: las
+  impresiones dicen si nos encuentran, no si alguien compra. Cómo se responde y el
+  registro, más abajo en "Consultas de empresas".
+- **Preguntas a los que respondieron.** En enero, Fyware y Studio Soup reciben dos
+  preguntas (de dónde les llegan los clientes, qué tendría que tener la lista para
+  servirles). Es la única excepción a no pedirle nada a nadie, y solo con quien ya está
+  en conversación con Daniel. Sus respuestas orientan la fase 3.
+
 **Criterio, el 1/3/2027**, con las impresiones mensuales de las páginas del directorio
-en Search Console:
+en Search Console. Las consultas se informan al lado y, para decidir la fase 3, pesan más
+que las impresiones:
 
 - **Más de 1.000:** hay demanda. Se pasa a la fase 2.
 - **Entre 300 y 1.000:** hay algo. Se sigue ampliando, todavía sin contactar a nadie, y
@@ -155,6 +169,27 @@ Se prueban dos formas, con los estudios que respondieron:
 
 **Meta:** unos cientos de dólares por mes, que es lo que Daniel considera razonable.
 Los precios los decide Daniel.
+
+## Consultas de empresas
+
+Desde el 17/12/2026. Cómo se responde:
+
+1. Llega un correo a dano@vr.ar pidiendo un estudio. Daniel pega en la sesión (o en la
+   rutina del lunes) lo que pide la empresa: qué quiere hacer, país, plazo y presupuesto
+   si lo dice. Los datos de contacto no hacen falta.
+2. El asistente elige dos o tres estudios de la lista por el proyecto que muestran
+   (parecido a lo que piden), el país o la zona horaria, el idioma y el rubro. Nunca más
+   de tres. Si hay empate, va el que menos veces se sugirió. Nadie paga por aparecer en
+   una sugerencia.
+3. Daniel responde con el borrador de `docs/correos-directorio.md` ("Respuesta a una
+   consulta"), idealmente en uno o dos días hábiles.
+4. Opcional: a cada estudio sugerido se le avisa en una línea que se lo pasamos a una
+   empresa de tal rubro y país, sin nombrarla. Es lo que más muestra lo que vale la
+   lista.
+5. Se anota abajo, sin nombres de personas.
+
+| Fecha | Idioma | Empresa (rubro, país) | Qué busca | Sugeridos | Resultado |
+|---|---|---|---|---|---|
 
 ## Relación con la venta del dominio
 

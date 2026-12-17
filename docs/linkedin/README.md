@@ -255,3 +255,30 @@ imagen antes de publicar.
 - **Evaluación, 1/3/2027:** seguidores del sector, estudios que etiquetaron o
   compartieron, y si alguno llegó al directorio por ahí. Si no movió nada, la página
   queda quieta, sin costo.
+
+## 5. Imagen "Estudio verificado" para cada estudio
+
+Desde el 17/12/2026, cada estudio nuevo recibe con su aviso de inclusión una imagen de
+1200 x 1200 con su ficha, para que la publique si quiere. Los estudios tienen justo el
+público que le interesa al directorio (empresas que contratan XR), así que cada vez que
+uno la comparte, la lista llega a quien la puede usar.
+
+- **Molde:** `estudio-verificado.html`. Toma los datos de `data/estudios-xr.json` (nombre,
+  ciudad, país, proyecto, fecha de verificación y los totales de estudios y países), en
+  español o en inglés. El nombre se achica solo para entrar en una línea. Sin logos de
+  los estudios.
+- **Generar:**
+
+  ```
+  node tools/gen-linkedin-post.js "docs/linkedin/estudio-verificado.html?id={id}&lang=es" docs/linkedin/estudios/{id}-es.jpg
+  node tools/gen-linkedin-post.js "docs/linkedin/estudio-verificado.html?id={id}&lang=en" docs/linkedin/estudios/{id}-en.jpg
+  ```
+
+  La `-en` solo si el estudio tiene web en inglés (`web_en`). Si el `id` no existe o falta
+  el país en inglés, no se genera nada y avisa.
+- **Cuándo:** el mismo jueves que se publica la ficha, junto con el borrador del aviso.
+  Daniel la adjunta al correo. Si el estudio la publica y menciona a vr.ar, Daniel la
+  comparte desde la página.
+- **Lo que no:** un sello con enlace para la web del estudio. Eso es pedir un link, y en
+  la fase 1 no se pide (`docs/DIRECTORIO.md`). Se reconsidera en la fase 2.
+- Las imágenes de Fyware y Studio Soup ya están en `estudios/` para el correo de enero.
