@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10",
+  "actualizado": "2026-12-17",
   "para_que": "Lista de trabajo de la fase 0 del directorio (docs/DIRECTORIO.md). Nada de esto se publica: data/ no se despliega.",
   "estados": {
     "candidato": "Apareció en una fuente secundaria. Falta revisar su web.",
@@ -233,6 +233,24 @@
       "estado": "candidato",
       "web": "https://realidad360.com.ar",
       "nota": "Web activa (reel, marcas, premios), sin proyectos fechados. Su fundador, Damián Turkieh, dirigió más de 50 experiencias VR desde 2014. Falta un proyecto de los últimos 24 meses: buscar en redes o festivales."
+    },
+    {
+      "nombre": "CamOn",
+      "pais": "Argentina",
+      "ciudad": "Buenos Aires",
+      "que_dicen_las_fuentes": "Pidió figurar por correo el 17/12/2026, después de ver el primer post de vr.ar en LinkedIn.",
+      "fuentes": [
+        "https://lnkd.in/p/df5HmrZe"
+      ],
+      "estado": "verificado",
+      "web": "https://camonapp.com",
+      "verificado_el": "2026-12-17",
+      "proyecto_reciente": {
+        "nombre": "Pringles x Netflix, portal de realidad aumentada en el envase para Stranger Things 5",
+        "url": "https://camonapp.com/casos/pringles-netflix-image-tracking-ar-portal/",
+        "evidencia": "caso publicado el 17/10/2025, hecho con Creata; según su web, finalista de los Auggie Awards 2026 (no se encontró la lista oficial). También Nestogeno x Nestlé en VR (5/12/2025) y O2 Virtual Try-On (2026)"
+      },
+      "nota": "Estudio de AR y VR con oficinas en Buenos Aires (Palermo), Madrid y Ciudad de México; más de 12 años, con inversión de Wayra y Globant Ventures. Se verificó con el mismo criterio que el resto: que haya pedido figurar no cambia nada."
     },
     {
       "nombre": "Studio Soup",

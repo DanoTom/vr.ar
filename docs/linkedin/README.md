@@ -202,7 +202,7 @@ Canadá y el Reino Unido. **Cuándo:** la primera semana de enero (por ejemplo, 
 5/1), cuando vuelven de las fiestas; en la semana de Navidad casi nadie mira LinkedIn por
 trabajo. A media mañana en EE.UU. es mediodía en Argentina.
 
-**Sin etiquetas esta vez:** a los 11 estudios ya se los etiquetó en el primero, y
+**Sin etiquetas esta vez:** a los 11 primeros se los etiquetó en el primer post y a CamOn en el suyo, y
 etiquetarlos de nuevo a las pocas semanas se siente insistente. Los nombres van escritos,
 sin @.
 
@@ -217,12 +217,12 @@ Texto:
 > in Mexico work on or near US Central time, the ones in Argentina and Chile are at most
 > two hours ahead of New York, and the ones in Spain are one hour ahead of London.
 >
-> To be listed, each studio needs a recent XR project anyone can see. Of the 26 we
-> reviewed, 11 made it. Every entry is built only from what the studio publishes, and
+> To be listed, each studio needs a recent XR project anyone can see. Of the 27 we
+> reviewed, 12 made it. Every entry is built only from what the studio publishes, and
 > no one pays to be listed.
 >
 > Spain: DeuSens, Futura Space, Imascono, Iralta, KarteX, Ludus and Virtual Zone.
-> Mexico: Fyware and Inmersys. Argentina: Studio Soup. Chile: osoBorroso.
+> Mexico: Fyware and Inmersys. Argentina: CamOn and Studio Soup. Chile: osoBorroso.
 >
 > We add new studios every month. If you know one that should be here, write to
 > dano@vr.ar.
@@ -231,11 +231,11 @@ Texto:
 
 Texto alternativo de la imagen:
 
-> vr.ar directory: 11 VR and AR development studios in 4 countries. Spain: DeuSens,
+> vr.ar directory: 12 VR and AR development studios in 4 countries. Spain: DeuSens,
 > Futura Space, Imascono, Iralta, KarteX, Ludus and Virtual Zone. Mexico: Fyware and
-> Inmersys. Argentina: Studio Soup. Chile: osoBorroso.
+> Inmersys. Argentina: CamOn and Studio Soup. Chile: osoBorroso.
 
-Si para entonces entró algún estudio nuevo, se actualizan el número, la lista y la
+Actualizado el 17/12 con CamOn (12 estudios). Si para entonces entró algún estudio nuevo, se actualizan el número, la lista y la
 imagen antes de publicar.
 
 ## 4. Después
@@ -282,3 +282,28 @@ uno la comparte, la lista llega a quien la puede usar.
 - **Lo que no:** un sello con enlace para la web del estudio. Eso es pedir un link, y en
   la fase 1 no se pide (`docs/DIRECTORIO.md`). Se reconsidera en la fase 2.
 - Las imágenes de Fyware y Studio Soup ya están en `estudios/` para el correo de enero.
+
+## 6. Post corto: se suma CamOn (viernes 18/12/2026)
+
+El primer estudio que pidió entrar después de ver un post. La página del directorio dice
+que cada estudio nuevo se anuncia en LinkedIn, así que va un post corto, después de que
+Daniel le responda a CamOn. Imagen: `estudios/camon-es.jpg`. Etiquetar a CamOn (su
+página es linkedin.com/company/camonapp).
+
+> Se suma @CamOn al directorio de estudios de realidad virtual y aumentada de vr.ar.
+>
+> Son de Buenos Aires, con oficinas en Madrid y Ciudad de México. El proyecto que
+> mostramos es el portal de realidad aumentada que se abre desde el envase de Pringles
+> para el lanzamiento de Stranger Things, hecho con Netflix y la agencia Creata.
+>
+> Llegaron por el post de esta semana: lo vieron y nos escribieron. Los revisamos con el
+> mismo criterio que al resto, un proyecto reciente que se pueda ver, y entraron.
+>
+> Ya son 12 estudios en 4 países. Nadie paga por figurar.
+> https://vr.ar/estudios-xr/#camon
+
+Texto alternativo de la imagen:
+
+> vr.ar, estudio XR verificado: CamOn, de Buenos Aires, con oficinas en Madrid y Ciudad de
+> México. Proyecto comprobado: Pringles y Netflix, el envase abre un portal de realidad
+> aumentada de Stranger Things.

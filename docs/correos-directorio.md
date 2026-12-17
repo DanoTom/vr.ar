@@ -295,6 +295,38 @@ Aviso opcional a cada estudio sugerido (una línea, sin nombrar a la empresa):
 > Les cuento que le pasamos su nombre a una empresa de {rubro} de {país} que busca
 > {qué}. Si los contactan, no hace falta que nos digan nada, pero nos ayuda saberlo.
 
+## Pedidos para figurar
+
+Cuando un estudio escribe pidiendo entrar. Se verifica con el mismo criterio que el resto
+(web activa y un proyecto XR de los últimos 24 meses a la vista) y se responde con el
+resultado: si entra, con la ficha ya publicada y su imagen adjunta; si no, con el motivo y
+qué haría falta.
+
+**CamOn (17/12/2026):** escribió después de ver el post de LinkedIn. Verificado y
+publicado el mismo día. Respuesta, con `camon-es.jpg` y `camon-en.jpg` adjuntas:
+
+> Hola, {nombre}:
+>
+> Gracias por escribir, y qué bueno que el post les haya llegado.
+>
+> Revisamos CamOn con el mismo criterio que al resto, una web activa y un proyecto XR
+> reciente que se pueda ver, y ya están en la lista: https://vr.ar/estudios-xr/#camon
+>
+> Como proyecto mostramos el portal de realidad aumentada de Pringles y Netflix para
+> Stranger Things. También figuran en la versión en inglés, pensada para empresas de
+> Estados Unidos, Canadá y el Reino Unido: https://vr.ar/xr-studios/#camon
+>
+> La ficha está armada solo con lo que publican en su web. Si algo no está bien, o
+> prefieren que mostremos otro proyecto, respondan este correo y lo cambiamos. Figurar
+> no tiene costo.
+>
+> Les dejo adjunta una imagen con la ficha, por si quieren contarlo en LinkedIn. Si lo
+> publican y mencionan a vr.ar, lo compartimos desde nuestra página.
+>
+> Saludos,
+> Dano
+> vr.ar
+
 ## Preguntas a los que respondieron
 
 Para Fyware (en diciembre: el 17/12 ofreció ayuda, y la respuesta a ese correo arranca
@@ -340,3 +372,4 @@ se ajusta.
 | Inmersys | 15/12/2026 | | | |
 | Studio Soup | 15/12/2026 | 15/12, el director (Daniel respondió el 16/12) | Nada. Avisan cuando publiquen un proyecto "location based" que están haciendo; ahí se evalúa cambiar el proyecto de la ficha | No, por ahora |
 | osoBorroso | 15/12/2026 | | | |
+| CamOn | Pidió figurar el 17/12/2026 (vio el post de LinkedIn); respuesta con la ficha publicada, pendiente de envío | | Figurar: verificado y publicado el 17/12 | |

@@ -211,6 +211,28 @@
       "verificado_el": "2026-12-03"
     },
     {
+      "id": "camon",
+      "nombre": "CamOn",
+      "pais": "Argentina",
+      "ciudad": "Buenos Aires (también oficinas en Madrid y Ciudad de México)",
+      "ciudad_en": "Buenos Aires (also offices in Madrid and Mexico City)",
+      "web": "https://camonapp.com",
+      "web_en": "https://camonapp.com/en/",
+      "descripcion": "Realidad aumentada y virtual para marcas: envases interactivos, probadores virtuales, experiencias web en 360° y capacitación. Lleva más de doce años en el rubro.",
+      "descripcion_en": "Augmented and virtual reality for brands: interactive packaging, virtual try-ons, 360° web experiences and training. More than twelve years in the business.",
+      "sectores": ["marcas", "comercio", "entretenimiento", "capacitación"],
+      "proyecto": {
+        "nombre": "Pringles y Netflix: el envase abre un portal de realidad aumentada de Stranger Things",
+        "nombre_en": "Pringles and Netflix: the can opens a Stranger Things augmented reality portal",
+        "url": "https://camonapp.com/casos/pringles-netflix-image-tracking-ar-portal/",
+        "url_en": "https://camonapp.com/en/cases/pringles-netflix-ar/",
+        "evidencia": "Caso de octubre de 2025, hecho con la agencia Creata. Según el estudio, fue finalista de los Auggie Awards 2026.",
+        "evidencia_en": "An October 2025 case study, built with the agency Creata. According to the studio, it was a 2026 Auggie Awards finalist.",
+        "fuente": "https://camonapp.com/camon-finalista-de-los-auggie-awards/"
+      },
+      "verificado_el": "2026-12-17"
+    },
+    {
       "id": "studio-soup",
       "nombre": "Studio Soup",
       "pais": "Argentina",

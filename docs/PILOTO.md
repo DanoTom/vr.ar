@@ -171,10 +171,11 @@ recordatorio aparte esa mañana. Lo hecho se marca acá y se saca del mapa.
 | Cuándo | Qué | Tiempo | Material |
 |---|---|---|---|
 | ~~Antes del 23/12/2026~~ **Hecho el 17/12** | **Responderle a Fyware** (al correo del 17/12 en que ofrece ayuda) con las dos preguntas y su imagen en español e inglés. | 10 min | Borrador en el chat del 17/12; base en `docs/correos-directorio.md` ("Preguntas a los que respondieron"); imágenes en `docs/linkedin/estudios/` |
+| Viernes 18/12/2026 | **Responderle a CamOn** (ya están publicados) con sus dos imágenes, y **responder la consulta del 17/12** por correo, preguntando qué necesita. Después, el **post corto de LinkedIn** que anuncia a CamOn. | 25 min | `docs/correos-directorio.md` ("Pedidos para figurar"); `docs/linkedin/README.md`, sección 6 |
 | Lunes 21/12/2026 | **Revisar las preguntas y la lógica del test de anteojos** antes de que se construya en enero. | 20–30 min | Informe del lunes |
 | Antes del 31/12/2026 | **Renovar el dominio en NIC Argentina.** Vence el 13/01/2027; en el período de gracia no se puede transferir. | 10 min | — |
 | Martes 5/1/2027 | **Segundo post de LinkedIn** (en inglés) y, ese mismo día, **activar el mes gratis de Premium**. Avisar al asistente la fecha de activación para agendar la cancelación. | 20 min | `docs/linkedin/README.md`, secciones 3 y 4 |
-| Jueves 7/1/2027 | **Correo a Studio Soup** con las dos preguntas y su imagen, y **avisos de los estudios nuevos** que hayan entrado desde el 24/12, cada uno con su imagen. | 20–40 min | `docs/correos-directorio.md` |
+| Jueves 7/1/2027 | **Correo a Studio Soup** con las dos preguntas y su imagen, y **avisos de los estudios nuevos** que hayan entrado desde el 24/12, cada uno con su imagen. El asistente regenera las imágenes ese día, porque el total de estudios cambia. | 20–40 min | `docs/correos-directorio.md` |
 | Tres días antes de que termine el mes de Premium (hacia el 2/2/2027) | **Cancelar Premium.** El recordatorio se agenda cuando Daniel avise que lo activó. | 5 min | — |
 | 1/3/2027 | **Decidir el paso de fase del directorio** con el informe del asistente (impresiones y consultas). Ese día también se retoma, si Daniel quiere, si suma vr.ar a su perfil de LinkedIn (charla del 17/12; por escalones: primero solo como experiencia). | 15 min | `docs/DIRECTORIO.md` |
 | Abril 2027 | **Informe de estudios XR:** unos 30 correos a medios y universidades. | — | Se prepara antes |
@@ -247,6 +248,22 @@ chat.
 ## Bitácora
 
 Lo más nuevo arriba. Una entrada por semana.
+
+### 2026-12-17 (noche) — primer estudio que pide entrar; primera consulta
+
+- **CamOn** (Buenos Aires, con oficinas en Madrid y Ciudad de México) escribió para
+  figurar después de ver el post de LinkedIn. Cumple: caso de Pringles y Netflix de
+  octubre de 2025, que según su web fue finalista de los Auggie Awards 2026 (la lista
+  oficial no apareció en una búsqueda, US$ 0,0003; en la ficha va como "según el
+  estudio"). Publicado en los dos idiomas: 12 estudios, 27 revisados. El párrafo de
+  "cómo se arma" ahora suma "pedidos de los propios estudios" a las fuentes.
+- **Primera consulta, posiblemente por la caja:** una persona pidió un WhatsApp para
+  hacer consultas sobre estudios de VR, una hora y media después de publicar la caja.
+  Se le responde por correo pidiendo qué necesita (registro en `docs/DIRECTORIO.md`).
+- El post en inglés de enero y las imágenes de Studio Soup ya dicen 12. El post corto
+  que anuncia a CamOn quedó en `docs/linkedin/README.md`, sección 6.
+- Lo que muestra: el post de LinkedIn trajo un estudio en el día. Es el primer dato de
+  que la página sirve para algo más que verse.
 
 ### 2026-12-17 (noche, más tarde) — Fyware ofrece ayuda; agenda de Daniel
 
