@@ -171,7 +171,7 @@ recordatorio aparte esa mañana. Lo hecho se marca acá y se saca del mapa.
 | Cuándo | Qué | Tiempo | Material |
 |---|---|---|---|
 | ~~Antes del 23/12/2026~~ **Hecho el 17/12** | **Responderle a Fyware** (al correo del 17/12 en que ofrece ayuda) con las dos preguntas y su imagen en español e inglés. | 10 min | Borrador en el chat del 17/12; base en `docs/correos-directorio.md` ("Preguntas a los que respondieron"); imágenes en `docs/linkedin/estudios/` |
-| Viernes 18/12/2026 | **Responderle a CamOn** (ya están publicados) con sus dos imágenes, y **responder la consulta del 17/12** por correo, preguntando qué necesita. Después, el **post corto de LinkedIn** que anuncia a CamOn. | 25 min | `docs/correos-directorio.md` ("Pedidos para figurar"); `docs/linkedin/README.md`, sección 6 |
+| Viernes 18/12/2026 | **Responderle a CamOn** (ya están publicados) con sus dos imágenes; **a Binarybox**, pidiéndoles un proyecto reciente; y **la consulta del 17/12**, por correo, preguntando qué necesita. Después, el **post corto de LinkedIn** que anuncia a CamOn. | 30 min | `docs/correos-directorio.md` ("Pedidos para figurar"); `docs/linkedin/README.md`, sección 6 |
 | Lunes 21/12/2026 | **Revisar las preguntas y la lógica del test de anteojos** antes de que se construya en enero. | 20–30 min | Informe del lunes |
 | Antes del 31/12/2026 | **Renovar el dominio en NIC Argentina.** Vence el 13/01/2027; en el período de gracia no se puede transferir. | 10 min | — |
 | Martes 5/1/2027 | **Segundo post de LinkedIn** (en inglés) y, ese mismo día, **activar el mes gratis de Premium**. Avisar al asistente la fecha de activación para agendar la cancelación. | 20 min | `docs/linkedin/README.md`, secciones 3 y 4 |
@@ -248,6 +248,17 @@ chat.
 ## Bitácora
 
 Lo más nuevo arriba. Una entrada por semana.
+
+### 2026-12-18 — Binarybox pide entrar; queda pendiente
+
+- Binarybox Studios (Santander, desde 2015) escribió a las 6:23 después de ver el
+  listado en la web: segundo estudio que pide figurar en dos días, este sin pasar por
+  LinkedIn. Web activa, pero ningún proyecto fechado de los últimos 24 meses: el
+  portafolio es de 2023 y 2024 (sitemap) y Twinverse, su plataforma de gemelos
+  digitales, no muestra clientes ni fecha. Dos búsquedas (US$ 0,0006) no encontraron
+  nada fechado afuera de su web. Queda como candidato y se le pide un proyecto; si lo
+  manda y cumple, entra. El criterio no se afloja porque el estudio haya escrito: es lo
+  que le da valor a la lista.
 
 ### 2026-12-17 (noche) — primer estudio que pide entrar; primera consulta
 

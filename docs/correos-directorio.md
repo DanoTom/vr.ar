@@ -327,6 +327,30 @@ publicado el mismo día. Respuesta, con `camon-es.jpg` y `camon-en.jpg` adjuntas
 > Dano
 > vr.ar
 
+**Binarybox Studios (18/12/2026):** Santander, desde 2015. Escribió después de ver el
+listado en la web. Web activa, pero sin un proyecto fechado de los últimos 24 meses (el
+portafolio es de 2023 y 2024; Twinverse no muestra clientes ni fecha). Queda pendiente y
+se le pide uno, sin cerrar la puerta:
+
+> Hola, {nombre}:
+>
+> Gracias por escribir y por el comentario sobre el listado.
+>
+> Para que un estudio figure pedimos una sola cosa: al menos un proyecto XR de los
+> últimos dos años que se pueda ver, con fecha, en su web o en un enlace público (un
+> caso, un video, una nota de prensa, una ficha en una tienda de aplicaciones). Es lo que
+> hace útil la lista para quien busca: cada ficha enlaza un trabajo concreto.
+>
+> Revisamos su web y vimos el portafolio y Twinverse, pero no encontramos un proyecto
+> con fecha dentro de ese plazo. Si tienen alguno, por ejemplo un despliegue de
+> Twinverse para un cliente o un desarrollo a medida reciente, mándennos el enlace y lo
+> revisamos enseguida. Si cumple, la ficha sale en español y en inglés. Figurar no tiene
+> costo.
+>
+> Saludos,
+> Dano
+> vr.ar
+
 ## Preguntas a los que respondieron
 
 Para Fyware (en diciembre: el 17/12 ofreció ayuda, y la respuesta a ese correo arranca
@@ -372,4 +396,5 @@ se ajusta.
 | Inmersys | 15/12/2026 | | | |
 | Studio Soup | 15/12/2026 | 15/12, el director (Daniel respondió el 16/12) | Nada. Avisan cuando publiquen un proyecto "location based" que están haciendo; ahí se evalúa cambiar el proyecto de la ficha | No, por ahora |
 | osoBorroso | 15/12/2026 | | | |
+| Binarybox Studios | Pidió figurar el 18/12/2026 (vio el listado en la web); respuesta pidiendo un proyecto reciente, pendiente de envío | | Figurar: pendiente, falta un proyecto fechado | |
 | CamOn | Pidió figurar el 17/12/2026 (vio el post de LinkedIn); respuesta con la ficha publicada, pendiente de envío | | Figurar: verificado y publicado el 17/12 | |

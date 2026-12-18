@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-18",
   "para_que": "Lista de trabajo de la fase 0 del directorio (docs/DIRECTORIO.md). Nada de esto se publica: data/ no se despliega.",
   "estados": {
     "candidato": "Apareció en una fuente secundaria. Falta revisar su web.",
@@ -869,6 +869,18 @@
         "https://inmersivaxr.com/miembros"
       ],
       "nota": "Falta revisar la web y buscar un proyecto fechado."
+    },
+    {
+      "nombre": "Binarybox Studios",
+      "pais": "España",
+      "ciudad": "Santander",
+      "que_dicen_las_fuentes": "Pidió figurar por correo el 18/12/2026, después de ver el listado en la web. Estudio de VR fundado en 2015.",
+      "fuentes": [
+        "https://www.devuego.es/fempresa/binarybox-studios"
+      ],
+      "estado": "candidato",
+      "web": "https://binaryboxstudios.es",
+      "nota": "Revisado el 18/12/2026. Web activa (noticias hasta diciembre de 2026). Portafolio sin fechas; según su sitemap, las fichas son de 2023 y 2024 (juego Apartment 327, Beagle Virtual Workplace, Singulive, FLYMCA, MUVA, Digital Home). Su proyecto principal es Twinverse (twinverse.binaryboxstudios.es), plataforma de gemelos digitales en VR, sin clientes ni fecha a la vista. Falta un proyecto de los últimos 24 meses con enlace: se les pidió en la respuesta. Si mandan uno que cumpla, entra."
     }
   ],
   "fuentes_para_seguir_buscando": [
