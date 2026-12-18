@@ -33,8 +33,6 @@ publica, con este mismo texto.
 > publican y mencionan a vr.ar, lo compartimos desde nuestra página.
 >
 > Saludos,
-> Dano
-> vr.ar
 
 **Imagen adjunta (desde el 17/12/2026):** `docs/linkedin/estudios/{id}-es.jpg`, y también
 la `-en` si el estudio tiene web en inglés. Se genera el mismo jueves que la ficha
@@ -47,7 +45,7 @@ saca la frase.
 
 ---
 
-## Firma de dano@vr.ar (propuesta el 18/12/2026)
+## Firma de dano@vr.ar (puesta en Zoho el 18/12/2026)
 
 Texto plano, sin logo: una imagen en la firma a veces llega como adjunto o la bloquean,
 y con un dominio que manda pocos correos conviene no sumar nada que parezca publicidad.
@@ -72,8 +70,10 @@ XR studios directory: https://vr.ar/xr-studios/
 LinkedIn: https://www.linkedin.com/company/vr-ar-guias
 ```
 
-Cuando esté puesta en Zoho, los borradores de este archivo terminan en "Saludos," y la
-firma pone el resto. Los mensajes de LinkedIn siguen terminando en "Dano".
+En Zoho va arriba del texto citado y asociada a dano@vr.ar tanto en los correos nuevos
+como en las respuestas y reenvíos. Por eso los borradores de este archivo terminan en
+"Saludos," (o "Best,") y la firma pone el resto; en inglés, Daniel elige a mano la
+firma en inglés. Los mensajes de LinkedIn siguen terminando en "Dano".
 
 ## Martes 15/12/2026
 
@@ -298,8 +298,6 @@ pone el asistente. Va en "ustedes" porque escriben de cualquier país.
 > sugerencia. Si ninguno termina de encajar, avísennos y buscamos otros.
 >
 > Saludos,
-> Dano
-> vr.ar
 
 > **Subject:** Re: Looking for an XR studio
 >
@@ -315,8 +313,6 @@ pone el asistente. Va en "ustedes" porque escriben de cualquier país.
 > If none of them is quite right, let us know and we'll look for others.
 >
 > Best,
-> Dano
-> vr.ar
 
 Aviso opcional a cada estudio sugerido (una línea, sin nombrar a la empresa):
 
@@ -352,8 +348,6 @@ publicado el mismo día. Respuesta, con `camon-es.jpg` y `camon-en.jpg` adjuntas
 > publican y mencionan a vr.ar, lo compartimos desde nuestra página.
 >
 > Saludos,
-> Dano
-> vr.ar
 
 **Binarybox Studios (18/12/2026):** Santander, desde 2015. Escribió después de ver el
 listado en la web. Web activa, pero sin un proyecto fechado de los últimos 24 meses (el
@@ -376,8 +370,6 @@ se le pide uno, sin cerrar la puerta:
 > costo.
 >
 > Saludos,
-> Dano
-> vr.ar
 
 **TresSesenta (18/12/2026):** Córdoba, desde 2013, video 360° y realidad aumentada.
 Escribió por mensaje a la página de LinkedIn, así que se responde ahí mismo y más corto.
@@ -443,7 +435,6 @@ se ajusta.
 > LinkedIn.
 >
 > Saludos,
-> Dano
 
 ## Registro
 
