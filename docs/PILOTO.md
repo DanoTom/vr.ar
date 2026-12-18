@@ -275,7 +275,10 @@ Lo más nuevo arriba. Una entrada por semana.
   otros), y dos búsquedas (US$ 0,0006) no encontraron nada fechado. Queda como
   candidato y se le pide un proyecto, igual que a Binarybox. Daniel le respondió el
   mismo 18/12, por el mensaje de LinkedIn.
-- A la primera consulta se le respondió el mismo 18/12.
+- A la primera consulta se le respondió el mismo 18/12; agradeció y cerró (usa Ludus
+  para capacitar desde antes de la pandemia).
+- Binarybox respondió que está actualizando la sección de proyectos de su web y avisa
+  cuando esté. Las sesiones de los jueves miran si ya se actualizó.
 
 ### 2026-12-17 (noche) — primer estudio que pide entrar; primera consulta
 

@@ -432,6 +432,6 @@ se ajusta.
 | Inmersys | 15/12/2026 | | | |
 | Studio Soup | 15/12/2026 | 15/12, el director (Daniel respondió el 16/12) | Nada. Avisan cuando publiquen un proyecto "location based" que están haciendo; ahí se evalúa cambiar el proyecto de la ficha | No, por ahora |
 | osoBorroso | 15/12/2026 | | | |
-| Binarybox Studios | Pidió figurar el 18/12/2026 (vio el listado en la web); respuesta pidiendo un proyecto reciente, enviada el 18/12 | | Figurar: pendiente, falta un proyecto fechado | |
+| Binarybox Studios | Pidió figurar el 18/12/2026 (vio el listado en la web); respuesta pidiendo un proyecto reciente, enviada el 18/12 | 18/12: están actualizando la sección de proyectos de su web y avisan cuando esté | Figurar: pendiente, falta un proyecto fechado | |
 | CamOn | Pidió figurar el 17/12/2026 (vio el post de LinkedIn); respuesta con la ficha publicada y sus imágenes, enviada el 18/12 | | Figurar: verificado y publicado el 17/12 | |
 | TresSesenta | Pidió figurar el 18/12/2026, por mensaje a la página de LinkedIn; respuesta pidiendo un proyecto fechado, enviada el 18/12 por el mismo mensaje | 18/12: preguntó qué es vr.ar; se le explicó (mensaje enviado el 18/12) y se le volvió a pedir el proyecto | Figurar: pendiente, falta un proyecto fechado | |
