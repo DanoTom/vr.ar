@@ -269,6 +269,13 @@ Lo más nuevo arriba. Una entrada por semana.
   capacitación. Queda anotada, pero no cuenta como demanda para el 1/3 (regla nueva,
   paso 6 de "Consultas de empresas" en `docs/DIRECTORIO.md`). Si otra consulta vuelve a
   leer el sitio como una agencia, revisar el texto de la caja.
+- **TresSesenta** (Córdoba, video 360° y realidad aumentada, desde 2013) pidió figurar
+  por mensaje a la página de LinkedIn: tercer estudio en dos días. Web activa, pero
+  ningún trabajo tiene fecha (Renault, Newell's, el Kempes, Turismo Chubut, entre
+  otros), y dos búsquedas (US$ 0,0006) no encontraron nada fechado. Queda como
+  candidato y se le pide un proyecto, igual que a Binarybox. La respuesta va por el
+  mismo mensaje de LinkedIn.
+- A la primera consulta se le respondió el mismo 18/12.
 
 ### 2026-12-17 (noche) — primer estudio que pide entrar; primera consulta
 

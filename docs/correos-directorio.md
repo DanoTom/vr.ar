@@ -351,6 +351,24 @@ se le pide uno, sin cerrar la puerta:
 > Dano
 > vr.ar
 
+**TresSesenta (18/12/2026):** Córdoba, desde 2013, video 360° y realidad aumentada.
+Escribió por mensaje a la página de LinkedIn, así que se responde ahí mismo y más corto.
+Web activa, pero ningún trabajo tiene fecha. Queda pendiente y se le pide uno:
+
+> Hola, {nombre}, gracias por escribir.
+>
+> Para que un estudio figure pedimos una sola cosa: al menos un proyecto XR de los
+> últimos dos años que se pueda ver, con la fecha a la vista. Revisamos la web de
+> TresSesenta y vimos varios trabajos (Renault, Newell's, el Kempes, vivARt), pero
+> ninguno tiene fecha.
+>
+> ¿Nos pasás el enlace de uno o dos proyectos de 2025 o 2026? Sirve un video en YouTube o
+> Instagram, una publicación del cliente o una nota de prensa. Con eso lo revisamos y, si
+> cumple, los sumamos y te avisamos. Figurar no tiene costo.
+>
+> Saludos,
+> Dano
+
 ## Preguntas a los que respondieron
 
 Para Fyware (en diciembre: el 17/12 ofreció ayuda, y la respuesta a ese correo arranca
@@ -398,3 +416,4 @@ se ajusta.
 | osoBorroso | 15/12/2026 | | | |
 | Binarybox Studios | Pidió figurar el 18/12/2026 (vio el listado en la web); respuesta pidiendo un proyecto reciente, enviada el 18/12 | | Figurar: pendiente, falta un proyecto fechado | |
 | CamOn | Pidió figurar el 17/12/2026 (vio el post de LinkedIn); respuesta con la ficha publicada y sus imágenes, enviada el 18/12 | | Figurar: verificado y publicado el 17/12 | |
+| TresSesenta | Pidió figurar el 18/12/2026, por mensaje a la página de LinkedIn; respuesta pidiendo un proyecto fechado, por el mismo mensaje | | Figurar: pendiente, falta un proyecto fechado | |
