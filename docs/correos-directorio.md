@@ -369,6 +369,22 @@ Web activa, pero ningún trabajo tiene fecha. Queda pendiente y se le pide uno:
 > Saludos,
 > Dano
 
+El mismo 18/12 preguntó qué es vr.ar ("no tengo mucha idea del proyecto"). Respuesta,
+que sirve para cualquier estudio que pregunte lo mismo:
+
+> Dale. vr.ar es un sitio independiente, hecho en Argentina, con guías para elegir
+> equipos de realidad virtual y aumentada: qué visor conviene, qué juegos funcionan en
+> cada uno, anteojos inteligentes. Hace poco sumamos un directorio de estudios XR de
+> Latinoamérica y España, en español y en inglés, para que las empresas que buscan quién
+> les haga un proyecto encuentren estudios que trabajan de verdad. A las que nos escriben
+> sin saber a quién elegir les sugerimos dos o tres de la lista.
+>
+> Por eso pedimos un proyecto reciente con fecha: cada ficha enlaza un trabajo concreto
+> que se puede ver. Figurar no tiene costo. Hoy son 12 estudios en 4 países:
+> https://vr.ar/estudios-xr/
+>
+> Si nos pasás uno o dos proyectos de 2025 o 2026, los revisamos y te avisamos.
+
 ## Preguntas a los que respondieron
 
 Para Fyware (en diciembre: el 17/12 ofreció ayuda, y la respuesta a ese correo arranca
@@ -416,4 +432,4 @@ se ajusta.
 | osoBorroso | 15/12/2026 | | | |
 | Binarybox Studios | Pidió figurar el 18/12/2026 (vio el listado en la web); respuesta pidiendo un proyecto reciente, enviada el 18/12 | | Figurar: pendiente, falta un proyecto fechado | |
 | CamOn | Pidió figurar el 17/12/2026 (vio el post de LinkedIn); respuesta con la ficha publicada y sus imágenes, enviada el 18/12 | | Figurar: verificado y publicado el 17/12 | |
-| TresSesenta | Pidió figurar el 18/12/2026, por mensaje a la página de LinkedIn; respuesta pidiendo un proyecto fechado, enviada el 18/12 por el mismo mensaje | | Figurar: pendiente, falta un proyecto fechado | |
+| TresSesenta | Pidió figurar el 18/12/2026, por mensaje a la página de LinkedIn; respuesta pidiendo un proyecto fechado, enviada el 18/12 por el mismo mensaje | 18/12: preguntó qué es vr.ar; se le explicó y se le volvió a pedir el proyecto | Figurar: pendiente, falta un proyecto fechado | |
