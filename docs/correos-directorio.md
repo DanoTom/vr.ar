@@ -370,7 +370,8 @@ Web activa, pero ningún trabajo tiene fecha. Queda pendiente y se le pide uno:
 > Dano
 
 El mismo 18/12 preguntó qué es vr.ar ("no tengo mucha idea del proyecto"). Respuesta,
-que sirve para cualquier estudio que pregunte lo mismo:
+que sirve para cualquier estudio que pregunte lo mismo. Sin "figurar no tiene costo": ya se dijo en el
+mensaje anterior y en los posts, y repetirlo en la misma charla sobra (pedido de Daniel):
 
 > Dale. vr.ar es un sitio independiente, hecho en Argentina, con guías para elegir
 > equipos de realidad virtual y aumentada: qué visor conviene, qué juegos funcionan en
@@ -380,8 +381,7 @@ que sirve para cualquier estudio que pregunte lo mismo:
 > sin saber a quién elegir les sugerimos dos o tres de la lista.
 >
 > Por eso pedimos un proyecto reciente con fecha: cada ficha enlaza un trabajo concreto
-> que se puede ver. Figurar no tiene costo. Hoy son 12 estudios en 4 países:
-> https://vr.ar/estudios-xr/
+> que se puede ver. Hoy son 12 estudios en 4 países: https://vr.ar/estudios-xr/
 >
 > Si nos pasás uno o dos proyectos de 2025 o 2026, los revisamos y te avisamos.
 
