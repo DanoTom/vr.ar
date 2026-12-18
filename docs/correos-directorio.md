@@ -376,9 +376,11 @@ mensaje anterior y en los posts, y repetirlo en la misma charla sobra (pedido de
 > Dale. vr.ar es un sitio independiente, hecho en Argentina, con guías para elegir
 > equipos de realidad virtual y aumentada: qué visor conviene, qué juegos funcionan en
 > cada uno, anteojos inteligentes. Hace poco sumamos un directorio de estudios XR de
-> Latinoamérica y España, en español y en inglés, para que las empresas que buscan quién
-> les haga un proyecto encuentren estudios que trabajan de verdad. A las que nos escriben
-> sin saber a quién elegir les sugerimos dos o tres de la lista.
+> Latinoamérica y España, para que las empresas que buscan quién les haga un proyecto
+> encuentren estudios que trabajan de verdad. Está en español y en inglés: la versión en
+> inglés apunta a empresas de Estados Unidos, Canadá y el Reino Unido que buscan un
+> estudio en la región. A las que nos escriben sin saber a quién elegir les sugerimos
+> dos o tres de la lista.
 >
 > Por eso pedimos un proyecto reciente con fecha: cada ficha enlaza un trabajo concreto
 > que se puede ver. Hoy son 12 estudios en 4 países: https://vr.ar/estudios-xr/
