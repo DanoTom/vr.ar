@@ -273,8 +273,8 @@ Lo más nuevo arriba. Una entrada por semana.
   por mensaje a la página de LinkedIn: tercer estudio en dos días. Web activa, pero
   ningún trabajo tiene fecha (Renault, Newell's, el Kempes, Turismo Chubut, entre
   otros), y dos búsquedas (US$ 0,0006) no encontraron nada fechado. Queda como
-  candidato y se le pide un proyecto, igual que a Binarybox. La respuesta va por el
-  mismo mensaje de LinkedIn.
+  candidato y se le pide un proyecto, igual que a Binarybox. Daniel le respondió el
+  mismo 18/12, por el mensaje de LinkedIn.
 - A la primera consulta se le respondió el mismo 18/12.
 
 ### 2026-12-17 (noche) — primer estudio que pide entrar; primera consulta

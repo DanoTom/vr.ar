@@ -416,4 +416,4 @@ se ajusta.
 | osoBorroso | 15/12/2026 | | | |
 | Binarybox Studios | Pidió figurar el 18/12/2026 (vio el listado en la web); respuesta pidiendo un proyecto reciente, enviada el 18/12 | | Figurar: pendiente, falta un proyecto fechado | |
 | CamOn | Pidió figurar el 17/12/2026 (vio el post de LinkedIn); respuesta con la ficha publicada y sus imágenes, enviada el 18/12 | | Figurar: verificado y publicado el 17/12 | |
-| TresSesenta | Pidió figurar el 18/12/2026, por mensaje a la página de LinkedIn; respuesta pidiendo un proyecto fechado, por el mismo mensaje | | Figurar: pendiente, falta un proyecto fechado | |
+| TresSesenta | Pidió figurar el 18/12/2026, por mensaje a la página de LinkedIn; respuesta pidiendo un proyecto fechado, enviada el 18/12 por el mismo mensaje | | Figurar: pendiente, falta un proyecto fechado | |
