@@ -47,6 +47,34 @@ saca la frase.
 
 ---
 
+## Firma de dano@vr.ar (propuesta el 18/12/2026)
+
+Texto plano, sin logo: una imagen en la firma a veces llega como adjunto o la bloquean,
+y con un dominio que manda pocos correos conviene no sumar nada que parezca publicidad.
+Sin apellido, profesión ni teléfono: el contacto es por correo, y lo personal se decide
+aparte (revisión del 1/3 en la agenda de `docs/PILOTO.md`).
+
+En español (la de siempre):
+
+```
+Dano
+vr.ar · Guías de realidad virtual y aumentada
+Directorio de estudios XR: https://vr.ar/estudios-xr/
+LinkedIn: https://www.linkedin.com/company/vr-ar-guias
+```
+
+En inglés (para elegirla a mano cuando el correo va en inglés):
+
+```
+Dano
+vr.ar · VR and AR buying guides
+XR studios directory: https://vr.ar/xr-studios/
+LinkedIn: https://www.linkedin.com/company/vr-ar-guias
+```
+
+Cuando esté puesta en Zoho, los borradores de este archivo terminan en "Saludos," y la
+firma pone el resto. Los mensajes de LinkedIn siguen terminando en "Dano".
+
 ## Martes 15/12/2026
 
 ### 1. DeuSens (España)
