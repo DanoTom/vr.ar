@@ -396,5 +396,5 @@ se ajusta.
 | Inmersys | 15/12/2026 | | | |
 | Studio Soup | 15/12/2026 | 15/12, el director (Daniel respondió el 16/12) | Nada. Avisan cuando publiquen un proyecto "location based" que están haciendo; ahí se evalúa cambiar el proyecto de la ficha | No, por ahora |
 | osoBorroso | 15/12/2026 | | | |
-| Binarybox Studios | Pidió figurar el 18/12/2026 (vio el listado en la web); respuesta pidiendo un proyecto reciente, pendiente de envío | | Figurar: pendiente, falta un proyecto fechado | |
-| CamOn | Pidió figurar el 17/12/2026 (vio el post de LinkedIn); respuesta con la ficha publicada, pendiente de envío | | Figurar: verificado y publicado el 17/12 | |
+| Binarybox Studios | Pidió figurar el 18/12/2026 (vio el listado en la web); respuesta pidiendo un proyecto reciente, enviada el 18/12 | | Figurar: pendiente, falta un proyecto fechado | |
+| CamOn | Pidió figurar el 17/12/2026 (vio el post de LinkedIn); respuesta con la ficha publicada y sus imágenes, enviada el 18/12 | | Figurar: verificado y publicado el 17/12 | |

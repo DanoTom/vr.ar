@@ -190,7 +190,7 @@ Desde el 17/12/2026. Cómo se responde:
 
 | Fecha | Idioma | Empresa (rubro, país) | Qué busca | Sugeridos | Resultado |
 |---|---|---|---|---|---|
-| 17/12/2026 | es | Sin datos todavía (escribió desde una cuenta personal) | Pidió un número de WhatsApp "para hacer algunas consultas" sobre estudios de VR. Llegó una hora y media después de que se publicó la caja; puede ser la primera consulta | — | Se le responde por correo pidiendo qué necesita |
+| 17/12/2026 | es | Sin datos todavía (escribió desde una cuenta personal) | Pidió un número de WhatsApp "para hacer algunas consultas" sobre estudios de VR. Llegó una hora y media después de que se publicó la caja; puede ser la primera consulta | — | Respondido el 18/12 por correo, pidiéndole qué necesita. Esperando respuesta |
 
 ## Relación con la venta del dominio
 

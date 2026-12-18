@@ -171,7 +171,7 @@ recordatorio aparte esa mañana. Lo hecho se marca acá y se saca del mapa.
 | Cuándo | Qué | Tiempo | Material |
 |---|---|---|---|
 | ~~Antes del 23/12/2026~~ **Hecho el 17/12** | **Responderle a Fyware** (al correo del 17/12 en que ofrece ayuda) con las dos preguntas y su imagen en español e inglés. | 10 min | Borrador en el chat del 17/12; base en `docs/correos-directorio.md` ("Preguntas a los que respondieron"); imágenes en `docs/linkedin/estudios/` |
-| Viernes 18/12/2026 | **Responderle a CamOn** (ya están publicados) con sus dos imágenes; **a Binarybox**, pidiéndoles un proyecto reciente; y **la consulta del 17/12**, por correo, preguntando qué necesita. Después, el **post corto de LinkedIn** que anuncia a CamOn. | 30 min | `docs/correos-directorio.md` ("Pedidos para figurar"); `docs/linkedin/README.md`, sección 6 |
+| Viernes 18/12/2026 | ~~Responderle a CamOn, a Binarybox y a la consulta del 17/12~~ **Hecho el 18/12.** Falta el **post corto de LinkedIn** que anuncia a CamOn: hoy antes del mediodía o, si no, el lunes 21/12 a la mañana. Va antes que el post en inglés, que sigue el martes 5/1. | 10 min | `docs/correos-directorio.md` ("Pedidos para figurar"); `docs/linkedin/README.md`, sección 6 |
 | Lunes 21/12/2026 | **Revisar las preguntas y la lógica del test de anteojos** antes de que se construya en enero. | 20–30 min | Informe del lunes |
 | Antes del 31/12/2026 | **Renovar el dominio en NIC Argentina.** Vence el 13/01/2027; en el período de gracia no se puede transferir. | 10 min | — |
 | Martes 5/1/2027 | **Segundo post de LinkedIn** (en inglés) y, ese mismo día, **activar el mes gratis de Premium**. Avisar al asistente la fecha de activación para agendar la cancelación. | 20 min | `docs/linkedin/README.md`, secciones 3 y 4 |
