@@ -144,6 +144,9 @@ directorio jueves", 8:39 hora de Argentina) que se desactiva sola después del
   prioridad México, Colombia y Chile), revisar la web de cada estudio y registrar en
   `data/estudios-xr/candidatos.json` los verificados, descartados y pendientes, con su
   evidencia. La búsqueda web, con moderación: ya se tocó el límite de gasto una vez.
+- **Primero, los que pidieron entrar y quedaron pendientes** (en `candidatos.json`, los
+  que dicen "Pidió figurar"): mirar si ya muestran un proyecto fechado. Binarybox avisó
+  el 18/12 que está actualizando su sección de proyectos.
 - **Cierre corto:** una línea en la bitácora, el número del directorio actualizado en el
   mapa, y dos o tres líneas para Daniel. Si la "Agenda de Daniel" tiene algo para ese
   día, el cierre arranca por ahí. Los avisos de fichas nuevas publicadas entre el 24/12
