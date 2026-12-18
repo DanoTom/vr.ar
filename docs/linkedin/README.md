@@ -244,6 +244,12 @@ imagen antes de publicar.
   anteojos (enero), el informe de estudios XR (abril). El asistente deja el texto en la
   rutina del lunes que corresponda; Daniel lo publica.
 - **Cada estudio nuevo** se etiqueta en el post del mes en que entra.
+- **El enlace va en el texto**, al final, como en el primer post. LinkedIn deja poner
+  imagen y enlace juntos: con imagen no arma la vista previa, pero el enlace queda escrito
+  y se puede tocar. Se dice que LinkedIn muestra menos los posts con enlaces y que
+  ponerlo en el primer comentario lo evita; nadie de afuera lo sabe con certeza, y en el
+  celular casi nadie abre los comentarios. Para una página chica pesa más que el enlace
+  se vea. (Decidido el 18/12.)
 - **No:** publicar todos los días, anuncios pagos, newsletter de LinkedIn.
 - **Prueba de Premium de página (un mes gratis):** LinkedIn se la ofreció a Daniel el
   17/12. Lo que trae que sirve acá: invita sola a seguir la página a quien reacciona o
