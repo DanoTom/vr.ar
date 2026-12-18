@@ -187,10 +187,14 @@ Desde el 17/12/2026. Cómo se responde:
    empresa de tal rubro y país, sin nombrarla. Es lo que más muestra lo que vale la
    lista.
 5. Se anota abajo, sin nombres de personas.
+6. Si quien escribe no es una empresa que busca un estudio (un investigador, alguien que
+   busca trabajo o socios), se le aclara qué es vr.ar, se le señalan los estudios que
+   le sirvan y no se ofrecen reuniones. Se anota igual, pero no cuenta como demanda de
+   empresas para la decisión del 1/3.
 
 | Fecha | Idioma | Empresa (rubro, país) | Qué busca | Sugeridos | Resultado |
 |---|---|---|---|---|---|
-| 17/12/2026 | es | Sin datos todavía (escribió desde una cuenta personal) | Pidió un número de WhatsApp "para hacer algunas consultas" sobre estudios de VR. Llegó una hora y media después de que se publicó la caja; puede ser la primera consulta | — | Respondido el 18/12 por correo, pidiéndole qué necesita. Esperando respuesta |
+| 17/12/2026 | es | No es una empresa: un investigador de Buenos Aires que estudia la formación con tecnologías inmersivas (cómo pasa lo aprendido en una simulación al desempeño real) | Primero pidió un WhatsApp. Al responderle por correo, el 18/12, contó que está en una etapa de exploración, sin pedido ni plazo, y pidió información "sobre ustedes y los estudios con los que trabajan": creyó que vr.ar trabaja con los estudios | Studio Soup, Fyware, Ludus (los de la lista con más capacitación) | Respuesta del 18/12: se le aclara qué es vr.ar, se le pasan los tres y se le pide que avise si conoce estudios de capacitación que falten. No cuenta como demanda de empresas |
 
 ## Relación con la venta del dominio
 

@@ -263,6 +263,12 @@ Lo más nuevo arriba. Una entrada por semana.
   el texto (LinkedIn lo acorta a lnkd.in y se puede tocar igual). Etiqueta a la página
   de CamOn ("CamOn XR Tech"). Quedó como regla que el enlace va en el texto y no en el
   primer comentario (`docs/linkedin/README.md`, sección 4).
+- La primera consulta no era de una empresa: es un investigador de formación con
+  tecnologías inmersivas, en etapa de exploración, que creyó que vr.ar trabaja con los
+  estudios. Se le aclara qué es el sitio y se le pasan los tres estudios con más
+  capacitación. Queda anotada, pero no cuenta como demanda para el 1/3 (regla nueva,
+  paso 6 de "Consultas de empresas" en `docs/DIRECTORIO.md`). Si otra consulta vuelve a
+  leer el sitio como una agencia, revisar el texto de la caja.
 
 ### 2026-12-17 (noche) — primer estudio que pide entrar; primera consulta
 
