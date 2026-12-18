@@ -289,7 +289,7 @@ uno la comparte, la lista llega a quien la puede usar.
   la fase 1 no se pide (`docs/DIRECTORIO.md`). Se reconsidera en la fase 2.
 - Las imágenes de Fyware y Studio Soup ya están en `estudios/` para el correo de enero.
 
-## 6. Post corto: se suma CamOn (viernes 18/12/2026)
+## 6. Post corto: se suma CamOn (publicado el viernes 18/12/2026)
 
 El primer estudio que pidió entrar después de ver un post. La página del directorio dice
 que cada estudio nuevo se anuncia en LinkedIn, así que va un post corto, después de que
